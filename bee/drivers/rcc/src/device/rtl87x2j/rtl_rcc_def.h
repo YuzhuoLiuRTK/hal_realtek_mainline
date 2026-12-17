@@ -20,6 +20,7 @@ extern "C" {
  *============================================================================*/
 #define RCC_SUPPORT_CLOCKGATECMD_API                   (0)
 #define RCC_SUPPORT_AUTO_CLOCK                         (1)
+#define RCC_SUPPORT_CLOCKRESET_API                     (0)
 
 /*============================================================================*
  *                         RCC Constants

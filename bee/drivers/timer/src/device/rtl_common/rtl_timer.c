@@ -107,10 +107,7 @@ void TIMER_TimeBaseInit(TIMER_TypeDef *TIMERx, TIMER_TimeBaseInitTypeDef *TIMER_
             TIMERx->TIMER_LAT_CNT_0_CFG = timer_0x1C.d32;
 
             /* Config latch0 trigger. */
-            if (TIMER_InitStruct->TIMER_Latch.TIMER_LatchEn[0] == ENABLE)
-            {
-                TIMER_SetLatchTriggerPad(TIMERx, TIMER_InitStruct->TIMER_Latch.TIMER_LatchTriggerPad);
-            }
+            TIMER_SetLatchTriggerPad(TIMERx, TIMER_InitStruct->TIMER_Latch.TIMER_LatchTriggerPad);
             /* Config latch0 trigger debounce. */
             if (TIMER_InitStruct->TIMER_Latch.TIMER_LatchDebEn == ENABLE)
             {
@@ -225,14 +222,11 @@ void TIMER_TimeBaseInit(TIMER_TypeDef *TIMERx, TIMER_TimeBaseInitTypeDef *TIMER_
     if (timercase >= TIMER_CASE3)
     {
         /* DMA function. */
-        if (TIMER_InitStruct->TIMER_DMAEn != DISABLE)
-        {
-            TIMER_DMA_CFG_TypeDef timer_0x40 = {.d32 = TIMERx->TIMER_DMA_CFG};
-            timer_0x40.b.reg_timer_dma_en = 1;
-            timer_0x40.b.reg_timer_dma_mode = 0;
-            timer_0x40.b.reg_timer_dma_target = TIMER_InitStruct->TIMER_DMATarget;
-            TIMERx->TIMER_DMA_CFG = timer_0x40.d32;
-        }
+        TIMER_DMA_CFG_TypeDef timer_0x40 = {.d32 = TIMERx->TIMER_DMA_CFG};
+        timer_0x40.b.reg_timer_dma_en = (TIMER_InitStruct->TIMER_DMAEn != DISABLE) ? 1 : 0;
+        timer_0x40.b.reg_timer_dma_mode = 0;
+        timer_0x40.b.reg_timer_dma_target = TIMER_InitStruct->TIMER_DMATarget;
+        TIMERx->TIMER_DMA_CFG = timer_0x40.d32;
     }
 #endif
 
@@ -728,6 +722,51 @@ uint8_t TIMER_GetLatchFIFOLength(TIMER_TypeDef *TIMERx)
     assert_param(IS_TIMER_ALL_PERIPH(TIMERx));
 
     return (uint8_t)(TIMERx->TIMER_LAT_CNT_0_FIFO_DEPTH) & 0xFF;
+}
+
+/**
+  * @brief  Enable or disable the specified TIMER latch function.
+  * @param  TIMERx: Select the TIMER peripheral. @ref TIMER_DECLARATION.
+  * @param  index: Latch index, the same as the index of TIMER_LatchEn[] in
+  *         @ref TIMERLatch_TypeDef. 0 is the GPIO latch, 1 and 2 are for the 2.4G.
+  * @param  NewState: New state of the latch function.
+  *         This parameter can be: ENABLE or DISABLE.
+  */
+void TIMER_LatchCmd(TIMER_TypeDef *TIMERx, uint8_t index, FunctionalState NewState)
+{
+    /* Check the parameters */
+    assert_param(IS_TIMER_ALL_PERIPH(TIMERx));
+
+    switch (index)
+    {
+    case 0:
+        {
+            TIMER_LAT_CNT_0_CFG_TypeDef timer_0x1C = {.d32 = TIMERx->TIMER_LAT_CNT_0_CFG};
+            timer_0x1C.b.reg_timer_latch_cnt_0_en = NewState;
+            TIMERx->TIMER_LAT_CNT_0_CFG = timer_0x1C.d32;
+        }
+        break;
+#if (TIMER_SUPPORT_LATCH_CNT_1 == 1)
+    case 1:
+        {
+            TIMER_LAT_CNT_1_CFG_TypeDef timer_0x28 = {.d32 = TIMERx->TIMER_LAT_CNT_1_CFG};
+            timer_0x28.b.reg_timer_latch_cnt_1_en = NewState;
+            TIMERx->TIMER_LAT_CNT_1_CFG = timer_0x28.d32;
+        }
+        break;
+#endif
+#if (TIMER_SUPPORT_LATCH_CNT_2 == 1)
+    case 2:
+        {
+            TIMER_LAT_CNT_2_CFG_TypeDef timer_0x34 = {.d32 = TIMERx->TIMER_LAT_CNT_2_CFG};
+            timer_0x34.b.reg_timer_latch_cnt_2_en = NewState;
+            TIMERx->TIMER_LAT_CNT_2_CFG = timer_0x34.d32;
+        }
+        break;
+#endif
+    default:
+        break;
+    }
 }
 #endif
 

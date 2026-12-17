@@ -246,11 +246,10 @@ typedef struct
 {
     uint8_t msg_buf_id;                         /**< Message buffer ID. */
     uint8_t rx_dma_en;                          /**< The DMA enable bit of RX frame. */
-    CANFrameRTRMask_TypeDef
-    frame_rtr_mask;     /**< CAN frame RTR mask, 1 means don't care, 0 means the bit should match. */
-    CANFrameIDEMask_TypeDef
-    frame_ide_mask;     /**< CAN frame IDE mask, 1 means don't care, 0 means the bit should match. */
-    uint32_t frame_id_mask;                     /**< CAN frame ID mask, 1 means the ID bit in CAN_RAM_ARB don't care, 0 means the bit should match. */
+    CANFrameRTRMask_TypeDef frame_rtr_mask;     /**< CAN frame RTR mask. */
+    CANFrameIDEMask_TypeDef frame_ide_mask;     /**< CAN frame IDE mask. */
+    uint32_t frame_id_mask;                     /**< CAN frame ID mask, bit-wise. 1: the ID bit must match, 0: ignore the ID bit.
+                                                     @ref CAN_RX_FRAME_MATCH_ALL_ID matches all ID bits, @ref CAN_RX_FRAME_IGNORE_ID accepts any ID. */
     uint8_t frame_rtr_bit;                      /**< CAN frame RTR bit, determine DATA or REMOTE frame. */
     uint8_t frame_ide_bit;                      /**< CAN frame IDE bit, determine standard or extend format. */
     uint8_t auto_reply_bit;                     /**< The auto reply bit of RX frame. */

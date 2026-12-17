@@ -286,8 +286,13 @@ typedef enum
 typedef enum
 {
     TIMER_ACTION_START            = 0,           /**< Start timer. */
+#if (TIMER_SUPPORT_RAP_ACTION_PAUSE == 1)
     TIMER_ACTION_PAUSE            = 1,           /**< Pause timer. */
+#endif
     TIMER_ACTION_STOP             = 2,           /**< Stop timer. */
+#if (TIMER_SUPPORT_RAP_ACTION_CLEAR_COUNTER == 1)
+    TIMER_ACTION_CLEAR_COUNTER    = 3,           /**< Clear timer counter. */
+#endif
 } TIMERAction_TypeDef;
 
 /** @} */ /* End of group TIMER_ACTION */
@@ -299,7 +304,9 @@ typedef enum
  */
 typedef enum
 {
+#if (TIMER_SUPPORT_RAP_ACTION_PAUSE == 1)
     TIMER_SHORTCUT_ACTION_PAUSE = 1,             /**< Shortcut action to pause timer. */
+#endif
     TIMER_SHORTCUT_ACTION_STOP  = 2,             /**< Shortcut action to stop timer. */
 } TIMERShortcutAction_TypeDef;
 
@@ -795,6 +802,17 @@ void TIMER_GetLatchFIFO(TIMER_TypeDef *TIMERx, uint32_t *pBuf, uint8_t length);
  * @return FIFO data length.
  */
 uint8_t TIMER_GetLatchFIFOLength(TIMER_TypeDef *TIMERx);
+
+/**
+ * @brief Enable or disable the specified TIMER latch function.
+ *
+ * @param[in] TIMERx   Select the TIMER peripheral. @ref TIMER_DECLARATION.
+ * @param[in] index    Latch index, the same as the index of TIMER_LatchEn[] in
+ *                     @ref TIMERLatch_TypeDef. 0 is the GPIO latch, 1 and 2 are for the 2.4G.
+ * @param[in] NewState New state of the latch function.
+ *                     This parameter can be: ENABLE or DISABLE.
+ */
+void TIMER_LatchCmd(TIMER_TypeDef *TIMERx, uint8_t index, FunctionalState NewState);
 #endif
 /**
  * @brief Get TIMER toggle state.

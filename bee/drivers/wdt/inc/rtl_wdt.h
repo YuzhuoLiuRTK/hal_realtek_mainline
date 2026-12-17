@@ -157,6 +157,16 @@ uint32_t WDT_GetResetTimeMs(void);
 bool WDT_StartWithResetTime(uint32_t InterruptTimeMs, uint32_t ResetTimeMs, WDTMode_TypeDef Mode);
 #endif
 
+#if (WDT_SUPPORT_RESET == 1)
+/**
+ * @brief Force a WDT timeout as soon as possible.
+ *
+ * @param[in]  Mode  Refer to @ref WDTMode_TypeDef. INTERRUPT_CPU triggers the WDT interrupt,
+ *                   other modes trigger the reset.
+ */
+void WDT_Reset(WDTMode_TypeDef Mode);
+#endif
+
 #if (WDT_SUPPORT_RECORD_TIMEOUT == 1)
 /**
  * @brief Get last WDT timeout mode.

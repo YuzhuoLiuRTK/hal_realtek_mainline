@@ -61,6 +61,8 @@ extern "C" {
 #define TIMER_SUPPORT_CLEAR_COUNTER                   (0)
 
 #define TIMER_SUPPORT_RAP_FUNCTION                    (1)
+#define TIMER_SUPPORT_RAP_ACTION_PAUSE                (1)
+#define TIMER_SUPPORT_RAP_ACTION_CLEAR_COUNTER        (0)
 #define TIMER_SUPPORT_AUTO_CLOCK                      (1)
 
 /*============================================================================*

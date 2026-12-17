@@ -443,7 +443,7 @@ typedef enum
 typedef enum
 {
     SPI_REPEAT_WRAPPER_FIFO = 0x00, /**< Repeat data output from wrapper FIFO. */
-    SPI_REPEAT_NORMAL_FIFO = 0x01,  /**< Repeat data output from SPI data register. */
+    SPI_REPEAT_DATA_REG = 0x01,     /**< Repeat data output from SPI_WRAP_DATA_0 / SPI_WRAP_DATA_1. */
 } SPIRepeatMode_TypeDef;
 
 /** @} */ /* End of group SPI_REPEAT_REG_MODE */
@@ -461,7 +461,20 @@ typedef enum
 {
     SPI_REPEAT_SIZE_8BIT = 0x00,  /**< 8bit mode. */
     SPI_REPEAT_SIZE_16BIT = 0x01, /**< 16bit mode. */
+#if (SPI_SUPPORT_REPEAT_SIZE_32BIT == 1)
+    SPI_REPEAT_SIZE_32BIT = 0x02, /**< 32bit mode. */
+#endif
 } SPIRepeatSize_TypeDef;
+
+/** @brief Check if the input parameter is valid. @hideinitializer */
+#if (SPI_SUPPORT_REPEAT_SIZE_32BIT == 1)
+#define IS_SPI_REPEAT_SIZE(SIZE) (((SIZE) == SPI_REPEAT_SIZE_8BIT) || \
+                                  ((SIZE) == SPI_REPEAT_SIZE_16BIT) || \
+                                  ((SIZE) == SPI_REPEAT_SIZE_32BIT))
+#else
+#define IS_SPI_REPEAT_SIZE(SIZE) (((SIZE) == SPI_REPEAT_SIZE_8BIT) || \
+                                  ((SIZE) == SPI_REPEAT_SIZE_16BIT))
+#endif
 
 /** @} */ /* End of group SPI_REPEAT_TRANSFER_SIZE */
 
@@ -1428,6 +1441,11 @@ void SPI_SetRepeatMode(SPI_TypeDef *SPIx, SPIRepeatMode_TypeDef mode);
 /**
  * @brief Set the SPI repeat transfer size.
  *
+ * @note  SPI_WRAP_CTRL repeat_size (bit 8) selects 8bit / 16bit, and on chips
+ *        with SPI_SUPPORT_REPEAT_SIZE_32BIT repeat_size_1 (bit 10) selects
+ *        32bit. Bit 0 of size is written to repeat_size and bit 1 to
+ *        repeat_size_1.
+ *
  * @param[in] SPIx  Select the SPI peripheral, refer to @ref SPI_DECLARATION.
  * @param[in] size  Repeat transfer size. Refer to @ref SPIRepeatSize_TypeDef.
  *
@@ -1436,6 +1454,9 @@ void SPI_SetRepeatSize(SPI_TypeDef *SPIx, SPIRepeatSize_TypeDef size);
 
 /**
  * @brief Send repeat data through the SPIx peripheral.
+ *
+ * @note  On RTL87x3K AP, SPI1 has no repeat data registers (0x248 / 0x24C
+ *        are reserved), so this function has no effect on SPI1 and SPI1_HS.
  *
  * @param[in] SPIx   Select the SPI peripheral, refer to @ref SPI_DECLARATION.
  * @param[in] data_l Lower data to be repeated.

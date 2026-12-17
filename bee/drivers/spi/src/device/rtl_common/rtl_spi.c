@@ -37,6 +37,18 @@ extern void SPI_SPI2AHBBridgeConfig(FunctionalState NewState);
 #if (SPI3_SUPPORT_HS == 1)
 extern void SPI_SPI3AHBBridgeConfig(FunctionalState NewState);
 #endif
+#if (SPI4_SUPPORT_HS == 1)
+extern void SPI_SPI4AHBBridgeConfig(FunctionalState NewState);
+#endif
+#if (SPI5_SUPPORT_HS == 1)
+extern void SPI_SPI5AHBBridgeConfig(FunctionalState NewState);
+#endif
+#if (SPI6_SUPPORT_HS == 1)
+extern void SPI_SPI6AHBBridgeConfig(FunctionalState NewState);
+#endif
+#if (SPI7_SUPPORT_HS == 1)
+extern void SPI_SPI7AHBBridgeConfig(FunctionalState NewState);
+#endif
 
 #if (SPI_SUPPORT_WRAP_MODE == 1) && (SPI_WRAP_MODE_RX_THD_LIMIT == 1)
 /**
@@ -93,8 +105,7 @@ void SPI_DeInit(SPI_TypeDef *SPIx)
 #ifdef SPI1_SLAVE
     if (SPIx == SPI1_SLAVE)
     {
-        /* TODO: enable once SENSOR-core RCC exports SPI1_SLAVE_CLOCK */
-        /* RCC_ClockCmd(SPI1_SLAVE_CLOCK, DISABLE); */
+        RCC_ClockCmd(SPI1_SLAVE_CLOCK, DISABLE);
         return;
     }
 #endif
@@ -122,32 +133,28 @@ void SPI_DeInit(SPI_TypeDef *SPIx)
 #ifdef SPI4
     if (SPIx == SPI4)
     {
-        /* TODO: enable once SENSOR-core RCC exports SPI4_CLOCK */
-        /* RCC_ClockCmd(SPI4_CLOCK, DISABLE); */
+        RCC_ClockCmd(SPI4_CLOCK, DISABLE);
         return;
     }
 #endif
 #ifdef SPI5
     if (SPIx == SPI5)
     {
-        /* TODO: enable once SENSOR-core RCC exports SPI5_CLOCK */
-        /* RCC_ClockCmd(SPI5_CLOCK, DISABLE); */
+        RCC_ClockCmd(SPI5_CLOCK, DISABLE);
         return;
     }
 #endif
 #ifdef SPI6
     if (SPIx == SPI6)
     {
-        /* TODO: enable once SENSOR-core RCC exports SPI6_CLOCK */
-        /* RCC_ClockCmd(SPI6_CLOCK, DISABLE); */
+        RCC_ClockCmd(SPI6_CLOCK, DISABLE);
         return;
     }
 #endif
 #ifdef SPI7
     if (SPIx == SPI7)
     {
-        /* TODO: enable once SENSOR-core RCC exports SPI7_CLOCK */
-        /* RCC_ClockCmd(SPI7_CLOCK, DISABLE); */
+        RCC_ClockCmd(SPI7_CLOCK, DISABLE);
         return;
     }
 #endif
@@ -233,6 +240,46 @@ void SPI_Init(SPI_TypeDef *SPIx, SPI_InitTypeDef *SPI_InitStruct)
         else if (SPIx == SPI3_HS)
         {
             SPI_SPI3AHBBridgeConfig(ENABLE);
+        }
+#endif
+#if (SPI4_SUPPORT_HS == 1)
+        if (SPIx == SPI4)
+        {
+            SPI_SPI4AHBBridgeConfig(DISABLE);
+        }
+        else if (SPIx == SPI4_HS)
+        {
+            SPI_SPI4AHBBridgeConfig(ENABLE);
+        }
+#endif
+#if (SPI5_SUPPORT_HS == 1)
+        if (SPIx == SPI5)
+        {
+            SPI_SPI5AHBBridgeConfig(DISABLE);
+        }
+        else if (SPIx == SPI5_HS)
+        {
+            SPI_SPI5AHBBridgeConfig(ENABLE);
+        }
+#endif
+#if (SPI6_SUPPORT_HS == 1)
+        if (SPIx == SPI6)
+        {
+            SPI_SPI6AHBBridgeConfig(DISABLE);
+        }
+        else if (SPIx == SPI6_HS)
+        {
+            SPI_SPI6AHBBridgeConfig(ENABLE);
+        }
+#endif
+#if (SPI7_SUPPORT_HS == 1)
+        if (SPIx == SPI7)
+        {
+            SPI_SPI7AHBBridgeConfig(DISABLE);
+        }
+        else if (SPIx == SPI7_HS)
+        {
+            SPI_SPI7AHBBridgeConfig(ENABLE);
         }
 #endif
         /* Configure SPI master mode parameters */
@@ -1488,9 +1535,14 @@ void SPI_SetRepeatSize(SPI_TypeDef *SPIx, SPIRepeatSize_TypeDef size)
 {
     /* Check the parameters */
     assert_param(IS_SPI_ALL_PERIPH(SPIx));
+    assert_param(IS_SPI_REPEAT_SIZE(size));
 
     SPI_WRAP_CTRL_TypeDef spi_0x200 = {.d32 = SPIx->SPI_WRAP_CTRL};
-    spi_0x200.b.repeat_size = size;
+    /* repeat_size: 0 for 8bit, 1 for 16bit. repeat_size_1: 1 for 32bit. */
+    spi_0x200.b.repeat_size = size & 0x1;
+#if (SPI_SUPPORT_REPEAT_SIZE_32BIT == 1)
+    spi_0x200.b.repeat_size_1 = (size >> 1) & 0x1;
+#endif
     SPIx->SPI_WRAP_CTRL = spi_0x200.d32;
 }
 

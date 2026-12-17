@@ -29,7 +29,7 @@ extern "C" {
 /**
  * @brief Start LPWDT. This function will enable LPWDT clock, set and start LPWDT.
  *
- * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION
+ * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION.
  * @param[in]  TimeMs  LPWDT Timeout Time. Unit: ms.
  * @param[in]  Mode    Refer to @ref WDTMode_TypeDef. If the Reset LPWDT operation is not performed within the Timeout period,
  *                     the configured mode operation will be executed.
@@ -43,28 +43,28 @@ bool LPWDT_Start(LPWDT_TypeDef *LPWDTx, uint32_t TimeMs, WDTMode_TypeDef Mode);
 /**
  * @brief Enable LPWDT.
  *
- * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION
+ * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION.
  */
 void LPWDT_Enable(LPWDT_TypeDef *LPWDTx);
 
 /**
  * @brief Disable LPWDT.
  *
- * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION
+ * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION.
  */
 void LPWDT_Disable(LPWDT_TypeDef *LPWDTx);
 
 /**
  * @brief Kick Watchdog to restart LPWDT.
  *
- * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION
+ * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION.
  */
 void LPWDT_Kick(LPWDT_TypeDef *LPWDTx);
 
 /**
  * @brief Check if the LPWDT is working.
  *
- * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION
+ * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION.
  *
  * @return LPWDT operating status.
  * @retval true   LPWDT is enabled.
@@ -75,7 +75,7 @@ bool LPWDT_IsEnable(LPWDT_TypeDef *LPWDTx);
 /**
  * @brief Get the current LPWDT timeout value in milliseconds.
  *
- * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION
+ * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION.
  *
  * @return LPWDT timeout duration in milliseconds.
  */
@@ -84,7 +84,7 @@ uint32_t LPWDT_GetTimeoutMs(LPWDT_TypeDef *LPWDTx);
 /**
  * @brief Get LPWDT mode.
  *
- * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION
+ * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION.
  *
  * @return LPWDT mode.
  * @retval RESET_ALL               Reset all.
@@ -98,7 +98,7 @@ WDTMode_TypeDef LPWDT_GetMode(LPWDT_TypeDef *LPWDTx);
 /**
  * @brief Get LPWDT current count.
  *
- * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION
+ * @param[in]  LPWDTx  Refer to @ref LPWDT_DECLARATION.
  *
  * @return Current count.
  */

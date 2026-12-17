@@ -26,6 +26,10 @@ extern "C" {
 #define UART_SUPPORT_HALF_WORD              (0)
 #define UART_SUPPORT_CLEAR_TX_FIFO          (1)
 #define UART_SUPPORT_AUTO_CLOCK             (1)
+#define UART_SUPPORT_RX_STATUS              (0)
+#define UART_SUPPORT_GET_BAUD_SETTINGS      (0)
+#define UART_TX_FIFO_SIZE                   16
+#define UART_RX_FIFO_SIZE                   32
 
 /*============================================================================*
  *                          UART Registers Memory Map

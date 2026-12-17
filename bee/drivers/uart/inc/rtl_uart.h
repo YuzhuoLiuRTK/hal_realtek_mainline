@@ -29,16 +29,6 @@ extern "C" {
  * @{
  */
 /**
- * @defgroup    UART_FIFO_SIZE UART FIFO Size
-  * @brief UART FIFO Size.
- * @{
- */
-#define UART_TX_FIFO_SIZE           16      /**< UART TX FIFO size is 16. */
-#define UART_RX_FIFO_SIZE           32      /**< UART RX FIFO size is 32. */
-
-/** @} */ /* End of group UART_FIFO_SIZE */
-
-/**
  * @defgroup    UART_BAUDRATE UART Baudrate
   * @brief UART Baudrate.
  * @{
@@ -234,6 +224,9 @@ typedef enum
 #if (UART_SUPPORT_CTS_TOGGLE == 1)
 #define UART_FLAG_CTS_TOGGLE            (BIT12)    /**< UART CTS toggle interrupt flag. */
 #endif
+#if (UART_SUPPORT_RX_STATUS == 1)
+#define UART_FLAG_RX_STS                (BIT13)    /**< UART Rx status flag, 0: RX is receiving data, 1: Idle. */
+#endif
 
 /** @brief Check if the input parameter is valid. @hideinitializer */
 #define IS_UART_GET_FLAG(FLAG)        (((FLAG) == UART_FLAG_RX_DATA_AVA) || \
@@ -247,7 +240,8 @@ typedef enum
                                        ((FLAG) == UART_FLAG_RX_IDLE) || \
                                        ((FLAG) == UART_FLAG_TX_DONE) || \
                                        ((FLAG) == UART_FLAG_TX_THD) || \
-                                       ((FLAG) == UART_FLAG_CTS_TOGGLE))
+                                       ((FLAG) == UART_FLAG_CTS_TOGGLE) || \
+                                       ((FLAG) == UART_FLAG_RX_STS))
 
 /** @} */ /* End of group UART_FLAG */
 
@@ -581,6 +575,7 @@ void UART_ClearINT(UART_TypeDef *UARTx, uint32_t UART_FLAG);
  *                       - UART_FLAG_TX_DONE: UART Tx done (TX shift register empty and TX FIFO empty) interrupt flag.
  *                       - UART_FLAG_TX_THD: UART Tx threshold interrupt flag.
  *                       - UART_FLAG_CTS_TOGGLE: UART CTS toggle interrupt flag.
+ *                       - UART_FLAG_RX_STS: UART Rx status flag, 0: RX is receiving data, 1: Idle.
  *
  * @return The specified UART interrupt status. Refer to @ref FlagStatus.
  * @retval SET    The interrupt status is set.
@@ -1105,8 +1100,8 @@ void UART_ClockAutoModeCmd(UART_TypeDef *UARTx, FunctionalState Newstate);
  * @param[in] NewState  Enable or disable the RAP mode of the specified UART peripheral.
  *
  * @return The execution result when config RAP mode.
- * @retval SET    Config RAP mode successfully.
- * @retval RESET  Config RAP mode failed, which means the UART does not support RAP mode.
+ * @retval true   Config RAP mode successfully.
+ * @retval false  Config RAP mode failed, which means the UART does not support RAP mode.
  *
  * <b>Example usage</b>
  * @code{.c}
@@ -1116,7 +1111,7 @@ void UART_ClockAutoModeCmd(UART_TypeDef *UARTx, FunctionalState Newstate);
  * }
  * @endcode
  */
-FlagStatus UART_RAPModeCmd(UART_TypeDef *UARTx, FunctionalState NewState);
+bool UART_RAPModeCmd(UART_TypeDef *UARTx, FunctionalState NewState);
 #endif
 
 #if (UART_SUPPORT_CTS_TOGGLE == 1)

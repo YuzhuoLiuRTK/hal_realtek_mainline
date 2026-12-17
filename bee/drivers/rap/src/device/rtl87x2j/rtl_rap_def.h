@@ -58,12 +58,12 @@ typedef struct
     __IO uint32_t TIM2_CH0_EVNT_LATCH_CNT0_FIFO_MET_TH_PUB_EN;      /*!< 0x38 */
     __IO uint32_t TIM2_CH0_EVNT_STOP_PUB_EN;                        /*!< 0x3C */
     __IO uint32_t TIM2_CH0_EVNT_TIMEOUT_PUB_EN;                     /*!< 0x40 */
-    __IO uint32_t TIM2_CH0_TASK_DISABLE_SUB_EN;                     /*!< 0x44 */
-    __IO uint32_t TIM2_CH0_TASK_PAUSE_SUB_EN;                       /*!< 0x48 */
-    __IO uint32_t TIM2_CH0_TASK_START_SUB_EN;                       /*!< 0x4C */
+    __IO uint32_t TIM2_CH0_ACTION_DISABLE_SUB_EN;                   /*!< 0x44 */
+    __IO uint32_t TIM2_CH0_ACTION_PAUSE_SUB_EN;                     /*!< 0x48 */
+    __IO uint32_t TIM2_CH0_ACTION_START_SUB_EN;                     /*!< 0x4C */
     __IO uint32_t RESERVED_50;
     __IO uint32_t KEYSCAN_EVNT_MANUAL_DONE_PUB_EN;                  /*!< 0x54 */
-    __IO uint32_t KEYSCAN_TASK_MANUAL_SUB_EN;                       /*!< 0x58 */
+    __IO uint32_t KEYSCAN_ACTION_MANUAL_SUB_EN;                     /*!< 0x58 */
     __IO uint32_t RESERVED_5C_118[13];
     __IO uint32_t TIM1_CH0_EVNT_ACTIVE_PUB_EN;                      /*!< 0x90 */
     __IO uint32_t TIM1_CH0_EVNT_STOP_PUB_EN;                        /*!< 0x94 */
@@ -93,33 +93,33 @@ typedef struct
     __IO uint32_t TIM1_CH8_EVNT_STOP_PUB_EN;                        /*!< 0xF4 */
     __IO uint32_t TIM1_CH8_EVNT_TIMEOUT_PUB_EN;                     /*!< 0xF8 */
     __IO uint32_t RESERVED_FC_10C[5];
-    __IO uint32_t TIM1_CH0_TASK_DISABLE_SUB_EN;                     /*!< 0x110 */
-    __IO uint32_t TIM1_CH0_TASK_PAUSE_SUB_EN;                       /*!< 0x114 */
-    __IO uint32_t TIM1_CH0_TASK_START_SUB_EN;                       /*!< 0x118 */
-    __IO uint32_t TIM1_CH1_TASK_DISABLE_SUB_EN;                     /*!< 0x11C */
-    __IO uint32_t TIM1_CH1_TASK_PAUSE_SUB_EN;                       /*!< 0x120 */
-    __IO uint32_t TIM1_CH1_TASK_START_SUB_EN;                       /*!< 0x124 */
-    __IO uint32_t TIM1_CH2_TASK_DISABLE_SUB_EN;                     /*!< 0x128 */
-    __IO uint32_t TIM1_CH2_TASK_PAUSE_SUB_EN;                       /*!< 0x12C */
-    __IO uint32_t TIM1_CH2_TASK_START_SUB_EN;                       /*!< 0x130 */
-    __IO uint32_t TIM1_CH3_TASK_DISABLE_SUB_EN;                     /*!< 0x134 */
-    __IO uint32_t TIM1_CH3_TASK_PAUSE_SUB_EN;                       /*!< 0x138 */
-    __IO uint32_t TIM1_CH3_TASK_START_SUB_EN;                       /*!< 0x13C */
-    __IO uint32_t TIM1_CH4_TASK_DISABLE_SUB_EN;                     /*!< 0x140 */
-    __IO uint32_t TIM1_CH4_TASK_PAUSE_SUB_EN;                       /*!< 0x144 */
-    __IO uint32_t TIM1_CH4_TASK_START_SUB_EN;                       /*!< 0x148 */
-    __IO uint32_t TIM1_CH5_TASK_DISABLE_SUB_EN;                     /*!< 0x14C */
-    __IO uint32_t TIM1_CH5_TASK_PAUSE_SUB_EN;                       /*!< 0x150 */
-    __IO uint32_t TIM1_CH5_TASK_START_SUB_EN;                       /*!< 0x154 */
-    __IO uint32_t TIM1_CH6_TASK_DISABLE_SUB_EN;                     /*!< 0x158 */
-    __IO uint32_t TIM1_CH6_TASK_PAUSE_SUB_EN;                       /*!< 0x15C */
-    __IO uint32_t TIM1_CH6_TASK_START_SUB_EN;                       /*!< 0x160 */
-    __IO uint32_t TIM1_CH7_TASK_DISABLE_SUB_EN;                     /*!< 0x164 */
-    __IO uint32_t TIM1_CH7_TASK_PAUSE_SUB_EN;                       /*!< 0x168 */
-    __IO uint32_t TIM1_CH7_TASK_START_SUB_EN;                       /*!< 0x16C */
-    __IO uint32_t TIM1_CH8_TASK_DISABLE_SUB_EN;                     /*!< 0x170 */
-    __IO uint32_t TIM1_CH8_TASK_PAUSE_SUB_EN;                       /*!< 0x174 */
-    __IO uint32_t TIM1_CH8_TASK_START_SUB_EN;                       /*!< 0x178 */
+    __IO uint32_t TIM1_CH0_ACTION_DISABLE_SUB_EN;                   /*!< 0x110 */
+    __IO uint32_t TIM1_CH0_ACTION_PAUSE_SUB_EN;                     /*!< 0x114 */
+    __IO uint32_t TIM1_CH0_ACTION_START_SUB_EN;                     /*!< 0x118 */
+    __IO uint32_t TIM1_CH1_ACTION_DISABLE_SUB_EN;                   /*!< 0x11C */
+    __IO uint32_t TIM1_CH1_ACTION_PAUSE_SUB_EN;                     /*!< 0x120 */
+    __IO uint32_t TIM1_CH1_ACTION_START_SUB_EN;                     /*!< 0x124 */
+    __IO uint32_t TIM1_CH2_ACTION_DISABLE_SUB_EN;                   /*!< 0x128 */
+    __IO uint32_t TIM1_CH2_ACTION_PAUSE_SUB_EN;                     /*!< 0x12C */
+    __IO uint32_t TIM1_CH2_ACTION_START_SUB_EN;                     /*!< 0x130 */
+    __IO uint32_t TIM1_CH3_ACTION_DISABLE_SUB_EN;                   /*!< 0x134 */
+    __IO uint32_t TIM1_CH3_ACTION_PAUSE_SUB_EN;                     /*!< 0x138 */
+    __IO uint32_t TIM1_CH3_ACTION_START_SUB_EN;                     /*!< 0x13C */
+    __IO uint32_t TIM1_CH4_ACTION_DISABLE_SUB_EN;                   /*!< 0x140 */
+    __IO uint32_t TIM1_CH4_ACTION_PAUSE_SUB_EN;                     /*!< 0x144 */
+    __IO uint32_t TIM1_CH4_ACTION_START_SUB_EN;                     /*!< 0x148 */
+    __IO uint32_t TIM1_CH5_ACTION_DISABLE_SUB_EN;                   /*!< 0x14C */
+    __IO uint32_t TIM1_CH5_ACTION_PAUSE_SUB_EN;                     /*!< 0x150 */
+    __IO uint32_t TIM1_CH5_ACTION_START_SUB_EN;                     /*!< 0x154 */
+    __IO uint32_t TIM1_CH6_ACTION_DISABLE_SUB_EN;                   /*!< 0x158 */
+    __IO uint32_t TIM1_CH6_ACTION_PAUSE_SUB_EN;                     /*!< 0x15C */
+    __IO uint32_t TIM1_CH6_ACTION_START_SUB_EN;                     /*!< 0x160 */
+    __IO uint32_t TIM1_CH7_ACTION_DISABLE_SUB_EN;                   /*!< 0x164 */
+    __IO uint32_t TIM1_CH7_ACTION_PAUSE_SUB_EN;                     /*!< 0x168 */
+    __IO uint32_t TIM1_CH7_ACTION_START_SUB_EN;                     /*!< 0x16C */
+    __IO uint32_t TIM1_CH8_ACTION_DISABLE_SUB_EN;                   /*!< 0x170 */
+    __IO uint32_t TIM1_CH8_ACTION_PAUSE_SUB_EN;                     /*!< 0x174 */
+    __IO uint32_t TIM1_CH8_ACTION_START_SUB_EN;                     /*!< 0x178 */
     __IO uint32_t RESERVED_17C_18C[5];
     __IO uint32_t GPIO0_0_EVNT_PUB_EN;                              /*!< 0x190 */
     __IO uint32_t GPIO0_1_EVNT_PUB_EN;                              /*!< 0x194 */
@@ -172,189 +172,189 @@ typedef struct
     __IO uint32_t GPIO0_48_EVNT_PUB_EN;                             /*!< 0x250 */
     __IO uint32_t GPIO0_49_EVNT_PUB_EN;                             /*!< 0x254 */
     __IO uint32_t RESERVED_258_42C[118];
-    __IO uint32_t GPIO0_0_TASK_DRCLR_SUB_EN;                        /*!< 0x430 */
-    __IO uint32_t GPIO0_1_TASK_DRCLR_SUB_EN;                        /*!< 0x434 */
-    __IO uint32_t GPIO0_2_TASK_DRCLR_SUB_EN;                        /*!< 0x438 */
-    __IO uint32_t GPIO0_3_TASK_DRCLR_SUB_EN;                        /*!< 0x43C */
-    __IO uint32_t GPIO0_4_TASK_DRCLR_SUB_EN;                        /*!< 0x440 */
-    __IO uint32_t GPIO0_5_TASK_DRCLR_SUB_EN;                        /*!< 0x444 */
-    __IO uint32_t GPIO0_6_TASK_DRCLR_SUB_EN;                        /*!< 0x448 */
-    __IO uint32_t GPIO0_7_TASK_DRCLR_SUB_EN;                        /*!< 0x44C */
-    __IO uint32_t GPIO0_8_TASK_DRCLR_SUB_EN;                        /*!< 0x450 */
-    __IO uint32_t GPIO0_9_TASK_DRCLR_SUB_EN;                        /*!< 0x454 */
-    __IO uint32_t GPIO0_10_TASK_DRCLR_SUB_EN;                       /*!< 0x458 */
-    __IO uint32_t GPIO0_11_TASK_DRCLR_SUB_EN;                       /*!< 0x45C */
-    __IO uint32_t GPIO0_12_TASK_DRCLR_SUB_EN;                       /*!< 0x460 */
-    __IO uint32_t GPIO0_13_TASK_DRCLR_SUB_EN;                       /*!< 0x464 */
-    __IO uint32_t GPIO0_14_TASK_DRCLR_SUB_EN;                       /*!< 0x468 */
-    __IO uint32_t GPIO0_15_TASK_DRCLR_SUB_EN;                       /*!< 0x46C */
-    __IO uint32_t GPIO0_16_TASK_DRCLR_SUB_EN;                       /*!< 0x470 */
-    __IO uint32_t GPIO0_17_TASK_DRCLR_SUB_EN;                       /*!< 0x474 */
-    __IO uint32_t GPIO0_18_TASK_DRCLR_SUB_EN;                       /*!< 0x478 */
-    __IO uint32_t GPIO0_19_TASK_DRCLR_SUB_EN;                       /*!< 0x47C */
-    __IO uint32_t GPIO0_20_TASK_DRCLR_SUB_EN;                       /*!< 0x480 */
-    __IO uint32_t GPIO0_21_TASK_DRCLR_SUB_EN;                       /*!< 0x484 */
-    __IO uint32_t GPIO0_22_TASK_DRCLR_SUB_EN;                       /*!< 0x488 */
-    __IO uint32_t GPIO0_23_TASK_DRCLR_SUB_EN;                       /*!< 0x48C */
-    __IO uint32_t GPIO0_24_TASK_DRCLR_SUB_EN;                       /*!< 0x490 */
-    __IO uint32_t GPIO0_25_TASK_DRCLR_SUB_EN;                       /*!< 0x494 */
-    __IO uint32_t GPIO0_26_TASK_DRCLR_SUB_EN;                       /*!< 0x498 */
-    __IO uint32_t GPIO0_27_TASK_DRCLR_SUB_EN;                       /*!< 0x49C */
-    __IO uint32_t GPIO0_28_TASK_DRCLR_SUB_EN;                       /*!< 0x4A0 */
-    __IO uint32_t GPIO0_29_TASK_DRCLR_SUB_EN;                       /*!< 0x4A4 */
-    __IO uint32_t GPIO0_30_TASK_DRCLR_SUB_EN;                       /*!< 0x4A8 */
-    __IO uint32_t GPIO0_31_TASK_DRCLR_SUB_EN;                       /*!< 0x4AC */
-    __IO uint32_t GPIO0_32_TASK_DRCLR_SUB_EN;                       /*!< 0x4B0 */
-    __IO uint32_t GPIO0_33_TASK_DRCLR_SUB_EN;                       /*!< 0x4B4 */
-    __IO uint32_t GPIO0_34_TASK_DRCLR_SUB_EN;                       /*!< 0x4B8 */
-    __IO uint32_t GPIO0_35_TASK_DRCLR_SUB_EN;                       /*!< 0x4BC */
-    __IO uint32_t GPIO0_36_TASK_DRCLR_SUB_EN;                       /*!< 0x4C0 */
-    __IO uint32_t GPIO0_37_TASK_DRCLR_SUB_EN;                       /*!< 0x4C4 */
-    __IO uint32_t GPIO0_38_TASK_DRCLR_SUB_EN;                       /*!< 0x4C8 */
-    __IO uint32_t GPIO0_39_TASK_DRCLR_SUB_EN;                       /*!< 0x4CC */
-    __IO uint32_t GPIO0_40_TASK_DRCLR_SUB_EN;                       /*!< 0x4D0 */
-    __IO uint32_t GPIO0_41_TASK_DRCLR_SUB_EN;                       /*!< 0x4D4 */
-    __IO uint32_t GPIO0_42_TASK_DRCLR_SUB_EN;                       /*!< 0x4D8 */
-    __IO uint32_t GPIO0_43_TASK_DRCLR_SUB_EN;                       /*!< 0x4DC */
-    __IO uint32_t GPIO0_44_TASK_DRCLR_SUB_EN;                       /*!< 0x4E0 */
-    __IO uint32_t GPIO0_45_TASK_DRCLR_SUB_EN;                       /*!< 0x4E4 */
-    __IO uint32_t GPIO0_46_TASK_DRCLR_SUB_EN;                       /*!< 0x4E8 */
-    __IO uint32_t GPIO0_47_TASK_DRCLR_SUB_EN;                       /*!< 0x4EC */
-    __IO uint32_t GPIO0_48_TASK_DRCLR_SUB_EN;                       /*!< 0x4F0 */
-    __IO uint32_t GPIO0_49_TASK_DRCLR_SUB_EN;                       /*!< 0x4F4 */
+    __IO uint32_t GPIO0_0_ACTION_DRCLR_SUB_EN;                      /*!< 0x430 */
+    __IO uint32_t GPIO0_1_ACTION_DRCLR_SUB_EN;                      /*!< 0x434 */
+    __IO uint32_t GPIO0_2_ACTION_DRCLR_SUB_EN;                      /*!< 0x438 */
+    __IO uint32_t GPIO0_3_ACTION_DRCLR_SUB_EN;                      /*!< 0x43C */
+    __IO uint32_t GPIO0_4_ACTION_DRCLR_SUB_EN;                      /*!< 0x440 */
+    __IO uint32_t GPIO0_5_ACTION_DRCLR_SUB_EN;                      /*!< 0x444 */
+    __IO uint32_t GPIO0_6_ACTION_DRCLR_SUB_EN;                      /*!< 0x448 */
+    __IO uint32_t GPIO0_7_ACTION_DRCLR_SUB_EN;                      /*!< 0x44C */
+    __IO uint32_t GPIO0_8_ACTION_DRCLR_SUB_EN;                      /*!< 0x450 */
+    __IO uint32_t GPIO0_9_ACTION_DRCLR_SUB_EN;                      /*!< 0x454 */
+    __IO uint32_t GPIO0_10_ACTION_DRCLR_SUB_EN;                     /*!< 0x458 */
+    __IO uint32_t GPIO0_11_ACTION_DRCLR_SUB_EN;                     /*!< 0x45C */
+    __IO uint32_t GPIO0_12_ACTION_DRCLR_SUB_EN;                     /*!< 0x460 */
+    __IO uint32_t GPIO0_13_ACTION_DRCLR_SUB_EN;                     /*!< 0x464 */
+    __IO uint32_t GPIO0_14_ACTION_DRCLR_SUB_EN;                     /*!< 0x468 */
+    __IO uint32_t GPIO0_15_ACTION_DRCLR_SUB_EN;                     /*!< 0x46C */
+    __IO uint32_t GPIO0_16_ACTION_DRCLR_SUB_EN;                     /*!< 0x470 */
+    __IO uint32_t GPIO0_17_ACTION_DRCLR_SUB_EN;                     /*!< 0x474 */
+    __IO uint32_t GPIO0_18_ACTION_DRCLR_SUB_EN;                     /*!< 0x478 */
+    __IO uint32_t GPIO0_19_ACTION_DRCLR_SUB_EN;                     /*!< 0x47C */
+    __IO uint32_t GPIO0_20_ACTION_DRCLR_SUB_EN;                     /*!< 0x480 */
+    __IO uint32_t GPIO0_21_ACTION_DRCLR_SUB_EN;                     /*!< 0x484 */
+    __IO uint32_t GPIO0_22_ACTION_DRCLR_SUB_EN;                     /*!< 0x488 */
+    __IO uint32_t GPIO0_23_ACTION_DRCLR_SUB_EN;                     /*!< 0x48C */
+    __IO uint32_t GPIO0_24_ACTION_DRCLR_SUB_EN;                     /*!< 0x490 */
+    __IO uint32_t GPIO0_25_ACTION_DRCLR_SUB_EN;                     /*!< 0x494 */
+    __IO uint32_t GPIO0_26_ACTION_DRCLR_SUB_EN;                     /*!< 0x498 */
+    __IO uint32_t GPIO0_27_ACTION_DRCLR_SUB_EN;                     /*!< 0x49C */
+    __IO uint32_t GPIO0_28_ACTION_DRCLR_SUB_EN;                     /*!< 0x4A0 */
+    __IO uint32_t GPIO0_29_ACTION_DRCLR_SUB_EN;                     /*!< 0x4A4 */
+    __IO uint32_t GPIO0_30_ACTION_DRCLR_SUB_EN;                     /*!< 0x4A8 */
+    __IO uint32_t GPIO0_31_ACTION_DRCLR_SUB_EN;                     /*!< 0x4AC */
+    __IO uint32_t GPIO0_32_ACTION_DRCLR_SUB_EN;                     /*!< 0x4B0 */
+    __IO uint32_t GPIO0_33_ACTION_DRCLR_SUB_EN;                     /*!< 0x4B4 */
+    __IO uint32_t GPIO0_34_ACTION_DRCLR_SUB_EN;                     /*!< 0x4B8 */
+    __IO uint32_t GPIO0_35_ACTION_DRCLR_SUB_EN;                     /*!< 0x4BC */
+    __IO uint32_t GPIO0_36_ACTION_DRCLR_SUB_EN;                     /*!< 0x4C0 */
+    __IO uint32_t GPIO0_37_ACTION_DRCLR_SUB_EN;                     /*!< 0x4C4 */
+    __IO uint32_t GPIO0_38_ACTION_DRCLR_SUB_EN;                     /*!< 0x4C8 */
+    __IO uint32_t GPIO0_39_ACTION_DRCLR_SUB_EN;                     /*!< 0x4CC */
+    __IO uint32_t GPIO0_40_ACTION_DRCLR_SUB_EN;                     /*!< 0x4D0 */
+    __IO uint32_t GPIO0_41_ACTION_DRCLR_SUB_EN;                     /*!< 0x4D4 */
+    __IO uint32_t GPIO0_42_ACTION_DRCLR_SUB_EN;                     /*!< 0x4D8 */
+    __IO uint32_t GPIO0_43_ACTION_DRCLR_SUB_EN;                     /*!< 0x4DC */
+    __IO uint32_t GPIO0_44_ACTION_DRCLR_SUB_EN;                     /*!< 0x4E0 */
+    __IO uint32_t GPIO0_45_ACTION_DRCLR_SUB_EN;                     /*!< 0x4E4 */
+    __IO uint32_t GPIO0_46_ACTION_DRCLR_SUB_EN;                     /*!< 0x4E8 */
+    __IO uint32_t GPIO0_47_ACTION_DRCLR_SUB_EN;                     /*!< 0x4EC */
+    __IO uint32_t GPIO0_48_ACTION_DRCLR_SUB_EN;                     /*!< 0x4F0 */
+    __IO uint32_t GPIO0_49_ACTION_DRCLR_SUB_EN;                     /*!< 0x4F4 */
     __IO uint32_t RESERVED_4F8_50C[6];
-    __IO uint32_t GPIO0_0_TASK_DRSET_SUB_EN;                        /*!< 0x510 */
-    __IO uint32_t GPIO0_1_TASK_DRSET_SUB_EN;                        /*!< 0x514 */
-    __IO uint32_t GPIO0_2_TASK_DRSET_SUB_EN;                        /*!< 0x518 */
-    __IO uint32_t GPIO0_3_TASK_DRSET_SUB_EN;                        /*!< 0x51C */
-    __IO uint32_t GPIO0_4_TASK_DRSET_SUB_EN;                        /*!< 0x520 */
-    __IO uint32_t GPIO0_5_TASK_DRSET_SUB_EN;                        /*!< 0x524 */
-    __IO uint32_t GPIO0_6_TASK_DRSET_SUB_EN;                        /*!< 0x528 */
-    __IO uint32_t GPIO0_7_TASK_DRSET_SUB_EN;                        /*!< 0x52C */
-    __IO uint32_t GPIO0_8_TASK_DRSET_SUB_EN;                        /*!< 0x530 */
-    __IO uint32_t GPIO0_9_TASK_DRSET_SUB_EN;                        /*!< 0x534 */
-    __IO uint32_t GPIO0_10_TASK_DRSET_SUB_EN;                       /*!< 0x538 */
-    __IO uint32_t GPIO0_11_TASK_DRSET_SUB_EN;                       /*!< 0x53C */
-    __IO uint32_t GPIO0_12_TASK_DRSET_SUB_EN;                       /*!< 0x540 */
-    __IO uint32_t GPIO0_13_TASK_DRSET_SUB_EN;                       /*!< 0x544 */
-    __IO uint32_t GPIO0_14_TASK_DRSET_SUB_EN;                       /*!< 0x548 */
-    __IO uint32_t GPIO0_15_TASK_DRSET_SUB_EN;                       /*!< 0x54C */
-    __IO uint32_t GPIO0_16_TASK_DRSET_SUB_EN;                       /*!< 0x550 */
-    __IO uint32_t GPIO0_17_TASK_DRSET_SUB_EN;                       /*!< 0x554 */
-    __IO uint32_t GPIO0_18_TASK_DRSET_SUB_EN;                       /*!< 0x558 */
-    __IO uint32_t GPIO0_19_TASK_DRSET_SUB_EN;                       /*!< 0x55C */
-    __IO uint32_t GPIO0_20_TASK_DRSET_SUB_EN;                       /*!< 0x560 */
-    __IO uint32_t GPIO0_21_TASK_DRSET_SUB_EN;                       /*!< 0x564 */
-    __IO uint32_t GPIO0_22_TASK_DRSET_SUB_EN;                       /*!< 0x568 */
-    __IO uint32_t GPIO0_23_TASK_DRSET_SUB_EN;                       /*!< 0x56C */
-    __IO uint32_t GPIO0_24_TASK_DRSET_SUB_EN;                       /*!< 0x570 */
-    __IO uint32_t GPIO0_25_TASK_DRSET_SUB_EN;                       /*!< 0x574 */
-    __IO uint32_t GPIO0_26_TASK_DRSET_SUB_EN;                       /*!< 0x578 */
-    __IO uint32_t GPIO0_27_TASK_DRSET_SUB_EN;                       /*!< 0x57C */
-    __IO uint32_t GPIO0_28_TASK_DRSET_SUB_EN;                       /*!< 0x580 */
-    __IO uint32_t GPIO0_29_TASK_DRSET_SUB_EN;                       /*!< 0x584 */
-    __IO uint32_t GPIO0_30_TASK_DRSET_SUB_EN;                       /*!< 0x588 */
-    __IO uint32_t GPIO0_31_TASK_DRSET_SUB_EN;                       /*!< 0x58C */
-    __IO uint32_t GPIO0_32_TASK_DRSET_SUB_EN;                       /*!< 0x590 */
-    __IO uint32_t GPIO0_33_TASK_DRSET_SUB_EN;                       /*!< 0x594 */
-    __IO uint32_t GPIO0_34_TASK_DRSET_SUB_EN;                       /*!< 0x598 */
-    __IO uint32_t GPIO0_35_TASK_DRSET_SUB_EN;                       /*!< 0x59C */
-    __IO uint32_t GPIO0_36_TASK_DRSET_SUB_EN;                       /*!< 0x5A0 */
-    __IO uint32_t GPIO0_37_TASK_DRSET_SUB_EN;                       /*!< 0x5A4 */
-    __IO uint32_t GPIO0_38_TASK_DRSET_SUB_EN;                       /*!< 0x5A8 */
-    __IO uint32_t GPIO0_39_TASK_DRSET_SUB_EN;                       /*!< 0x5AC */
-    __IO uint32_t GPIO0_40_TASK_DRSET_SUB_EN;                       /*!< 0x5B0 */
-    __IO uint32_t GPIO0_41_TASK_DRSET_SUB_EN;                       /*!< 0x5B4 */
-    __IO uint32_t GPIO0_42_TASK_DRSET_SUB_EN;                       /*!< 0x5B8 */
-    __IO uint32_t GPIO0_43_TASK_DRSET_SUB_EN;                       /*!< 0x5BC */
-    __IO uint32_t GPIO0_44_TASK_DRSET_SUB_EN;                       /*!< 0x5C0 */
-    __IO uint32_t GPIO0_45_TASK_DRSET_SUB_EN;                       /*!< 0x5C4 */
-    __IO uint32_t GPIO0_46_TASK_DRSET_SUB_EN;                       /*!< 0x5C8 */
-    __IO uint32_t GPIO0_47_TASK_DRSET_SUB_EN;                       /*!< 0x5CC */
-    __IO uint32_t GPIO0_48_TASK_DRSET_SUB_EN;                       /*!< 0x5D0 */
-    __IO uint32_t GPIO0_49_TASK_DRSET_SUB_EN;                       /*!< 0x5D4 */
+    __IO uint32_t GPIO0_0_ACTION_DRSET_SUB_EN;                      /*!< 0x510 */
+    __IO uint32_t GPIO0_1_ACTION_DRSET_SUB_EN;                      /*!< 0x514 */
+    __IO uint32_t GPIO0_2_ACTION_DRSET_SUB_EN;                      /*!< 0x518 */
+    __IO uint32_t GPIO0_3_ACTION_DRSET_SUB_EN;                      /*!< 0x51C */
+    __IO uint32_t GPIO0_4_ACTION_DRSET_SUB_EN;                      /*!< 0x520 */
+    __IO uint32_t GPIO0_5_ACTION_DRSET_SUB_EN;                      /*!< 0x524 */
+    __IO uint32_t GPIO0_6_ACTION_DRSET_SUB_EN;                      /*!< 0x528 */
+    __IO uint32_t GPIO0_7_ACTION_DRSET_SUB_EN;                      /*!< 0x52C */
+    __IO uint32_t GPIO0_8_ACTION_DRSET_SUB_EN;                      /*!< 0x530 */
+    __IO uint32_t GPIO0_9_ACTION_DRSET_SUB_EN;                      /*!< 0x534 */
+    __IO uint32_t GPIO0_10_ACTION_DRSET_SUB_EN;                     /*!< 0x538 */
+    __IO uint32_t GPIO0_11_ACTION_DRSET_SUB_EN;                     /*!< 0x53C */
+    __IO uint32_t GPIO0_12_ACTION_DRSET_SUB_EN;                     /*!< 0x540 */
+    __IO uint32_t GPIO0_13_ACTION_DRSET_SUB_EN;                     /*!< 0x544 */
+    __IO uint32_t GPIO0_14_ACTION_DRSET_SUB_EN;                     /*!< 0x548 */
+    __IO uint32_t GPIO0_15_ACTION_DRSET_SUB_EN;                     /*!< 0x54C */
+    __IO uint32_t GPIO0_16_ACTION_DRSET_SUB_EN;                     /*!< 0x550 */
+    __IO uint32_t GPIO0_17_ACTION_DRSET_SUB_EN;                     /*!< 0x554 */
+    __IO uint32_t GPIO0_18_ACTION_DRSET_SUB_EN;                     /*!< 0x558 */
+    __IO uint32_t GPIO0_19_ACTION_DRSET_SUB_EN;                     /*!< 0x55C */
+    __IO uint32_t GPIO0_20_ACTION_DRSET_SUB_EN;                     /*!< 0x560 */
+    __IO uint32_t GPIO0_21_ACTION_DRSET_SUB_EN;                     /*!< 0x564 */
+    __IO uint32_t GPIO0_22_ACTION_DRSET_SUB_EN;                     /*!< 0x568 */
+    __IO uint32_t GPIO0_23_ACTION_DRSET_SUB_EN;                     /*!< 0x56C */
+    __IO uint32_t GPIO0_24_ACTION_DRSET_SUB_EN;                     /*!< 0x570 */
+    __IO uint32_t GPIO0_25_ACTION_DRSET_SUB_EN;                     /*!< 0x574 */
+    __IO uint32_t GPIO0_26_ACTION_DRSET_SUB_EN;                     /*!< 0x578 */
+    __IO uint32_t GPIO0_27_ACTION_DRSET_SUB_EN;                     /*!< 0x57C */
+    __IO uint32_t GPIO0_28_ACTION_DRSET_SUB_EN;                     /*!< 0x580 */
+    __IO uint32_t GPIO0_29_ACTION_DRSET_SUB_EN;                     /*!< 0x584 */
+    __IO uint32_t GPIO0_30_ACTION_DRSET_SUB_EN;                     /*!< 0x588 */
+    __IO uint32_t GPIO0_31_ACTION_DRSET_SUB_EN;                     /*!< 0x58C */
+    __IO uint32_t GPIO0_32_ACTION_DRSET_SUB_EN;                     /*!< 0x590 */
+    __IO uint32_t GPIO0_33_ACTION_DRSET_SUB_EN;                     /*!< 0x594 */
+    __IO uint32_t GPIO0_34_ACTION_DRSET_SUB_EN;                     /*!< 0x598 */
+    __IO uint32_t GPIO0_35_ACTION_DRSET_SUB_EN;                     /*!< 0x59C */
+    __IO uint32_t GPIO0_36_ACTION_DRSET_SUB_EN;                     /*!< 0x5A0 */
+    __IO uint32_t GPIO0_37_ACTION_DRSET_SUB_EN;                     /*!< 0x5A4 */
+    __IO uint32_t GPIO0_38_ACTION_DRSET_SUB_EN;                     /*!< 0x5A8 */
+    __IO uint32_t GPIO0_39_ACTION_DRSET_SUB_EN;                     /*!< 0x5AC */
+    __IO uint32_t GPIO0_40_ACTION_DRSET_SUB_EN;                     /*!< 0x5B0 */
+    __IO uint32_t GPIO0_41_ACTION_DRSET_SUB_EN;                     /*!< 0x5B4 */
+    __IO uint32_t GPIO0_42_ACTION_DRSET_SUB_EN;                     /*!< 0x5B8 */
+    __IO uint32_t GPIO0_43_ACTION_DRSET_SUB_EN;                     /*!< 0x5BC */
+    __IO uint32_t GPIO0_44_ACTION_DRSET_SUB_EN;                     /*!< 0x5C0 */
+    __IO uint32_t GPIO0_45_ACTION_DRSET_SUB_EN;                     /*!< 0x5C4 */
+    __IO uint32_t GPIO0_46_ACTION_DRSET_SUB_EN;                     /*!< 0x5C8 */
+    __IO uint32_t GPIO0_47_ACTION_DRSET_SUB_EN;                     /*!< 0x5CC */
+    __IO uint32_t GPIO0_48_ACTION_DRSET_SUB_EN;                     /*!< 0x5D0 */
+    __IO uint32_t GPIO0_49_ACTION_DRSET_SUB_EN;                     /*!< 0x5D4 */
     __IO uint32_t RESERVED_5D8_5EC[6];
-    __IO uint32_t GPIO0_0_TASK_DRTOGGLE_SUB_EN;                     /*!< 0x5F0 */
-    __IO uint32_t GPIO0_1_TASK_DRTOGGLE_SUB_EN;                     /*!< 0x5F4 */
-    __IO uint32_t GPIO0_2_TASK_DRTOGGLE_SUB_EN;                     /*!< 0x5F8 */
-    __IO uint32_t GPIO0_3_TASK_DRTOGGLE_SUB_EN;                     /*!< 0x5FC */
-    __IO uint32_t GPIO0_4_TASK_DRTOGGLE_SUB_EN;                     /*!< 0x600 */
-    __IO uint32_t GPIO0_5_TASK_DRTOGGLE_SUB_EN;                     /*!< 0x604 */
-    __IO uint32_t GPIO0_6_TASK_DRTOGGLE_SUB_EN;                     /*!< 0x608 */
-    __IO uint32_t GPIO0_7_TASK_DRTOGGLE_SUB_EN;                     /*!< 0x60C */
-    __IO uint32_t GPIO0_8_TASK_DRTOGGLE_SUB_EN;                     /*!< 0x610 */
-    __IO uint32_t GPIO0_9_TASK_DRTOGGLE_SUB_EN;                     /*!< 0x614 */
-    __IO uint32_t GPIO0_10_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x618 */
-    __IO uint32_t GPIO0_11_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x61C */
-    __IO uint32_t GPIO0_12_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x620 */
-    __IO uint32_t GPIO0_13_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x624 */
-    __IO uint32_t GPIO0_14_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x628 */
-    __IO uint32_t GPIO0_15_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x62C */
-    __IO uint32_t GPIO0_16_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x630 */
-    __IO uint32_t GPIO0_17_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x634 */
-    __IO uint32_t GPIO0_18_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x638 */
-    __IO uint32_t GPIO0_19_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x63C */
-    __IO uint32_t GPIO0_20_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x640 */
-    __IO uint32_t GPIO0_21_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x644 */
-    __IO uint32_t GPIO0_22_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x648 */
-    __IO uint32_t GPIO0_23_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x64C */
-    __IO uint32_t GPIO0_24_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x650 */
-    __IO uint32_t GPIO0_25_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x654 */
-    __IO uint32_t GPIO0_26_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x658 */
-    __IO uint32_t GPIO0_27_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x65C */
-    __IO uint32_t GPIO0_28_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x660 */
-    __IO uint32_t GPIO0_29_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x664 */
-    __IO uint32_t GPIO0_30_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x668 */
-    __IO uint32_t GPIO0_31_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x66C */
-    __IO uint32_t GPIO0_32_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x670 */
-    __IO uint32_t GPIO0_33_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x674 */
-    __IO uint32_t GPIO0_34_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x678 */
-    __IO uint32_t GPIO0_35_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x67C */
-    __IO uint32_t GPIO0_36_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x680 */
-    __IO uint32_t GPIO0_37_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x684 */
-    __IO uint32_t GPIO0_38_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x688 */
-    __IO uint32_t GPIO0_39_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x68C */
-    __IO uint32_t GPIO0_40_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x690 */
-    __IO uint32_t GPIO0_41_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x694 */
-    __IO uint32_t GPIO0_42_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x698 */
-    __IO uint32_t GPIO0_43_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x69C */
-    __IO uint32_t GPIO0_44_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x6A0 */
-    __IO uint32_t GPIO0_45_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x6A4 */
-    __IO uint32_t GPIO0_46_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x6A8 */
-    __IO uint32_t GPIO0_47_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x6AC */
-    __IO uint32_t GPIO0_48_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x6B0 */
-    __IO uint32_t GPIO0_49_TASK_DRTOGGLE_SUB_EN;                    /*!< 0x6B4 */
-    __IO uint32_t GPIO0_TASK_NOP_SUB_EN;                            /*!< 0x6B8 */
+    __IO uint32_t GPIO0_0_ACTION_DRTOGGLE_SUB_EN;                   /*!< 0x5F0 */
+    __IO uint32_t GPIO0_1_ACTION_DRTOGGLE_SUB_EN;                   /*!< 0x5F4 */
+    __IO uint32_t GPIO0_2_ACTION_DRTOGGLE_SUB_EN;                   /*!< 0x5F8 */
+    __IO uint32_t GPIO0_3_ACTION_DRTOGGLE_SUB_EN;                   /*!< 0x5FC */
+    __IO uint32_t GPIO0_4_ACTION_DRTOGGLE_SUB_EN;                   /*!< 0x600 */
+    __IO uint32_t GPIO0_5_ACTION_DRTOGGLE_SUB_EN;                   /*!< 0x604 */
+    __IO uint32_t GPIO0_6_ACTION_DRTOGGLE_SUB_EN;                   /*!< 0x608 */
+    __IO uint32_t GPIO0_7_ACTION_DRTOGGLE_SUB_EN;                   /*!< 0x60C */
+    __IO uint32_t GPIO0_8_ACTION_DRTOGGLE_SUB_EN;                   /*!< 0x610 */
+    __IO uint32_t GPIO0_9_ACTION_DRTOGGLE_SUB_EN;                   /*!< 0x614 */
+    __IO uint32_t GPIO0_10_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x618 */
+    __IO uint32_t GPIO0_11_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x61C */
+    __IO uint32_t GPIO0_12_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x620 */
+    __IO uint32_t GPIO0_13_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x624 */
+    __IO uint32_t GPIO0_14_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x628 */
+    __IO uint32_t GPIO0_15_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x62C */
+    __IO uint32_t GPIO0_16_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x630 */
+    __IO uint32_t GPIO0_17_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x634 */
+    __IO uint32_t GPIO0_18_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x638 */
+    __IO uint32_t GPIO0_19_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x63C */
+    __IO uint32_t GPIO0_20_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x640 */
+    __IO uint32_t GPIO0_21_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x644 */
+    __IO uint32_t GPIO0_22_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x648 */
+    __IO uint32_t GPIO0_23_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x64C */
+    __IO uint32_t GPIO0_24_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x650 */
+    __IO uint32_t GPIO0_25_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x654 */
+    __IO uint32_t GPIO0_26_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x658 */
+    __IO uint32_t GPIO0_27_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x65C */
+    __IO uint32_t GPIO0_28_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x660 */
+    __IO uint32_t GPIO0_29_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x664 */
+    __IO uint32_t GPIO0_30_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x668 */
+    __IO uint32_t GPIO0_31_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x66C */
+    __IO uint32_t GPIO0_32_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x670 */
+    __IO uint32_t GPIO0_33_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x674 */
+    __IO uint32_t GPIO0_34_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x678 */
+    __IO uint32_t GPIO0_35_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x67C */
+    __IO uint32_t GPIO0_36_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x680 */
+    __IO uint32_t GPIO0_37_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x684 */
+    __IO uint32_t GPIO0_38_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x688 */
+    __IO uint32_t GPIO0_39_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x68C */
+    __IO uint32_t GPIO0_40_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x690 */
+    __IO uint32_t GPIO0_41_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x694 */
+    __IO uint32_t GPIO0_42_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x698 */
+    __IO uint32_t GPIO0_43_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x69C */
+    __IO uint32_t GPIO0_44_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x6A0 */
+    __IO uint32_t GPIO0_45_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x6A4 */
+    __IO uint32_t GPIO0_46_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x6A8 */
+    __IO uint32_t GPIO0_47_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x6AC */
+    __IO uint32_t GPIO0_48_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x6B0 */
+    __IO uint32_t GPIO0_49_ACTION_DRTOGGLE_SUB_EN;                  /*!< 0x6B4 */
+    __IO uint32_t GPIO0_ACTION_NOP_SUB_EN;                          /*!< 0x6B8 */
     __IO uint32_t RESERVED_6BC_96C[173];
     __IO uint32_t GIRDA_EVNT_TXDONE_PUB_EN;                         /*!< 0x970 */
     __IO uint32_t GIRDA_EVNT_RXDONE_PUB_EN;                         /*!< 0x974 */
-    __IO uint32_t GIRDA_TASK_START_TX_SUB_EN;                       /*!< 0x978 */
-    __IO uint32_t GIRDA_TASK_START_RX_SUB_EN;                       /*!< 0x97C */
+    __IO uint32_t GIRDA_ACTION_START_TX_SUB_EN;                     /*!< 0x978 */
+    __IO uint32_t GIRDA_ACTION_START_RX_SUB_EN;                     /*!< 0x97C */
     __IO uint32_t RESERVED_980_98C[4];
     __IO uint32_t I2C0_EVNT_ERROR_PUB_EN;                           /*!< 0x990 */
     __IO uint32_t I2C0_EVNT_STARTED_PUB_EN;                         /*!< 0x994 */
     __IO uint32_t I2C0_EVNT_STOPPED_PUB_EN;                         /*!< 0x998 */
-    __IO uint32_t I2C0_TASK_START_SUB_EN;                           /*!< 0x99C */
+    __IO uint32_t I2C0_ACTION_START_SUB_EN;                         /*!< 0x99C */
     __IO uint32_t RESERVED_9A0_9AC[4];
     __IO uint32_t I2C1_EVNT_ERROR_PUB_EN;                           /*!< 0x9B0 */
     __IO uint32_t I2C1_EVNT_STARTED_PUB_EN;                         /*!< 0x9B4 */
     __IO uint32_t I2C1_EVNT_STOPPED_PUB_EN;                         /*!< 0x9B8 */
-    __IO uint32_t I2C1_TASK_START_SUB_EN;                           /*!< 0x9BC */
+    __IO uint32_t I2C1_ACTION_START_SUB_EN;                         /*!< 0x9BC */
     __IO uint32_t RESERVED_9C0_9CC[4];
     __IO uint32_t AUXADC_EVNT_DONE_PUB_EN;                          /*!< 0x9D0 */
     __IO uint32_t AUXADC_EVNT_RESULTDONE_PUB_EN;                    /*!< 0x9D4 */
-    __IO uint32_t AUXADC_TASK_ONE_SHOT_SAMPLE_SUB_EN;               /*!< 0x9D8 */
+    __IO uint32_t AUXADC_ACTION_ONE_SHOT_SAMPLE_SUB_EN;             /*!< 0x9D8 */
     __IO uint32_t RESERVED_9DC_9EC[5];
     __IO uint32_t SPI3WIRE_EVNT_END_PUB_EN;                         /*!< 0x9F0 */
-    __IO uint32_t SPI3WIRE_TASK_START_SUB_EN;                       /*!< 0x9F4 */
+    __IO uint32_t SPI3WIRE_ACTION_START_SUB_EN;                     /*!< 0x9F4 */
     __IO uint32_t RESERVED_9F8_A0C[6];
     __IO uint32_t SPI0_EVNT_START_PUB_EN;                           /*!< 0xA10 */
     __IO uint32_t SPI0_EVNT_END_PUB_EN;                             /*!< 0xA14 */
-    __IO uint32_t SPI0_TASK_START_SUB_EN;                           /*!< 0xA18 */
+    __IO uint32_t SPI0_ACTION_START_SUB_EN;                         /*!< 0xA18 */
     __IO uint32_t RESERVED_A1C_A2C[5];
     __IO uint32_t SPI1_EVNT_START_PUB_EN;                           /*!< 0xA30 */
     __IO uint32_t SPI1_EVNT_END_PUB_EN;                             /*!< 0xA34 */
-    __IO uint32_t SPI1_TASK_START_SUB_EN;                           /*!< 0xA38 */
+    __IO uint32_t SPI1_ACTION_START_SUB_EN;                         /*!< 0xA38 */
     __IO uint32_t RESERVED_A3C_A6C[13];
     __IO uint32_t RTC_EVNT_TICK_PUB_EN;                             /*!< 0xA70 */
     __IO uint32_t RTC_EVNT_OVRFLW_PUB_EN;                           /*!< 0xA74 */
@@ -362,17 +362,17 @@ typedef struct
     __IO uint32_t RTC_EVNT_COMPARE1_PUB_EN;                         /*!< 0xA7C */
     __IO uint32_t RTC_EVNT_COMPARE2_PUB_EN;                         /*!< 0xA80 */
     __IO uint32_t RTC_EVNT_COMPARE3_PUB_EN;                         /*!< 0xA84 */
-    __IO uint32_t RTC_TASK_CLEAR_SUB_EN;                            /*!< 0xA88 */
-    __IO uint32_t RTC_TASK_STOP_SUB_EN;                             /*!< 0xA8C */
-    __IO uint32_t RTC_TASK_START_SUB_EN;                            /*!< 0xA90 */
-    __IO uint32_t RTC_TASK_RELOAD_CMP0_SUB_EN;                      /*!< 0xA94 */
-    __IO uint32_t RTC_TASK_RELOAD_CMP1_SUB_EN;                      /*!< 0xA98 */
-    __IO uint32_t RTC_TASK_RELOAD_CMP2_SUB_EN;                      /*!< 0xA9C */
-    __IO uint32_t RTC_TASK_RELOAD_CMP3_SUB_EN;                      /*!< 0xAA0 */
+    __IO uint32_t RTC_ACTION_CLEAR_SUB_EN;                          /*!< 0xA88 */
+    __IO uint32_t RTC_ACTION_STOP_SUB_EN;                           /*!< 0xA8C */
+    __IO uint32_t RTC_ACTION_START_SUB_EN;                          /*!< 0xA90 */
+    __IO uint32_t RTC_ACTION_RELOAD_CMP0_SUB_EN;                    /*!< 0xA94 */
+    __IO uint32_t RTC_ACTION_RELOAD_CMP1_SUB_EN;                    /*!< 0xA98 */
+    __IO uint32_t RTC_ACTION_RELOAD_CMP2_SUB_EN;                    /*!< 0xA9C */
+    __IO uint32_t RTC_ACTION_RELOAD_CMP3_SUB_EN;                    /*!< 0xAA0 */
     __IO uint32_t RESERVED_AA4_AAC[3];
     __IO uint32_t LPC_EVNT_STATUS_PUB_EN;                           /*!< 0xAB0 */
-    __IO uint32_t LPC_TASK_START_SUB_EN;                            /*!< 0xAB4 */
-    __IO uint32_t LPC_TASK_STOP_SUB_EN;                             /*!< 0xAB8 */
+    __IO uint32_t LPC_ACTION_START_SUB_EN;                          /*!< 0xAB4 */
+    __IO uint32_t LPC_ACTION_STOP_SUB_EN;                           /*!< 0xAB8 */
     __IO uint32_t RESERVED_ABC_AF8[16];
     __IO uint32_t DMA_EVNT_INT_TFR3_PUB_EN;                         /*!< 0xAFC */
     __IO uint32_t DMA_EVNT_INT_TFR4_PUB_EN;                         /*!< 0xB00 */
@@ -380,8 +380,8 @@ typedef struct
     __IO uint32_t DMA_EVNT_INT_BLK3_PUB_EN;                         /*!< 0xB1C */
     __IO uint32_t DMA_EVNT_INT_BLK4_PUB_EN;                         /*!< 0xB20 */
     __IO uint32_t RESERVED_B24_B38[6];
-    __IO uint32_t DMA_TASK_CHN_EN3_SUB_EN;                          /*!< 0xB3C */
-    __IO uint32_t DMA_TASK_CHN_EN4_SUB_EN;                          /*!< 0xB40 */
+    __IO uint32_t DMA_ACTION_CHN_EN3_SUB_EN;                        /*!< 0xB3C */
+    __IO uint32_t DMA_ACTION_CHN_EN4_SUB_EN;                        /*!< 0xB40 */
     __IO uint32_t RESERVED_B44_B4C[3];
     __IO uint32_t GRTC_EVNT_COMPARE0_PUB_EN;                        /*!< 0xB50 */
     __IO uint32_t GRTC_EVNT_COMPARE1_PUB_EN;                        /*!< 0xB54 */
@@ -392,23 +392,23 @@ typedef struct
     __IO uint32_t GRTC_EVNT_COMPARE6_PUB_EN;                        /*!< 0xB68 */
     __IO uint32_t GRTC_EVNT_COMPARE7_PUB_EN;                        /*!< 0xB6C */
     __IO uint32_t RESERVED_B70_B74[2];
-    __IO uint32_t GRTC_TASK_RELOAD_CMP0_SUB_EN;                     /*!< 0xB78 */
-    __IO uint32_t GRTC_TASK_RELOAD_CMP1_SUB_EN;                     /*!< 0xB7C */
-    __IO uint32_t GRTC_TASK_RELOAD_CMP2_SUB_EN;                     /*!< 0xB80 */
-    __IO uint32_t GRTC_TASK_RELOAD_CMP3_SUB_EN;                     /*!< 0xB84 */
-    __IO uint32_t GRTC_TASK_RELOAD_CMP4_SUB_EN;                     /*!< 0xB88 */
-    __IO uint32_t GRTC_TASK_RELOAD_CMP5_SUB_EN;                     /*!< 0xB8C */
-    __IO uint32_t GRTC_TASK_RELOAD_CMP6_SUB_EN;                     /*!< 0xB90 */
-    __IO uint32_t GRTC_TASK_RELOAD_CMP7_SUB_EN;                     /*!< 0xB94 */
+    __IO uint32_t GRTC_ACTION_RELOAD_CMP0_SUB_EN;                   /*!< 0xB78 */
+    __IO uint32_t GRTC_ACTION_RELOAD_CMP1_SUB_EN;                   /*!< 0xB7C */
+    __IO uint32_t GRTC_ACTION_RELOAD_CMP2_SUB_EN;                   /*!< 0xB80 */
+    __IO uint32_t GRTC_ACTION_RELOAD_CMP3_SUB_EN;                   /*!< 0xB84 */
+    __IO uint32_t GRTC_ACTION_RELOAD_CMP4_SUB_EN;                   /*!< 0xB88 */
+    __IO uint32_t GRTC_ACTION_RELOAD_CMP5_SUB_EN;                   /*!< 0xB8C */
+    __IO uint32_t GRTC_ACTION_RELOAD_CMP6_SUB_EN;                   /*!< 0xB90 */
+    __IO uint32_t GRTC_ACTION_RELOAD_CMP7_SUB_EN;                   /*!< 0xB94 */
     __IO uint32_t RESERVED_B98_B9C[2];
     __IO uint32_t SDMK_EVNT_DONE_PUB_EN;                            /*!< 0xBA0 */
-    __IO uint32_t SDMK_TASK_START_SUB_EN;                           /*!< 0xBA4 */
+    __IO uint32_t SDMK_ACTION_START_SUB_EN;                         /*!< 0xBA4 */
     __IO uint32_t RESERVED_BA8_BAC[2];
     __IO uint32_t OSC10M_EVNT_CAL_DONE_PUB_EN;                      /*!< 0xBB0 */
-    __IO uint32_t OSC10M_TASK_CAL_SUB_EN;                           /*!< 0xBB4 */
+    __IO uint32_t OSC10M_ACTION_CAL_SUB_EN;                         /*!< 0xBB4 */
     __IO uint32_t RESERVED_BB8_BBC[2];
     __IO uint32_t OSC80M_EVNT_CAL_DONE_PUB_EN;                      /*!< 0xBC0 */
-    __IO uint32_t OSC80M_TASK_CAL_SUB_EN;                           /*!< 0xBC4 */
+    __IO uint32_t OSC80M_ACTION_CAL_SUB_EN;                         /*!< 0xBC4 */
     __IO uint32_t TMETER_EVNT_DATARDY_PUB_EN;                       /*!< 0xBC8 */
     __IO uint32_t TMETER_EVNT_ABS_CMP0_PUB_EN;                      /*!< 0xBCC */
     __IO uint32_t TMETER_EVNT_ABS_CMP1_PUB_EN;                      /*!< 0xBD0 */
@@ -419,45 +419,45 @@ typedef struct
     __IO uint32_t TMETER_EVNT_REL_CMP2_PUB_EN;                      /*!< 0xBE4 */
     __IO uint32_t TMETER_EVNT_REL_CMP3_PUB_EN;                      /*!< 0xBE8 */
     __IO uint32_t TMETER_EVNT_FW_REL_COMP3_PUB_EN;                  /*!< 0xBEC */
-    __IO uint32_t TMETER_TASK_ONESHOT_SUB_EN;                       /*!< 0xBF0 */
+    __IO uint32_t TMETER_ACTION_ONESHOT_SUB_EN;                     /*!< 0xBF0 */
     __IO uint32_t RESERVED_BF0_EFC[195];
     __IO uint32_t DEBUG_SIG;                                        /*!< 0xF00 */
 } RAP_TypeDef;
 
 typedef struct
 {
-    __IO uint32_t TIMER2_TASK_EVNT_STS;             /*!< 0x2EC */
-    __IO uint32_t KEYSCAN_TASK_EVNT_STS;            /*!< 0x2F0 */
+    __IO uint32_t TIMER2_ACTION_EVNT_STS;           /*!< 0x2EC */
+    __IO uint32_t KEYSCAN_ACTION_EVNT_STS;          /*!< 0x2F0 */
     __IO uint32_t TIMER1_EVNT_STS;                  /*!< 0x2F4 */
-    __IO uint32_t TIMER1_TASK_STS;                  /*!< 0x2F8 */
+    __IO uint32_t TIMER1_ACTION_STS;                /*!< 0x2F8 */
     __IO uint32_t GPIO_0_EVNT_STS;                  /*!< 0x2FC */
     __IO uint32_t GPIO_1_EVENT_STS;                 /*!< 0x300 */
     __IO uint32_t RESERVED_304_310[4];
-    __IO uint32_t GPIO_0_TASK_DRCLR_STS;            /*!< 0x314 */
-    __IO uint32_t GPIO_1_TASK_DRCLR_STS;            /*!< 0x318 */
-    __IO uint32_t GPIO_0_TASK_DRSET_STS;            /*!< 0x31C */
-    __IO uint32_t GPIO_1_TASK_DRSET_STS;            /*!< 0x320 */
-    __IO uint32_t GPIO_0_TASK_DRTOGGLE_STS;         /*!< 0x324 */
-    __IO uint32_t GPIO_1_TASK_DRTOGGLE_STS;         /*!< 0x328 */
+    __IO uint32_t GPIO_0_ACTION_DRCLR_STS;          /*!< 0x314 */
+    __IO uint32_t GPIO_1_ACTION_DRCLR_STS;          /*!< 0x318 */
+    __IO uint32_t GPIO_0_ACTION_DRSET_STS;          /*!< 0x31C */
+    __IO uint32_t GPIO_1_ACTION_DRSET_STS;          /*!< 0x320 */
+    __IO uint32_t GPIO_0_ACTION_DRTOGGLE_STS;       /*!< 0x324 */
+    __IO uint32_t GPIO_1_ACTION_DRTOGGLE_STS;       /*!< 0x328 */
     __IO uint32_t RESERVED_32C_340[6];
-    __IO uint32_t GIRDA_TASK_EVNT_STS;              /*!< 0x344 */
-    __IO uint32_t I2C0_TASK_EVNT_STS;               /*!< 0x348 */
-    __IO uint32_t I2C1_TASK_EVNT_STS;               /*!< 0x34C */
-    __IO uint32_t AUXADC_TASK_EVNT_STS;             /*!< 0x350 */
-    __IO uint32_t SPI3WIRE_TASK_EVNT_STS;           /*!< 0x354 */
-    __IO uint32_t SPI0DUAL_TASK_EVNT_STS;           /*!< 0x358 */
-    __IO uint32_t SPI1MST_TASK_EVNT_STS;            /*!< 0x35C */
+    __IO uint32_t GIRDA_ACTION_EVNT_STS;            /*!< 0x344 */
+    __IO uint32_t I2C0_ACTION_EVNT_STS;             /*!< 0x348 */
+    __IO uint32_t I2C1_ACTION_EVNT_STS;             /*!< 0x34C */
+    __IO uint32_t AUXADC_ACTION_EVNT_STS;           /*!< 0x350 */
+    __IO uint32_t SPI3WIRE_ACTION_EVNT_STS;         /*!< 0x354 */
+    __IO uint32_t SPI0DUAL_ACTION_EVNT_STS;         /*!< 0x358 */
+    __IO uint32_t SPI1MST_ACTION_EVNT_STS;          /*!< 0x35C */
     __IO uint32_t RESERVED_360;
-    __IO uint32_t TMETER_TASK_EVNT_STS;             /*!< 0x364 */
-    __IO uint32_t DMA_TASK_EVNT_STS;                /*!< 0x368 */
-    __IO uint32_t SDMK_TASK_EVNT_STS;               /*!< 0x36C */
-    __IO uint32_t OSC10M_CAL_TASK_EVNT_STS;         /*!< 0x370 */
-    __IO uint32_t OSC80M_CAL_TASK_EVNT_STS;         /*!< 0x374 */
+    __IO uint32_t TMETER_ACTION_EVNT_STS;           /*!< 0x364 */
+    __IO uint32_t DMA_ACTION_EVNT_STS;              /*!< 0x368 */
+    __IO uint32_t SDMK_ACTION_EVNT_STS;             /*!< 0x36C */
+    __IO uint32_t OSC10M_CAL_ACTION_EVNT_STS;       /*!< 0x370 */
+    __IO uint32_t OSC80M_CAL_ACTION_EVNT_STS;       /*!< 0x374 */
     __IO uint32_t RESERVED_ABC_ACC[1765];           /*!< 0x6378 ~ 7F00*/
-    __IO uint32_t RTC_TASK_EVNT_STS;                /*!< 0xF04 */
-    __IO uint32_t LPC_TASK_EVNT_STS;                /*!< 0xF08 */
-    __IO uint32_t GRTC_TASK_EVNT_STS;               /*!< 0xF0C */
-    __IO uint32_t AON_PAD_TASK_EVNT_STS;            /*!< 0xF10 */
+    __IO uint32_t RTC_ACTION_EVNT_STS;              /*!< 0xF04 */
+    __IO uint32_t LPC_ACTION_EVNT_STS;              /*!< 0xF08 */
+    __IO uint32_t GRTC_ACTION_EVNT_STS;             /*!< 0xF0C */
+    __IO uint32_t AON_PAD_ACTION_EVNT_STS;          /*!< 0xF10 */
 } RAPSTATUS_TypeDef;
 
 /*============================================================================*
@@ -480,18 +480,18 @@ typedef struct
 /*============================================================================*
  *                          RAP Punblic Defines
  *============================================================================*/
-/* TASK and EVENT */
+/* ACTION and EVENT */
 #define RAP_PAD_EVENT                                    offsetof(RAP_TypeDef, AON_PAD_EVNT_PUB_EN)
 #define RAP_TIMER2_CH0_EVENT_ACTIVE                      offsetof(RAP_TypeDef, TIM2_CH0_EVNT_ACTIVE_PUB_EN)
 #define RAP_TIMER2_CH0_EVENT_LATCH_CNT0_FIFO_FULL        offsetof(RAP_TypeDef, TIM2_CH0_EVNT_LATCH_CNT0_FIFO_FULL_PUB_EN)
 #define RAP_TIMER2_CH0_EVENT_LATCH_CNT0_FIFO_MET_TH      offsetof(RAP_TypeDef, TIM2_CH0_EVNT_LATCH_CNT0_FIFO_MET_TH_PUB_EN)
 #define RAP_TIMER2_CH0_EVENT_STOP                        offsetof(RAP_TypeDef, TIM2_CH0_EVNT_STOP_PUB_EN)
 #define RAP_TIMER2_CH0_EVENT_TIMEOUT                     offsetof(RAP_TypeDef, TIM2_CH0_EVNT_TIMEOUT_PUB_EN)
-#define RAP_TIMER2_CH0_ACTION_DISABLE                    offsetof(RAP_TypeDef, TIM2_CH0_TASK_DISABLE_SUB_EN)
-#define RAP_TIMER2_CH0_ACTION_PAUSE                      offsetof(RAP_TypeDef, TIM2_CH0_TASK_PAUSE_SUB_EN)
-#define RAP_TIMER2_CH0_ACTION_START                      offsetof(RAP_TypeDef, TIM2_CH0_TASK_START_SUB_EN)
+#define RAP_TIMER2_CH0_ACTION_DISABLE                  offsetof(RAP_TypeDef, TIM2_CH0_ACTION_DISABLE_SUB_EN)
+#define RAP_TIMER2_CH0_ACTION_PAUSE                    offsetof(RAP_TypeDef, TIM2_CH0_ACTION_PAUSE_SUB_EN)
+#define RAP_TIMER2_CH0_ACTION_START                    offsetof(RAP_TypeDef, TIM2_CH0_ACTION_START_SUB_EN)
 #define RAP_KEYSCAN_EVENT_MANUAL_DONE                    offsetof(RAP_TypeDef, KEYSCAN_EVNT_MANUAL_DONE_PUB_EN)
-#define RAP_KEYSCAN_ACTION_MANUAL                        offsetof(RAP_TypeDef, KEYSCAN_TASK_MANUAL_SUB_EN)
+#define RAP_KEYSCAN_ACTION_MANUAL                      offsetof(RAP_TypeDef, KEYSCAN_ACTION_MANUAL_SUB_EN)
 #define RAP_TIMER1_CH0_EVENT_ACTIVE                      offsetof(RAP_TypeDef, TIM1_CH0_EVNT_ACTIVE_PUB_EN)
 #define RAP_TIMER1_CH0_EVENT_STOP                        offsetof(RAP_TypeDef, TIM1_CH0_EVNT_STOP_PUB_EN)
 #define RAP_TIMER1_CH0_EVENT_TIMEOUT                     offsetof(RAP_TypeDef, TIM1_CH0_EVNT_TIMEOUT_PUB_EN)
@@ -519,33 +519,33 @@ typedef struct
 #define RAP_TIMER1_CH8_EVENT_ACTIVE                      offsetof(RAP_TypeDef, TIM1_CH8_EVNT_ACTIVE_PUB_EN)
 #define RAP_TIMER1_CH8_EVENT_STOP                        offsetof(RAP_TypeDef, TIM1_CH8_EVNT_STOP_PUB_EN)
 #define RAP_TIMER1_CH8_EVENT_TIMEOUT                     offsetof(RAP_TypeDef, TIM1_CH8_EVNT_TIMEOUT_PUB_EN)
-#define RAP_TIMER1_CH0_ACTION_DISABLE                    offsetof(RAP_TypeDef, TIM1_CH0_TASK_DISABLE_SUB_EN)
-#define RAP_TIMER1_CH0_ACTION_PAUSE                      offsetof(RAP_TypeDef, TIM1_CH0_TASK_PAUSE_SUB_EN)
-#define RAP_TIMER1_CH0_ACTION_START                      offsetof(RAP_TypeDef, TIM1_CH0_TASK_START_SUB_EN)
-#define RAP_TIMER1_CH1_ACTION_DISABLE                    offsetof(RAP_TypeDef, TIM1_CH1_TASK_DISABLE_SUB_EN)
-#define RAP_TIMER1_CH1_ACTION_PAUSE                      offsetof(RAP_TypeDef, TIM1_CH1_TASK_PAUSE_SUB_EN)
-#define RAP_TIMER1_CH1_ACTION_START                      offsetof(RAP_TypeDef, TIM1_CH1_TASK_START_SUB_EN)
-#define RAP_TIMER1_CH2_ACTION_DISABLE                    offsetof(RAP_TypeDef, TIM1_CH2_TASK_DISABLE_SUB_EN)
-#define RAP_TIMER1_CH2_ACTION_PAUSE                      offsetof(RAP_TypeDef, TIM1_CH2_TASK_PAUSE_SUB_EN)
-#define RAP_TIMER1_CH2_ACTION_START                      offsetof(RAP_TypeDef, TIM1_CH2_TASK_START_SUB_EN)
-#define RAP_TIMER1_CH3_ACTION_DISABLE                    offsetof(RAP_TypeDef, TIM1_CH3_TASK_DISABLE_SUB_EN)
-#define RAP_TIMER1_CH3_ACTION_PAUSE                      offsetof(RAP_TypeDef, TIM1_CH3_TASK_PAUSE_SUB_EN)
-#define RAP_TIMER1_CH3_ACTION_START                      offsetof(RAP_TypeDef, TIM1_CH3_TASK_START_SUB_EN)
-#define RAP_TIMER1_CH4_ACTION_DISABLE                    offsetof(RAP_TypeDef, TIM1_CH4_TASK_DISABLE_SUB_EN)
-#define RAP_TIMER1_CH4_ACTION_PAUSE                      offsetof(RAP_TypeDef, TIM1_CH4_TASK_PAUSE_SUB_EN)
-#define RAP_TIMER1_CH4_ACTION_START                      offsetof(RAP_TypeDef, TIM1_CH4_TASK_START_SUB_EN)
-#define RAP_TIMER1_CH5_ACTION_DISABLE                    offsetof(RAP_TypeDef, TIM1_CH5_TASK_DISABLE_SUB_EN)
-#define RAP_TIMER1_CH5_ACTION_PAUSE                      offsetof(RAP_TypeDef, TIM1_CH5_TASK_PAUSE_SUB_EN)
-#define RAP_TIMER1_CH5_ACTION_START                      offsetof(RAP_TypeDef, TIM1_CH5_TASK_START_SUB_EN)
-#define RAP_TIMER1_CH6_ACTION_DISABLE                    offsetof(RAP_TypeDef, TIM1_CH6_TASK_DISABLE_SUB_EN)
-#define RAP_TIMER1_CH6_ACTION_PAUSE                      offsetof(RAP_TypeDef, TIM1_CH6_TASK_PAUSE_SUB_EN)
-#define RAP_TIMER1_CH6_ACTION_START                      offsetof(RAP_TypeDef, TIM1_CH6_TASK_START_SUB_EN)
-#define RAP_TIMER1_CH7_ACTION_DISABLE                    offsetof(RAP_TypeDef, TIM1_CH7_TASK_DISABLE_SUB_EN)
-#define RAP_TIMER1_CH7_ACTION_PAUSE                      offsetof(RAP_TypeDef, TIM1_CH7_TASK_PAUSE_SUB_EN)
-#define RAP_TIMER1_CH7_ACTION_START                      offsetof(RAP_TypeDef, TIM1_CH7_TASK_START_SUB_EN)
-#define RAP_TIMER1_CH8_ACTION_DISABLE                    offsetof(RAP_TypeDef, TIM1_CH8_TASK_DISABLE_SUB_EN)
-#define RAP_TIMER1_CH8_ACTION_PAUSE                      offsetof(RAP_TypeDef, TIM1_CH8_TASK_PAUSE_SUB_EN)
-#define RAP_TIMER1_CH8_ACTION_START                      offsetof(RAP_TypeDef, TIM1_CH8_TASK_START_SUB_EN)
+#define RAP_TIMER1_CH0_ACTION_DISABLE                  offsetof(RAP_TypeDef, TIM1_CH0_ACTION_DISABLE_SUB_EN)
+#define RAP_TIMER1_CH0_ACTION_PAUSE                    offsetof(RAP_TypeDef, TIM1_CH0_ACTION_PAUSE_SUB_EN)
+#define RAP_TIMER1_CH0_ACTION_START                    offsetof(RAP_TypeDef, TIM1_CH0_ACTION_START_SUB_EN)
+#define RAP_TIMER1_CH1_ACTION_DISABLE                  offsetof(RAP_TypeDef, TIM1_CH1_ACTION_DISABLE_SUB_EN)
+#define RAP_TIMER1_CH1_ACTION_PAUSE                    offsetof(RAP_TypeDef, TIM1_CH1_ACTION_PAUSE_SUB_EN)
+#define RAP_TIMER1_CH1_ACTION_START                    offsetof(RAP_TypeDef, TIM1_CH1_ACTION_START_SUB_EN)
+#define RAP_TIMER1_CH2_ACTION_DISABLE                  offsetof(RAP_TypeDef, TIM1_CH2_ACTION_DISABLE_SUB_EN)
+#define RAP_TIMER1_CH2_ACTION_PAUSE                    offsetof(RAP_TypeDef, TIM1_CH2_ACTION_PAUSE_SUB_EN)
+#define RAP_TIMER1_CH2_ACTION_START                    offsetof(RAP_TypeDef, TIM1_CH2_ACTION_START_SUB_EN)
+#define RAP_TIMER1_CH3_ACTION_DISABLE                  offsetof(RAP_TypeDef, TIM1_CH3_ACTION_DISABLE_SUB_EN)
+#define RAP_TIMER1_CH3_ACTION_PAUSE                    offsetof(RAP_TypeDef, TIM1_CH3_ACTION_PAUSE_SUB_EN)
+#define RAP_TIMER1_CH3_ACTION_START                    offsetof(RAP_TypeDef, TIM1_CH3_ACTION_START_SUB_EN)
+#define RAP_TIMER1_CH4_ACTION_DISABLE                  offsetof(RAP_TypeDef, TIM1_CH4_ACTION_DISABLE_SUB_EN)
+#define RAP_TIMER1_CH4_ACTION_PAUSE                    offsetof(RAP_TypeDef, TIM1_CH4_ACTION_PAUSE_SUB_EN)
+#define RAP_TIMER1_CH4_ACTION_START                    offsetof(RAP_TypeDef, TIM1_CH4_ACTION_START_SUB_EN)
+#define RAP_TIMER1_CH5_ACTION_DISABLE                  offsetof(RAP_TypeDef, TIM1_CH5_ACTION_DISABLE_SUB_EN)
+#define RAP_TIMER1_CH5_ACTION_PAUSE                    offsetof(RAP_TypeDef, TIM1_CH5_ACTION_PAUSE_SUB_EN)
+#define RAP_TIMER1_CH5_ACTION_START                    offsetof(RAP_TypeDef, TIM1_CH5_ACTION_START_SUB_EN)
+#define RAP_TIMER1_CH6_ACTION_DISABLE                  offsetof(RAP_TypeDef, TIM1_CH6_ACTION_DISABLE_SUB_EN)
+#define RAP_TIMER1_CH6_ACTION_PAUSE                    offsetof(RAP_TypeDef, TIM1_CH6_ACTION_PAUSE_SUB_EN)
+#define RAP_TIMER1_CH6_ACTION_START                    offsetof(RAP_TypeDef, TIM1_CH6_ACTION_START_SUB_EN)
+#define RAP_TIMER1_CH7_ACTION_DISABLE                  offsetof(RAP_TypeDef, TIM1_CH7_ACTION_DISABLE_SUB_EN)
+#define RAP_TIMER1_CH7_ACTION_PAUSE                    offsetof(RAP_TypeDef, TIM1_CH7_ACTION_PAUSE_SUB_EN)
+#define RAP_TIMER1_CH7_ACTION_START                    offsetof(RAP_TypeDef, TIM1_CH7_ACTION_START_SUB_EN)
+#define RAP_TIMER1_CH8_ACTION_DISABLE                  offsetof(RAP_TypeDef, TIM1_CH8_ACTION_DISABLE_SUB_EN)
+#define RAP_TIMER1_CH8_ACTION_PAUSE                    offsetof(RAP_TypeDef, TIM1_CH8_ACTION_PAUSE_SUB_EN)
+#define RAP_TIMER1_CH8_ACTION_START                    offsetof(RAP_TypeDef, TIM1_CH8_ACTION_START_SUB_EN)
 #define RAP_GPIOA_0_EVENT                                offsetof(RAP_TypeDef, GPIO0_0_EVNT_PUB_EN)
 #define RAP_GPIOA_1_EVENT                                offsetof(RAP_TypeDef, GPIO0_1_EVNT_PUB_EN)
 #define RAP_GPIOA_2_EVENT                                offsetof(RAP_TypeDef, GPIO0_2_EVNT_PUB_EN)
@@ -596,202 +596,202 @@ typedef struct
 #define RAP_GPIOB_15_EVENT                               offsetof(RAP_TypeDef, GPIO0_47_EVNT_PUB_EN)
 #define RAP_GPIOB_16_EVENT                               offsetof(RAP_TypeDef, GPIO0_48_EVNT_PUB_EN)
 #define RAP_GPIOB_17_EVENT                               offsetof(RAP_TypeDef, GPIO0_49_EVNT_PUB_EN)
-#define RAP_GPIOA_0_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_0_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_1_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_1_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_2_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_2_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_3_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_3_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_4_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_4_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_5_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_5_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_6_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_6_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_7_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_7_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_8_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_8_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_9_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_9_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_10_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_10_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_11_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_11_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_12_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_12_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_13_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_13_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_14_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_14_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_15_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_15_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_16_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_16_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_17_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_17_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_18_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_18_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_19_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_19_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_20_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_20_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_21_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_21_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_22_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_22_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_23_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_23_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_24_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_24_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_25_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_25_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_26_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_26_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_27_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_27_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_28_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_28_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_29_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_29_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_30_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_30_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_31_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_31_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_0_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_32_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_1_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_33_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_2_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_34_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_3_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_35_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_4_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_36_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_5_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_37_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_6_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_38_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_7_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_39_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_8_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_40_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_9_ACTION_DRCLR                         offsetof(RAP_TypeDef, GPIO0_41_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_10_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_42_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_11_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_43_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_12_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_44_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_13_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_45_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_14_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_46_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_15_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_47_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_16_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_48_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOB_17_ACTION_DRCLR                        offsetof(RAP_TypeDef, GPIO0_49_TASK_DRCLR_SUB_EN)
-#define RAP_GPIOA_0_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_0_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_1_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_1_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_2_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_2_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_3_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_3_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_4_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_4_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_5_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_5_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_6_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_6_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_7_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_7_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_8_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_8_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_9_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_9_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_10_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_10_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_11_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_11_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_12_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_12_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_13_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_13_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_14_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_14_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_15_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_15_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_16_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_16_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_17_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_17_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_18_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_18_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_19_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_19_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_20_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_20_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_21_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_21_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_22_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_22_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_23_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_23_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_24_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_24_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_25_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_25_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_26_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_26_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_27_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_27_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_28_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_28_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_29_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_29_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_30_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_30_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_31_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_31_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_0_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_32_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_1_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_33_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_2_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_34_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_3_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_35_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_4_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_36_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_5_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_37_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_6_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_38_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_7_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_39_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_8_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_40_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_9_ACTION_DRSET                         offsetof(RAP_TypeDef, GPIO0_41_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_10_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_42_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_11_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_43_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_12_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_44_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_13_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_45_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_14_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_46_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_15_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_47_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_16_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_48_TASK_DRSET_SUB_EN)
-#define RAP_GPIOB_17_ACTION_DRSET                        offsetof(RAP_TypeDef, GPIO0_49_TASK_DRSET_SUB_EN)
-#define RAP_GPIOA_0_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_0_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_1_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_1_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_2_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_2_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_3_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_3_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_4_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_4_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_5_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_5_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_6_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_6_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_7_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_7_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_8_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_8_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_9_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_9_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_10_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_10_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_11_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_11_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_12_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_12_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_13_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_13_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_14_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_14_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_15_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_15_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_16_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_16_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_17_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_17_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_18_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_18_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_19_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_19_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_20_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_20_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_21_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_21_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_22_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_22_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_23_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_23_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_24_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_24_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_25_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_25_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_26_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_26_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_27_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_27_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_28_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_28_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_29_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_29_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_30_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_30_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOA_31_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_31_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_0_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_32_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_1_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_33_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_2_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_34_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_3_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_35_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_4_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_36_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_5_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_37_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_6_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_38_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_7_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_39_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_8_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_40_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_9_ACTION_DRTOGGLE                      offsetof(RAP_TypeDef, GPIO0_41_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_10_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_42_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_11_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_43_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_12_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_44_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_13_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_45_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_14_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_46_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_15_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_47_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_16_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_48_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIOB_17_ACTION_DRTOGGLE                     offsetof(RAP_TypeDef, GPIO0_49_TASK_DRTOGGLE_SUB_EN)
-#define RAP_GPIO_ACTION_NOP                              offsetof(RAP_TypeDef, GPIO0_TASK_NOP_SUB_EN)
+#define RAP_GPIOA_0_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_0_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_1_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_1_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_2_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_2_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_3_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_3_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_4_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_4_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_5_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_5_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_6_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_6_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_7_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_7_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_8_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_8_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_9_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_9_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_10_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_10_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_11_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_11_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_12_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_12_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_13_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_13_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_14_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_14_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_15_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_15_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_16_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_16_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_17_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_17_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_18_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_18_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_19_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_19_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_20_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_20_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_21_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_21_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_22_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_22_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_23_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_23_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_24_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_24_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_25_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_25_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_26_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_26_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_27_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_27_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_28_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_28_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_29_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_29_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_30_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_30_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_31_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_31_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_0_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_32_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_1_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_33_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_2_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_34_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_3_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_35_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_4_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_36_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_5_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_37_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_6_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_38_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_7_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_39_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_8_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_40_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_9_ACTION_DRCLR                       offsetof(RAP_TypeDef, GPIO0_41_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_10_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_42_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_11_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_43_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_12_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_44_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_13_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_45_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_14_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_46_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_15_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_47_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_16_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_48_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOB_17_ACTION_DRCLR                      offsetof(RAP_TypeDef, GPIO0_49_ACTION_DRCLR_SUB_EN)
+#define RAP_GPIOA_0_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_0_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_1_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_1_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_2_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_2_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_3_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_3_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_4_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_4_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_5_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_5_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_6_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_6_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_7_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_7_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_8_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_8_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_9_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_9_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_10_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_10_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_11_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_11_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_12_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_12_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_13_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_13_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_14_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_14_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_15_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_15_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_16_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_16_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_17_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_17_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_18_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_18_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_19_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_19_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_20_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_20_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_21_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_21_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_22_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_22_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_23_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_23_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_24_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_24_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_25_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_25_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_26_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_26_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_27_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_27_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_28_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_28_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_29_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_29_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_30_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_30_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_31_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_31_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_0_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_32_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_1_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_33_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_2_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_34_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_3_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_35_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_4_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_36_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_5_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_37_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_6_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_38_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_7_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_39_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_8_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_40_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_9_ACTION_DRSET                       offsetof(RAP_TypeDef, GPIO0_41_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_10_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_42_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_11_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_43_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_12_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_44_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_13_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_45_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_14_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_46_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_15_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_47_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_16_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_48_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOB_17_ACTION_DRSET                      offsetof(RAP_TypeDef, GPIO0_49_ACTION_DRSET_SUB_EN)
+#define RAP_GPIOA_0_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_0_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_1_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_1_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_2_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_2_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_3_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_3_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_4_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_4_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_5_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_5_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_6_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_6_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_7_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_7_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_8_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_8_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_9_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_9_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_10_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_10_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_11_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_11_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_12_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_12_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_13_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_13_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_14_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_14_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_15_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_15_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_16_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_16_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_17_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_17_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_18_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_18_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_19_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_19_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_20_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_20_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_21_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_21_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_22_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_22_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_23_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_23_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_24_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_24_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_25_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_25_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_26_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_26_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_27_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_27_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_28_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_28_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_29_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_29_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_30_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_30_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOA_31_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_31_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_0_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_32_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_1_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_33_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_2_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_34_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_3_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_35_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_4_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_36_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_5_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_37_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_6_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_38_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_7_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_39_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_8_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_40_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_9_ACTION_DRTOGGLE                    offsetof(RAP_TypeDef, GPIO0_41_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_10_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_42_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_11_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_43_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_12_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_44_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_13_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_45_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_14_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_46_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_15_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_47_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_16_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_48_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIOB_17_ACTION_DRTOGGLE                   offsetof(RAP_TypeDef, GPIO0_49_ACTION_DRTOGGLE_SUB_EN)
+#define RAP_GPIO_ACTION_NOP                            offsetof(RAP_TypeDef, GPIO0_ACTION_NOP_SUB_EN)
 #define RAP_IR_EVENT_TXDONE                              offsetof(RAP_TypeDef, GIRDA_EVNT_TXDONE_PUB_EN)
 #define RAP_IR_EVENT_RXDONE                              offsetof(RAP_TypeDef, GIRDA_EVNT_RXDONE_PUB_EN)
-#define RAP_IR_ACTION_START_TX                           offsetof(RAP_TypeDef, GIRDA_TASK_START_TX_SUB_EN)
-#define RAP_IR_ACTION_START_RX                           offsetof(RAP_TypeDef, GIRDA_TASK_START_RX_SUB_EN)
+#define RAP_IR_ACTION_START_TX                         offsetof(RAP_TypeDef, GIRDA_ACTION_START_TX_SUB_EN)
+#define RAP_IR_ACTION_START_RX                         offsetof(RAP_TypeDef, GIRDA_ACTION_START_RX_SUB_EN)
 #define RAP_I2C0_EVENT_ERROR                             offsetof(RAP_TypeDef, I2C0_EVNT_ERROR_PUB_EN)
 #define RAP_I2C0_EVENT_STARTED                           offsetof(RAP_TypeDef, I2C0_EVNT_STARTED_PUB_EN)
 #define RAP_I2C0_EVENT_STOPPED                           offsetof(RAP_TypeDef, I2C0_EVNT_STOPPED_PUB_EN)
-#define RAP_I2C0_ACTION_START                            offsetof(RAP_TypeDef, I2C0_TASK_START_SUB_EN)
+#define RAP_I2C0_ACTION_START                          offsetof(RAP_TypeDef, I2C0_ACTION_START_SUB_EN)
 #define RAP_I2C1_EVENT_ERROR                             offsetof(RAP_TypeDef, I2C1_EVNT_ERROR_PUB_EN)
 #define RAP_I2C1_EVENT_STARTED                           offsetof(RAP_TypeDef, I2C1_EVNT_STARTED_PUB_EN)
 #define RAP_I2C1_EVENT_STOPPED                           offsetof(RAP_TypeDef, I2C1_EVNT_STOPPED_PUB_EN)
-#define RAP_I2C1_ACTION_START                            offsetof(RAP_TypeDef, I2C1_TASK_START_SUB_EN)
+#define RAP_I2C1_ACTION_START                          offsetof(RAP_TypeDef, I2C1_ACTION_START_SUB_EN)
 #define RAP_ADC_EVENT_DONE                               offsetof(RAP_TypeDef, AUXADC_EVNT_DONE_PUB_EN)
 #define RAP_ADC_EVENT_RESULTDONE                         offsetof(RAP_TypeDef, AUXADC_EVNT_RESULTDONE_PUB_EN)
-#define RAP_ADC_ACTION_ONE_SHOT_SAMPLE                   offsetof(RAP_TypeDef, AUXADC_TASK_ONE_SHOT_SAMPLE_SUB_EN)
+#define RAP_ADC_ACTION_ONE_SHOT_SAMPLE                 offsetof(RAP_TypeDef, AUXADC_ACTION_ONE_SHOT_SAMPLE_SUB_EN)
 #define RAP_SPI3WIRE_EVENT_END                           offsetof(RAP_TypeDef, SPI3WIRE_EVNT_END_PUB_EN)
-#define RAP_SPI3WIRE_ACTION_START                        offsetof(RAP_TypeDef, SPI3WIRE_TASK_START_SUB_EN)
+#define RAP_SPI3WIRE_ACTION_START                      offsetof(RAP_TypeDef, SPI3WIRE_ACTION_START_SUB_EN)
 #define RAP_SPI0_EVENT_START                             offsetof(RAP_TypeDef, SPI0_EVNT_START_PUB_EN)
 #define RAP_SPI0_EVENT_END                               offsetof(RAP_TypeDef, SPI0_EVNT_END_PUB_EN)
-#define RAP_SPI0_ACTION_START                            offsetof(RAP_TypeDef, SPI0_TASK_START_SUB_EN)
+#define RAP_SPI0_ACTION_START                          offsetof(RAP_TypeDef, SPI0_ACTION_START_SUB_EN)
 #define RAP_SPI1_EVENT_START                             offsetof(RAP_TypeDef, SPI1_EVNT_START_PUB_EN)
 #define RAP_SPI1_EVENT_END                               offsetof(RAP_TypeDef, SPI1_EVNT_END_PUB_EN)
-#define RAP_SPI1_ACTION_START                            offsetof(RAP_TypeDef, SPI1_TASK_START_SUB_EN)
+#define RAP_SPI1_ACTION_START                          offsetof(RAP_TypeDef, SPI1_ACTION_START_SUB_EN)
 #define RAP_RTC_EVENT_TICK                               offsetof(RAP_TypeDef, RTC_EVNT_TICK_PUB_EN)
 #define RAP_RTC_EVENT_OVERFLOW                           offsetof(RAP_TypeDef, RTC_EVNT_OVRFLW_PUB_EN)
 #define RAP_RTC_EVENT_COMPARE0                           offsetof(RAP_TypeDef, RTC_EVNT_COMPARE0_PUB_EN)
 #define RAP_RTC_EVENT_COMPARE1                           offsetof(RAP_TypeDef, RTC_EVNT_COMPARE1_PUB_EN)
 #define RAP_RTC_EVENT_COMPARE2                           offsetof(RAP_TypeDef, RTC_EVNT_COMPARE2_PUB_EN)
 #define RAP_RTC_EVENT_COMPARE3                           offsetof(RAP_TypeDef, RTC_EVNT_COMPARE3_PUB_EN)
-#define RAP_RTC_ACTION_CLEAR                             offsetof(RAP_TypeDef, RTC_TASK_CLEAR_SUB_EN)
-#define RAP_RTC_ACTION_STOP                              offsetof(RAP_TypeDef, RTC_TASK_STOP_SUB_EN)
-#define RAP_RTC_ACTION_START                             offsetof(RAP_TypeDef, RTC_TASK_START_SUB_EN)
-#define RAP_RTC_ACTION_RELOAD_CMP0                       offsetof(RAP_TypeDef, RTC_TASK_RELOAD_CMP0_SUB_EN)
-#define RAP_RTC_ACTION_RELOAD_CMP1                       offsetof(RAP_TypeDef, RTC_TASK_RELOAD_CMP1_SUB_EN)
-#define RAP_RTC_ACTION_RELOAD_CMP2                       offsetof(RAP_TypeDef, RTC_TASK_RELOAD_CMP2_SUB_EN)
-#define RAP_RTC_ACTION_RELOAD_CMP3                       offsetof(RAP_TypeDef, RTC_TASK_RELOAD_CMP3_SUB_EN)
+#define RAP_RTC_ACTION_CLEAR                           offsetof(RAP_TypeDef, RTC_ACTION_CLEAR_SUB_EN)
+#define RAP_RTC_ACTION_STOP                            offsetof(RAP_TypeDef, RTC_ACTION_STOP_SUB_EN)
+#define RAP_RTC_ACTION_START                           offsetof(RAP_TypeDef, RTC_ACTION_START_SUB_EN)
+#define RAP_RTC_ACTION_RELOAD_CMP0                     offsetof(RAP_TypeDef, RTC_ACTION_RELOAD_CMP0_SUB_EN)
+#define RAP_RTC_ACTION_RELOAD_CMP1                     offsetof(RAP_TypeDef, RTC_ACTION_RELOAD_CMP1_SUB_EN)
+#define RAP_RTC_ACTION_RELOAD_CMP2                     offsetof(RAP_TypeDef, RTC_ACTION_RELOAD_CMP2_SUB_EN)
+#define RAP_RTC_ACTION_RELOAD_CMP3                     offsetof(RAP_TypeDef, RTC_ACTION_RELOAD_CMP3_SUB_EN)
 #define RAP_LPC_EVENT_STATUS                             offsetof(RAP_TypeDef, LPC_EVNT_STATUS_PUB_EN)
-#define RAP_LPC_ACTION_START                             offsetof(RAP_TypeDef, LPC_TASK_START_SUB_EN)
-#define RAP_LPC_ACTION_STOP                              offsetof(RAP_TypeDef, LPC_TASK_STOP_SUB_EN)
+#define RAP_LPC_ACTION_START                           offsetof(RAP_TypeDef, LPC_ACTION_START_SUB_EN)
+#define RAP_LPC_ACTION_STOP                            offsetof(RAP_TypeDef, LPC_ACTION_STOP_SUB_EN)
 #define RAP_DMA_EVENT_INT_TRANSFER3                      offsetof(RAP_TypeDef, DMA_EVNT_INT_TFR3_PUB_EN)
 #define RAP_DMA_EVENT_INT_TRANSFER4                      offsetof(RAP_TypeDef, DMA_EVNT_INT_TFR4_PUB_EN)
 #define RAP_DMA_EVENT_INT_BLOCK3                         offsetof(RAP_TypeDef, DMA_EVNT_INT_BLK3_PUB_EN)
 #define RAP_DMA_EVENT_INT_BLOCK4                         offsetof(RAP_TypeDef, DMA_EVNT_INT_BLK4_PUB_EN)
-#define RAP_DMA_ACTION_CHANNEL_EN3                       offsetof(RAP_TypeDef, DMA_TASK_CHN_EN3_SUB_EN)
-#define RAP_DMA_ACTION_CHANNEL_EN4                       offsetof(RAP_TypeDef, DMA_TASK_CHN_EN4_SUB_EN)
+#define RAP_DMA_ACTION_CHANNEL_EN3                     offsetof(RAP_TypeDef, DMA_ACTION_CHN_EN3_SUB_EN)
+#define RAP_DMA_ACTION_CHANNEL_EN4                     offsetof(RAP_TypeDef, DMA_ACTION_CHN_EN4_SUB_EN)
 #define RAP_GRTC_EVENT_COMPARE0                          offsetof(RAP_TypeDef, GRTC_EVNT_COMPARE0_PUB_EN)
 #define RAP_GRTC_EVENT_COMPARE1                          offsetof(RAP_TypeDef, GRTC_EVNT_COMPARE1_PUB_EN)
 #define RAP_GRTC_EVENT_COMPARE2                          offsetof(RAP_TypeDef, GRTC_EVNT_COMPARE2_PUB_EN)
@@ -800,20 +800,20 @@ typedef struct
 #define RAP_GRTC_EVENT_COMPARE5                          offsetof(RAP_TypeDef, GRTC_EVNT_COMPARE5_PUB_EN)
 #define RAP_GRTC_EVENT_COMPARE6                          offsetof(RAP_TypeDef, GRTC_EVNT_COMPARE6_PUB_EN)
 #define RAP_GRTC_EVENT_COMPARE7                          offsetof(RAP_TypeDef, GRTC_EVNT_COMPARE7_PUB_EN)
-#define RAP_GRTC_ACTION_RELOAD_CMP0                      offsetof(RAP_TypeDef, GRTC_TASK_RELOAD_CMP0_SUB_EN)
-#define RAP_GRTC_ACTION_RELOAD_CMP1                      offsetof(RAP_TypeDef, GRTC_TASK_RELOAD_CMP1_SUB_EN)
-#define RAP_GRTC_ACTION_RELOAD_CMP2                      offsetof(RAP_TypeDef, GRTC_TASK_RELOAD_CMP2_SUB_EN)
-#define RAP_GRTC_ACTION_RELOAD_CMP3                      offsetof(RAP_TypeDef, GRTC_TASK_RELOAD_CMP3_SUB_EN)
-#define RAP_GRTC_ACTION_RELOAD_CMP4                      offsetof(RAP_TypeDef, GRTC_TASK_RELOAD_CMP4_SUB_EN)
-#define RAP_GRTC_ACTION_RELOAD_CMP5                      offsetof(RAP_TypeDef, GRTC_TASK_RELOAD_CMP5_SUB_EN)
-#define RAP_GRTC_ACTION_RELOAD_CMP6                      offsetof(RAP_TypeDef, GRTC_TASK_RELOAD_CMP6_SUB_EN)
-#define RAP_GRTC_ACTION_RELOAD_CMP7                      offsetof(RAP_TypeDef, GRTC_TASK_RELOAD_CMP7_SUB_EN)
+#define RAP_GRTC_ACTION_RELOAD_CMP0                    offsetof(RAP_TypeDef, GRTC_ACTION_RELOAD_CMP0_SUB_EN)
+#define RAP_GRTC_ACTION_RELOAD_CMP1                    offsetof(RAP_TypeDef, GRTC_ACTION_RELOAD_CMP1_SUB_EN)
+#define RAP_GRTC_ACTION_RELOAD_CMP2                    offsetof(RAP_TypeDef, GRTC_ACTION_RELOAD_CMP2_SUB_EN)
+#define RAP_GRTC_ACTION_RELOAD_CMP3                    offsetof(RAP_TypeDef, GRTC_ACTION_RELOAD_CMP3_SUB_EN)
+#define RAP_GRTC_ACTION_RELOAD_CMP4                    offsetof(RAP_TypeDef, GRTC_ACTION_RELOAD_CMP4_SUB_EN)
+#define RAP_GRTC_ACTION_RELOAD_CMP5                    offsetof(RAP_TypeDef, GRTC_ACTION_RELOAD_CMP5_SUB_EN)
+#define RAP_GRTC_ACTION_RELOAD_CMP6                    offsetof(RAP_TypeDef, GRTC_ACTION_RELOAD_CMP6_SUB_EN)
+#define RAP_GRTC_ACTION_RELOAD_CMP7                    offsetof(RAP_TypeDef, GRTC_ACTION_RELOAD_CMP7_SUB_EN)
 #define RAP_SDMK_EVENT_DONE                              offsetof(RAP_TypeDef, SDMK_EVNT_DONE_PUB_EN)
-#define RAP_SDMK_ACTION_START                            offsetof(RAP_TypeDef, SDMK_TASK_START_SUB_EN)
+#define RAP_SDMK_ACTION_START                          offsetof(RAP_TypeDef, SDMK_ACTION_START_SUB_EN)
 #define RAP_OSC10M_EVENT_CAL_DONE                        offsetof(RAP_TypeDef, OSC10M_EVNT_CAL_DONE_PUB_EN)
-#define RAP_OSC10M_ACTION_CAL                            offsetof(RAP_TypeDef, OSC10M_TASK_CAL_SUB_EN)
+#define RAP_OSC10M_ACTION_CAL                          offsetof(RAP_TypeDef, OSC10M_ACTION_CAL_SUB_EN)
 #define RAP_OSC80M_EVENT_CAL_DONE                        offsetof(RAP_TypeDef, OSC80M_EVNT_CAL_DONE_PUB_EN)
-#define RAP_OSC80M_ACTION_CAL                            offsetof(RAP_TypeDef, OSC80M_TASK_CAL_SUB_EN)
+#define RAP_OSC80M_ACTION_CAL                          offsetof(RAP_TypeDef, OSC80M_ACTION_CAL_SUB_EN)
 #define RAP_TMETER_EVENT_DATARDY                         offsetof(RAP_TypeDef, TMETER_EVNT_DATARDY_PUB_EN)
 #define RAP_TMETER_EVENT_ABS_CMP0                        offsetof(RAP_TypeDef, TMETER_EVNT_ABS_CMP0_PUB_EN)
 #define RAP_TMETER_EVENT_ABS_CMP1                        offsetof(RAP_TypeDef, TMETER_EVNT_ABS_CMP1_PUB_EN)
@@ -824,7 +824,7 @@ typedef struct
 #define RAP_TMETER_EVENT_REL_CMP2                        offsetof(RAP_TypeDef, TMETER_EVNT_REL_CMP2_PUB_EN)
 #define RAP_TMETER_EVENT_REL_CMP3                        offsetof(RAP_TypeDef, TMETER_EVNT_REL_CMP3_PUB_EN)
 #define RAP_TMETER_EVENT_FW_REL_COMP3                    offsetof(RAP_TypeDef, TMETER_EVNT_FW_REL_COMP3_PUB_EN)
-#define RAP_TMETER_ACTION_ONESHOT                        offsetof(RAP_TypeDef, TMETER_TASK_ONESHOT_SUB_EN)
+#define RAP_TMETER_ACTION_ONESHOT                      offsetof(RAP_TypeDef, TMETER_ACTION_ONESHOT_SUB_EN)
 
 /*============================================================================*
  *                          RAP Registers and Field Descriptions
@@ -1021,7 +1021,7 @@ typedef union
         uint32_t r_enhtim_task_disable_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} ENHTIM_TASK_DISABLE_SUB_EN_TypeDef;
+} ENHTIM_ACTION_DISABLE_SUB_EN_TypeDef;
 
 
 /* 0x48
@@ -1036,7 +1036,7 @@ typedef union
         uint32_t r_enhtim_task_pause_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} ENHTIM_TASK_PAUSE_SUB_EN_TypeDef;
+} ENHTIM_ACTION_PAUSE_SUB_EN_TypeDef;
 
 
 /* 0x4C
@@ -1051,7 +1051,7 @@ typedef union
         uint32_t r_enhtim_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} ENHTIM_TASK_START_SUB_EN_TypeDef;
+} ENHTIM_ACTION_START_SUB_EN_TypeDef;
 
 
 
@@ -1082,7 +1082,7 @@ typedef union
         uint32_t r_keyscan_task_manual_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} KEYSCAN_TASK_MANUAL_SUB_EN_TypeDef;
+} KEYSCAN_ACTION_MANUAL_SUB_EN_TypeDef;
 
 
 
@@ -1660,7 +1660,7 @@ typedef union
         uint32_t r_tim1_ch0_task_disable_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH0_TASK_DISABLE_SUB_EN_TypeDef;
+} TIM1_CH0_ACTION_DISABLE_SUB_EN_TypeDef;
 
 
 /* 0x114
@@ -1675,7 +1675,7 @@ typedef union
         uint32_t r_tim1_ch0_task_pause_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH0_TASK_PAUSE_SUB_EN_TypeDef;
+} TIM1_CH0_ACTION_PAUSE_SUB_EN_TypeDef;
 
 
 /* 0x118
@@ -1690,7 +1690,7 @@ typedef union
         uint32_t r_tim1_ch0_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH0_TASK_START_SUB_EN_TypeDef;
+} TIM1_CH0_ACTION_START_SUB_EN_TypeDef;
 
 
 /* 0x11C
@@ -1705,7 +1705,7 @@ typedef union
         uint32_t r_tim1_ch1_task_disable_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH1_TASK_DISABLE_SUB_EN_TypeDef;
+} TIM1_CH1_ACTION_DISABLE_SUB_EN_TypeDef;
 
 
 /* 0x120
@@ -1720,7 +1720,7 @@ typedef union
         uint32_t r_tim1_ch1_task_pause_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH1_TASK_PAUSE_SUB_EN_TypeDef;
+} TIM1_CH1_ACTION_PAUSE_SUB_EN_TypeDef;
 
 
 /* 0x124
@@ -1735,7 +1735,7 @@ typedef union
         uint32_t r_tim1_ch1_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH1_TASK_START_SUB_EN_TypeDef;
+} TIM1_CH1_ACTION_START_SUB_EN_TypeDef;
 
 
 /* 0x128
@@ -1750,7 +1750,7 @@ typedef union
         uint32_t r_tim1_ch2_task_disable_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH2_TASK_DISABLE_SUB_EN_TypeDef;
+} TIM1_CH2_ACTION_DISABLE_SUB_EN_TypeDef;
 
 
 /* 0x12C
@@ -1765,7 +1765,7 @@ typedef union
         uint32_t r_tim1_ch2_task_pause_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH2_TASK_PAUSE_SUB_EN_TypeDef;
+} TIM1_CH2_ACTION_PAUSE_SUB_EN_TypeDef;
 
 
 /* 0x130
@@ -1780,7 +1780,7 @@ typedef union
         uint32_t r_tim1_ch2_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH2_TASK_START_SUB_EN_TypeDef;
+} TIM1_CH2_ACTION_START_SUB_EN_TypeDef;
 
 
 /* 0x134
@@ -1795,7 +1795,7 @@ typedef union
         uint32_t r_tim1_ch3_task_disable_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH3_TASK_DISABLE_SUB_EN_TypeDef;
+} TIM1_CH3_ACTION_DISABLE_SUB_EN_TypeDef;
 
 
 /* 0x138
@@ -1810,7 +1810,7 @@ typedef union
         uint32_t r_tim1_ch3_task_pause_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH3_TASK_PAUSE_SUB_EN_TypeDef;
+} TIM1_CH3_ACTION_PAUSE_SUB_EN_TypeDef;
 
 
 /* 0x13C
@@ -1825,7 +1825,7 @@ typedef union
         uint32_t r_tim1_ch3_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH3_TASK_START_SUB_EN_TypeDef;
+} TIM1_CH3_ACTION_START_SUB_EN_TypeDef;
 
 
 /* 0x140
@@ -1840,7 +1840,7 @@ typedef union
         uint32_t r_tim1_ch4_task_disable_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH4_TASK_DISABLE_SUB_EN_TypeDef;
+} TIM1_CH4_ACTION_DISABLE_SUB_EN_TypeDef;
 
 
 /* 0x144
@@ -1855,7 +1855,7 @@ typedef union
         uint32_t r_tim1_ch4_task_pause_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH4_TASK_PAUSE_SUB_EN_TypeDef;
+} TIM1_CH4_ACTION_PAUSE_SUB_EN_TypeDef;
 
 
 /* 0x148
@@ -1870,7 +1870,7 @@ typedef union
         uint32_t r_tim1_ch4_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH4_TASK_START_SUB_EN_TypeDef;
+} TIM1_CH4_ACTION_START_SUB_EN_TypeDef;
 
 
 /* 0x14C
@@ -1885,7 +1885,7 @@ typedef union
         uint32_t r_tim1_ch5_task_disable_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH5_TASK_DISABLE_SUB_EN_TypeDef;
+} TIM1_CH5_ACTION_DISABLE_SUB_EN_TypeDef;
 
 
 /* 0x150
@@ -1900,7 +1900,7 @@ typedef union
         uint32_t r_tim1_ch5_task_pause_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH5_TASK_PAUSE_SUB_EN_TypeDef;
+} TIM1_CH5_ACTION_PAUSE_SUB_EN_TypeDef;
 
 
 /* 0x154
@@ -1915,7 +1915,7 @@ typedef union
         uint32_t r_tim1_ch5_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH5_TASK_START_SUB_EN_TypeDef;
+} TIM1_CH5_ACTION_START_SUB_EN_TypeDef;
 
 
 /* 0x158
@@ -1930,7 +1930,7 @@ typedef union
         uint32_t r_tim1_ch6_task_disable_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH6_TASK_DISABLE_SUB_EN_TypeDef;
+} TIM1_CH6_ACTION_DISABLE_SUB_EN_TypeDef;
 
 
 /* 0x15C
@@ -1945,7 +1945,7 @@ typedef union
         uint32_t r_tim1_ch6_task_pause_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH6_TASK_PAUSE_SUB_EN_TypeDef;
+} TIM1_CH6_ACTION_PAUSE_SUB_EN_TypeDef;
 
 
 /* 0x160
@@ -1960,7 +1960,7 @@ typedef union
         uint32_t r_tim1_ch6_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH6_TASK_START_SUB_EN_TypeDef;
+} TIM1_CH6_ACTION_START_SUB_EN_TypeDef;
 
 
 /* 0x164
@@ -1975,7 +1975,7 @@ typedef union
         uint32_t r_tim1_ch7_task_disable_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH7_TASK_DISABLE_SUB_EN_TypeDef;
+} TIM1_CH7_ACTION_DISABLE_SUB_EN_TypeDef;
 
 
 /* 0x168
@@ -1990,7 +1990,7 @@ typedef union
         uint32_t r_tim1_ch7_task_pause_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH7_TASK_PAUSE_SUB_EN_TypeDef;
+} TIM1_CH7_ACTION_PAUSE_SUB_EN_TypeDef;
 
 
 /* 0x16C
@@ -2005,7 +2005,7 @@ typedef union
         uint32_t r_tim1_ch7_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH7_TASK_START_SUB_EN_TypeDef;
+} TIM1_CH7_ACTION_START_SUB_EN_TypeDef;
 
 
 /* 0x170
@@ -2020,7 +2020,7 @@ typedef union
         uint32_t r_tim1_ch8_task_disable_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH8_TASK_DISABLE_SUB_EN_TypeDef;
+} TIM1_CH8_ACTION_DISABLE_SUB_EN_TypeDef;
 
 
 /* 0x174
@@ -2035,7 +2035,7 @@ typedef union
         uint32_t r_tim1_ch8_task_pause_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH8_TASK_PAUSE_SUB_EN_TypeDef;
+} TIM1_CH8_ACTION_PAUSE_SUB_EN_TypeDef;
 
 
 /* 0x178
@@ -2050,7 +2050,7 @@ typedef union
         uint32_t r_tim1_ch8_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TIM1_CH8_TASK_START_SUB_EN_TypeDef;
+} TIM1_CH8_ACTION_START_SUB_EN_TypeDef;
 
 
 
@@ -2817,7 +2817,7 @@ typedef union
         uint32_t r_gpio0_0_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_0_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_0_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x434
@@ -2832,7 +2832,7 @@ typedef union
         uint32_t r_gpio0_1_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_1_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_1_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x438
@@ -2847,7 +2847,7 @@ typedef union
         uint32_t r_gpio0_2_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_2_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_2_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x43C
@@ -2862,7 +2862,7 @@ typedef union
         uint32_t r_gpio0_3_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_3_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_3_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x440
@@ -2877,7 +2877,7 @@ typedef union
         uint32_t r_gpio0_4_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_4_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_4_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x444
@@ -2892,7 +2892,7 @@ typedef union
         uint32_t r_gpio0_5_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_5_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_5_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x448
@@ -2907,7 +2907,7 @@ typedef union
         uint32_t r_gpio0_6_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_6_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_6_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x44C
@@ -2922,7 +2922,7 @@ typedef union
         uint32_t r_gpio0_7_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_7_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_7_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x450
@@ -2937,7 +2937,7 @@ typedef union
         uint32_t r_gpio0_8_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_8_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_8_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x454
@@ -2952,7 +2952,7 @@ typedef union
         uint32_t r_gpio0_9_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_9_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_9_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x458
@@ -2967,7 +2967,7 @@ typedef union
         uint32_t r_gpio0_10_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_10_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_10_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x45C
@@ -2982,7 +2982,7 @@ typedef union
         uint32_t r_gpio0_11_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_11_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_11_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x460
@@ -2997,7 +2997,7 @@ typedef union
         uint32_t r_gpio0_12_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_12_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_12_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x464
@@ -3012,7 +3012,7 @@ typedef union
         uint32_t r_gpio0_13_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_13_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_13_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x468
@@ -3027,7 +3027,7 @@ typedef union
         uint32_t r_gpio0_14_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_14_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_14_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x46C
@@ -3042,7 +3042,7 @@ typedef union
         uint32_t r_gpio0_15_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_15_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_15_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x470
@@ -3057,7 +3057,7 @@ typedef union
         uint32_t r_gpio0_16_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_16_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_16_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x474
@@ -3072,7 +3072,7 @@ typedef union
         uint32_t r_gpio0_17_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_17_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_17_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x478
@@ -3087,7 +3087,7 @@ typedef union
         uint32_t r_gpio0_18_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_18_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_18_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x47C
@@ -3102,7 +3102,7 @@ typedef union
         uint32_t r_gpio0_19_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_19_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_19_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x480
@@ -3117,7 +3117,7 @@ typedef union
         uint32_t r_gpio0_20_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_20_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_20_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x484
@@ -3132,7 +3132,7 @@ typedef union
         uint32_t r_gpio0_21_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_21_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_21_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x488
@@ -3147,7 +3147,7 @@ typedef union
         uint32_t r_gpio0_22_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_22_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_22_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x48C
@@ -3162,7 +3162,7 @@ typedef union
         uint32_t r_gpio0_23_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_23_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_23_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x490
@@ -3177,7 +3177,7 @@ typedef union
         uint32_t r_gpio0_24_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_24_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_24_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x494
@@ -3192,7 +3192,7 @@ typedef union
         uint32_t r_gpio0_25_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_25_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_25_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x498
@@ -3207,7 +3207,7 @@ typedef union
         uint32_t r_gpio0_26_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_26_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_26_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x49C
@@ -3222,7 +3222,7 @@ typedef union
         uint32_t r_gpio0_27_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_27_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_27_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4A0
@@ -3237,7 +3237,7 @@ typedef union
         uint32_t r_gpio0_28_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_28_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_28_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4A4
@@ -3252,7 +3252,7 @@ typedef union
         uint32_t r_gpio0_29_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_29_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_29_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4A8
@@ -3267,7 +3267,7 @@ typedef union
         uint32_t r_gpio0_30_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_30_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_30_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4AC
@@ -3282,7 +3282,7 @@ typedef union
         uint32_t r_gpio0_31_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_31_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_31_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4B0
@@ -3297,7 +3297,7 @@ typedef union
         uint32_t r_gpio0_32_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_32_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_32_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4B4
@@ -3312,7 +3312,7 @@ typedef union
         uint32_t r_gpio0_33_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_33_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_33_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4B8
@@ -3327,7 +3327,7 @@ typedef union
         uint32_t r_gpio0_34_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_34_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_34_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4BC
@@ -3342,7 +3342,7 @@ typedef union
         uint32_t r_gpio0_35_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_35_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_35_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4C0
@@ -3357,7 +3357,7 @@ typedef union
         uint32_t r_gpio0_36_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_36_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_36_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4C4
@@ -3372,7 +3372,7 @@ typedef union
         uint32_t r_gpio0_37_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_37_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_37_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4C8
@@ -3387,7 +3387,7 @@ typedef union
         uint32_t r_gpio0_38_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_38_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_38_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4CC
@@ -3402,7 +3402,7 @@ typedef union
         uint32_t r_gpio0_39_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_39_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_39_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4D0
@@ -3417,7 +3417,7 @@ typedef union
         uint32_t r_gpio0_40_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_40_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_40_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4D4
@@ -3432,7 +3432,7 @@ typedef union
         uint32_t r_gpio0_41_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_41_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_41_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4D8
@@ -3447,7 +3447,7 @@ typedef union
         uint32_t r_gpio0_42_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_42_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_42_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4DC
@@ -3462,7 +3462,7 @@ typedef union
         uint32_t r_gpio0_43_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_43_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_43_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4E0
@@ -3477,7 +3477,7 @@ typedef union
         uint32_t r_gpio0_44_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_44_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_44_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4E4
@@ -3492,7 +3492,7 @@ typedef union
         uint32_t r_gpio0_45_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_45_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_45_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4E8
@@ -3507,7 +3507,7 @@ typedef union
         uint32_t r_gpio0_46_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_46_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_46_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4EC
@@ -3522,7 +3522,7 @@ typedef union
         uint32_t r_gpio0_47_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_47_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_47_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4F0
@@ -3537,7 +3537,7 @@ typedef union
         uint32_t r_gpio0_48_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_48_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_48_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 /* 0x4F4
@@ -3552,7 +3552,7 @@ typedef union
         uint32_t r_gpio0_49_task_drclr_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_49_TASK_DRCLR_SUB_EN_TypeDef;
+} GPIO0_49_ACTION_DRCLR_SUB_EN_TypeDef;
 
 
 
@@ -3568,7 +3568,7 @@ typedef union
         uint32_t r_gpio0_0_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_0_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_0_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x514
@@ -3583,7 +3583,7 @@ typedef union
         uint32_t r_gpio0_1_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_1_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_1_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x518
@@ -3598,7 +3598,7 @@ typedef union
         uint32_t r_gpio0_2_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_2_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_2_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x51C
@@ -3613,7 +3613,7 @@ typedef union
         uint32_t r_gpio0_3_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_3_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_3_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x520
@@ -3628,7 +3628,7 @@ typedef union
         uint32_t r_gpio0_4_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_4_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_4_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x524
@@ -3643,7 +3643,7 @@ typedef union
         uint32_t r_gpio0_5_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_5_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_5_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x528
@@ -3658,7 +3658,7 @@ typedef union
         uint32_t r_gpio0_6_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_6_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_6_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x52C
@@ -3673,7 +3673,7 @@ typedef union
         uint32_t r_gpio0_7_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_7_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_7_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x530
@@ -3688,7 +3688,7 @@ typedef union
         uint32_t r_gpio0_8_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_8_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_8_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x534
@@ -3703,7 +3703,7 @@ typedef union
         uint32_t r_gpio0_9_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_9_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_9_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x538
@@ -3718,7 +3718,7 @@ typedef union
         uint32_t r_gpio0_10_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_10_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_10_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x53C
@@ -3733,7 +3733,7 @@ typedef union
         uint32_t r_gpio0_11_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_11_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_11_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x540
@@ -3748,7 +3748,7 @@ typedef union
         uint32_t r_gpio0_12_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_12_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_12_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x544
@@ -3763,7 +3763,7 @@ typedef union
         uint32_t r_gpio0_13_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_13_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_13_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x548
@@ -3778,7 +3778,7 @@ typedef union
         uint32_t r_gpio0_14_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_14_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_14_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x54C
@@ -3793,7 +3793,7 @@ typedef union
         uint32_t r_gpio0_15_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_15_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_15_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x550
@@ -3808,7 +3808,7 @@ typedef union
         uint32_t r_gpio0_16_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_16_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_16_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x554
@@ -3823,7 +3823,7 @@ typedef union
         uint32_t r_gpio0_17_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_17_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_17_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x558
@@ -3838,7 +3838,7 @@ typedef union
         uint32_t r_gpio0_18_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_18_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_18_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x55C
@@ -3853,7 +3853,7 @@ typedef union
         uint32_t r_gpio0_19_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_19_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_19_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x560
@@ -3868,7 +3868,7 @@ typedef union
         uint32_t r_gpio0_20_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_20_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_20_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x564
@@ -3883,7 +3883,7 @@ typedef union
         uint32_t r_gpio0_21_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_21_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_21_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x568
@@ -3898,7 +3898,7 @@ typedef union
         uint32_t r_gpio0_22_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_22_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_22_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x56C
@@ -3913,7 +3913,7 @@ typedef union
         uint32_t r_gpio0_23_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_23_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_23_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x570
@@ -3928,7 +3928,7 @@ typedef union
         uint32_t r_gpio0_24_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_24_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_24_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x574
@@ -3943,7 +3943,7 @@ typedef union
         uint32_t r_gpio0_25_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_25_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_25_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x578
@@ -3958,7 +3958,7 @@ typedef union
         uint32_t r_gpio0_26_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_26_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_26_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x57C
@@ -3973,7 +3973,7 @@ typedef union
         uint32_t r_gpio0_27_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_27_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_27_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x580
@@ -3988,7 +3988,7 @@ typedef union
         uint32_t r_gpio0_28_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_28_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_28_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x584
@@ -4003,7 +4003,7 @@ typedef union
         uint32_t r_gpio0_29_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_29_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_29_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x588
@@ -4018,7 +4018,7 @@ typedef union
         uint32_t r_gpio0_30_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_30_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_30_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x58C
@@ -4033,7 +4033,7 @@ typedef union
         uint32_t r_gpio0_31_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_31_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_31_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x590
@@ -4048,7 +4048,7 @@ typedef union
         uint32_t r_gpio0_32_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_32_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_32_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x594
@@ -4063,7 +4063,7 @@ typedef union
         uint32_t r_gpio0_33_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_33_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_33_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x598
@@ -4078,7 +4078,7 @@ typedef union
         uint32_t r_gpio0_34_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_34_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_34_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x59C
@@ -4093,7 +4093,7 @@ typedef union
         uint32_t r_gpio0_35_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_35_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_35_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x5A0
@@ -4108,7 +4108,7 @@ typedef union
         uint32_t r_gpio0_36_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_36_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_36_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x5A4
@@ -4123,7 +4123,7 @@ typedef union
         uint32_t r_gpio0_37_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_37_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_37_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x5A8
@@ -4138,7 +4138,7 @@ typedef union
         uint32_t r_gpio0_38_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_38_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_38_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x5AC
@@ -4153,7 +4153,7 @@ typedef union
         uint32_t r_gpio0_39_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_39_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_39_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x5B0
@@ -4168,7 +4168,7 @@ typedef union
         uint32_t r_gpio0_40_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_40_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_40_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x5B4
@@ -4183,7 +4183,7 @@ typedef union
         uint32_t r_gpio0_41_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_41_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_41_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x5B8
@@ -4198,7 +4198,7 @@ typedef union
         uint32_t r_gpio0_42_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_42_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_42_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x5BC
@@ -4213,7 +4213,7 @@ typedef union
         uint32_t r_gpio0_43_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_43_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_43_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x5C0
@@ -4228,7 +4228,7 @@ typedef union
         uint32_t r_gpio0_44_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_44_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_44_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x5C4
@@ -4243,7 +4243,7 @@ typedef union
         uint32_t r_gpio0_45_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_45_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_45_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x5C8
@@ -4258,7 +4258,7 @@ typedef union
         uint32_t r_gpio0_46_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_46_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_46_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x5CC
@@ -4273,7 +4273,7 @@ typedef union
         uint32_t r_gpio0_47_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_47_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_47_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x5D0
@@ -4288,7 +4288,7 @@ typedef union
         uint32_t r_gpio0_48_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_48_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_48_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 /* 0x5D4
@@ -4303,7 +4303,7 @@ typedef union
         uint32_t r_gpio0_49_task_drset_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_49_TASK_DRSET_SUB_EN_TypeDef;
+} GPIO0_49_ACTION_DRSET_SUB_EN_TypeDef;
 
 
 
@@ -4319,7 +4319,7 @@ typedef union
         uint32_t r_gpio0_0_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_0_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_0_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x5F4
@@ -4334,7 +4334,7 @@ typedef union
         uint32_t r_gpio0_1_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_1_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_1_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x5F8
@@ -4349,7 +4349,7 @@ typedef union
         uint32_t r_gpio0_2_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_2_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_2_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x5FC
@@ -4364,7 +4364,7 @@ typedef union
         uint32_t r_gpio0_3_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_3_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_3_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x600
@@ -4379,7 +4379,7 @@ typedef union
         uint32_t r_gpio0_4_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_4_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_4_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x604
@@ -4394,7 +4394,7 @@ typedef union
         uint32_t r_gpio0_5_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_5_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_5_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x608
@@ -4409,7 +4409,7 @@ typedef union
         uint32_t r_gpio0_6_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_6_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_6_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x60C
@@ -4424,7 +4424,7 @@ typedef union
         uint32_t r_gpio0_7_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_7_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_7_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x610
@@ -4439,7 +4439,7 @@ typedef union
         uint32_t r_gpio0_8_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_8_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_8_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x614
@@ -4454,7 +4454,7 @@ typedef union
         uint32_t r_gpio0_9_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_9_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_9_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x618
@@ -4469,7 +4469,7 @@ typedef union
         uint32_t r_gpio0_10_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_10_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_10_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x61C
@@ -4484,7 +4484,7 @@ typedef union
         uint32_t r_gpio0_11_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_11_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_11_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x620
@@ -4499,7 +4499,7 @@ typedef union
         uint32_t r_gpio0_12_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_12_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_12_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x624
@@ -4514,7 +4514,7 @@ typedef union
         uint32_t r_gpio0_13_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_13_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_13_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x628
@@ -4529,7 +4529,7 @@ typedef union
         uint32_t r_gpio0_14_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_14_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_14_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x62C
@@ -4544,7 +4544,7 @@ typedef union
         uint32_t r_gpio0_15_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_15_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_15_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x630
@@ -4559,7 +4559,7 @@ typedef union
         uint32_t r_gpio0_16_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_16_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_16_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x634
@@ -4574,7 +4574,7 @@ typedef union
         uint32_t r_gpio0_17_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_17_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_17_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x638
@@ -4589,7 +4589,7 @@ typedef union
         uint32_t r_gpio0_18_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_18_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_18_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x63C
@@ -4604,7 +4604,7 @@ typedef union
         uint32_t r_gpio0_19_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_19_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_19_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x640
@@ -4619,7 +4619,7 @@ typedef union
         uint32_t r_gpio0_20_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_20_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_20_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x644
@@ -4634,7 +4634,7 @@ typedef union
         uint32_t r_gpio0_21_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_21_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_21_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x648
@@ -4649,7 +4649,7 @@ typedef union
         uint32_t r_gpio0_22_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_22_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_22_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x64C
@@ -4664,7 +4664,7 @@ typedef union
         uint32_t r_gpio0_23_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_23_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_23_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x650
@@ -4679,7 +4679,7 @@ typedef union
         uint32_t r_gpio0_24_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_24_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_24_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x654
@@ -4694,7 +4694,7 @@ typedef union
         uint32_t r_gpio0_25_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_25_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_25_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x658
@@ -4709,7 +4709,7 @@ typedef union
         uint32_t r_gpio0_26_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_26_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_26_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x65C
@@ -4724,7 +4724,7 @@ typedef union
         uint32_t r_gpio0_27_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_27_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_27_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x660
@@ -4739,7 +4739,7 @@ typedef union
         uint32_t r_gpio0_28_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_28_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_28_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x664
@@ -4754,7 +4754,7 @@ typedef union
         uint32_t r_gpio0_29_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_29_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_29_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x668
@@ -4769,7 +4769,7 @@ typedef union
         uint32_t r_gpio0_30_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_30_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_30_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x66C
@@ -4784,7 +4784,7 @@ typedef union
         uint32_t r_gpio0_31_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_31_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_31_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x670
@@ -4799,7 +4799,7 @@ typedef union
         uint32_t r_gpio0_32_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_32_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_32_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x674
@@ -4814,7 +4814,7 @@ typedef union
         uint32_t r_gpio0_33_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_33_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_33_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x678
@@ -4829,7 +4829,7 @@ typedef union
         uint32_t r_gpio0_34_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_34_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_34_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x67C
@@ -4844,7 +4844,7 @@ typedef union
         uint32_t r_gpio0_35_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_35_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_35_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x680
@@ -4859,7 +4859,7 @@ typedef union
         uint32_t r_gpio0_36_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_36_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_36_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x684
@@ -4874,7 +4874,7 @@ typedef union
         uint32_t r_gpio0_37_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_37_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_37_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x688
@@ -4889,7 +4889,7 @@ typedef union
         uint32_t r_gpio0_38_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_38_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_38_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x68C
@@ -4904,7 +4904,7 @@ typedef union
         uint32_t r_gpio0_39_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_39_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_39_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x690
@@ -4919,7 +4919,7 @@ typedef union
         uint32_t r_gpio0_40_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_40_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_40_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x694
@@ -4934,7 +4934,7 @@ typedef union
         uint32_t r_gpio0_41_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_41_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_41_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x698
@@ -4949,7 +4949,7 @@ typedef union
         uint32_t r_gpio0_42_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_42_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_42_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x69C
@@ -4964,7 +4964,7 @@ typedef union
         uint32_t r_gpio0_43_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_43_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_43_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x6A0
@@ -4979,7 +4979,7 @@ typedef union
         uint32_t r_gpio0_44_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_44_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_44_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x6A4
@@ -4994,7 +4994,7 @@ typedef union
         uint32_t r_gpio0_45_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_45_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_45_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x6A8
@@ -5009,7 +5009,7 @@ typedef union
         uint32_t r_gpio0_46_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_46_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_46_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x6AC
@@ -5024,7 +5024,7 @@ typedef union
         uint32_t r_gpio0_47_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_47_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_47_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x6B0
@@ -5039,7 +5039,7 @@ typedef union
         uint32_t r_gpio0_48_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_48_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_48_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 /* 0x6B4
@@ -5054,7 +5054,7 @@ typedef union
         uint32_t r_gpio0_49_task_drtoggle_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_49_TASK_DRTOGGLE_SUB_EN_TypeDef;
+} GPIO0_49_ACTION_DRTOGGLE_SUB_EN_TypeDef;
 
 
 
@@ -5070,7 +5070,7 @@ typedef union
         uint32_t r_gpio0_task_nop_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GPIO0_TASK_NOP_SUB_EN_TypeDef;
+} GPIO0_ACTION_NOP_SUB_EN_TypeDef;
 
 
 
@@ -5116,7 +5116,7 @@ typedef union
         uint32_t r_girda_task_start_tx_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GIRDA_TASK_START_TX_SUB_EN_TypeDef;
+} GIRDA_ACTION_START_TX_SUB_EN_TypeDef;
 
 
 /* 0x97C
@@ -5131,7 +5131,7 @@ typedef union
         uint32_t r_girda_task_start_rx_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GIRDA_TASK_START_RX_SUB_EN_TypeDef;
+} GIRDA_ACTION_START_RX_SUB_EN_TypeDef;
 
 
 
@@ -5192,7 +5192,7 @@ typedef union
         uint32_t r_i2c0_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} I2C0_TASK_START_SUB_EN_TypeDef;
+} I2C0_ACTION_START_SUB_EN_TypeDef;
 
 
 
@@ -5253,7 +5253,7 @@ typedef union
         uint32_t r_i2c1_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} I2C1_TASK_START_SUB_EN_TypeDef;
+} I2C1_ACTION_START_SUB_EN_TypeDef;
 
 
 
@@ -5299,7 +5299,7 @@ typedef union
         uint32_t r_auxadc_task_one_shot_sample_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} AUXADC_TASK_ONE_SHOT_SAMPLE_SUB_EN_TypeDef;
+} AUXADC_ACTION_ONE_SHOT_SAMPLE_SUB_EN_TypeDef;
 
 
 
@@ -5330,7 +5330,7 @@ typedef union
         uint32_t r_spi3wire_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} SPI3WIRE_TASK_START_SUB_EN_TypeDef;
+} SPI3WIRE_ACTION_START_SUB_EN_TypeDef;
 
 
 
@@ -5376,7 +5376,7 @@ typedef union
         uint32_t r_spi0_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} SPI0_TASK_START_SUB_EN_TypeDef;
+} SPI0_ACTION_START_SUB_EN_TypeDef;
 
 
 
@@ -5422,7 +5422,7 @@ typedef union
         uint32_t r_spi1_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} SPI1_TASK_START_SUB_EN_TypeDef;
+} SPI1_ACTION_START_SUB_EN_TypeDef;
 
 
 
@@ -5528,7 +5528,7 @@ typedef union
         uint32_t r_rtc_task_clear_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} RTC_TASK_CLEAR_SUB_EN_TypeDef;
+} RTC_ACTION_CLEAR_SUB_EN_TypeDef;
 
 
 /* 0xA8C
@@ -5543,7 +5543,7 @@ typedef union
         uint32_t r_rtc_task_stop_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} RTC_TASK_STOP_SUB_EN_TypeDef;
+} RTC_ACTION_STOP_SUB_EN_TypeDef;
 
 
 /* 0xA90
@@ -5558,7 +5558,7 @@ typedef union
         uint32_t r_rtc_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} RTC_TASK_START_SUB_EN_TypeDef;
+} RTC_ACTION_START_SUB_EN_TypeDef;
 
 
 /* 0xA94
@@ -5573,7 +5573,7 @@ typedef union
         uint32_t r_rtc_task_reload_cmp0_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} RTC_TASK_RELOAD_CMP0_SUB_EN_TypeDef;
+} RTC_ACTION_RELOAD_CMP0_SUB_EN_TypeDef;
 
 
 /* 0xA98
@@ -5588,7 +5588,7 @@ typedef union
         uint32_t r_rtc_task_reload_cmp1_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} RTC_TASK_RELOAD_CMP1_SUB_EN_TypeDef;
+} RTC_ACTION_RELOAD_CMP1_SUB_EN_TypeDef;
 
 
 /* 0xA9C
@@ -5603,7 +5603,7 @@ typedef union
         uint32_t r_rtc_task_reload_cmp2_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} RTC_TASK_RELOAD_CMP2_SUB_EN_TypeDef;
+} RTC_ACTION_RELOAD_CMP2_SUB_EN_TypeDef;
 
 
 /* 0xAA0
@@ -5618,7 +5618,7 @@ typedef union
         uint32_t r_rtc_task_reload_cmp3_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} RTC_TASK_RELOAD_CMP3_SUB_EN_TypeDef;
+} RTC_ACTION_RELOAD_CMP3_SUB_EN_TypeDef;
 
 
 
@@ -5649,7 +5649,7 @@ typedef union
         uint32_t r_lpc_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} LPC_TASK_START_SUB_EN_TypeDef;
+} LPC_ACTION_START_SUB_EN_TypeDef;
 
 
 /* 0xAB8
@@ -5664,7 +5664,7 @@ typedef union
         uint32_t r_lpc_task_stop_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} LPC_TASK_STOP_SUB_EN_TypeDef;
+} LPC_ACTION_STOP_SUB_EN_TypeDef;
 
 
 
@@ -5742,7 +5742,7 @@ typedef union
         uint32_t r_dma_task_chn_en3_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} DMA_TASK_CHN_EN3_SUB_EN_TypeDef;
+} DMA_ACTION_CHN_EN3_SUB_EN_TypeDef;
 
 
 /* 0xB40
@@ -5757,7 +5757,7 @@ typedef union
         uint32_t r_dma_task_chn_en4_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} DMA_TASK_CHN_EN4_SUB_EN_TypeDef;
+} DMA_ACTION_CHN_EN4_SUB_EN_TypeDef;
 
 
 
@@ -5894,7 +5894,7 @@ typedef union
         uint32_t r_grtc_task_reload_cmp0_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GRTC_TASK_RELOAD_CMP0_SUB_EN_TypeDef;
+} GRTC_ACTION_RELOAD_CMP0_SUB_EN_TypeDef;
 
 
 /* 0xB7C
@@ -5909,7 +5909,7 @@ typedef union
         uint32_t r_grtc_task_reload_cmp1_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GRTC_TASK_RELOAD_CMP1_SUB_EN_TypeDef;
+} GRTC_ACTION_RELOAD_CMP1_SUB_EN_TypeDef;
 
 
 /* 0xB80
@@ -5924,7 +5924,7 @@ typedef union
         uint32_t r_grtc_task_reload_cmp2_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GRTC_TASK_RELOAD_CMP2_SUB_EN_TypeDef;
+} GRTC_ACTION_RELOAD_CMP2_SUB_EN_TypeDef;
 
 
 /* 0xB84
@@ -5939,7 +5939,7 @@ typedef union
         uint32_t r_grtc_task_reload_cmp3_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GRTC_TASK_RELOAD_CMP3_SUB_EN_TypeDef;
+} GRTC_ACTION_RELOAD_CMP3_SUB_EN_TypeDef;
 
 
 /* 0xB88
@@ -5954,7 +5954,7 @@ typedef union
         uint32_t r_grtc_task_reload_cmp4_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GRTC_TASK_RELOAD_CMP4_SUB_EN_TypeDef;
+} GRTC_ACTION_RELOAD_CMP4_SUB_EN_TypeDef;
 
 
 /* 0xB8C
@@ -5969,7 +5969,7 @@ typedef union
         uint32_t r_grtc_task_reload_cmp5_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GRTC_TASK_RELOAD_CMP5_SUB_EN_TypeDef;
+} GRTC_ACTION_RELOAD_CMP5_SUB_EN_TypeDef;
 
 
 /* 0xB90
@@ -5984,7 +5984,7 @@ typedef union
         uint32_t r_grtc_task_reload_cmp6_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GRTC_TASK_RELOAD_CMP6_SUB_EN_TypeDef;
+} GRTC_ACTION_RELOAD_CMP6_SUB_EN_TypeDef;
 
 
 /* 0xB94
@@ -5999,7 +5999,7 @@ typedef union
         uint32_t r_grtc_task_reload_cmp7_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} GRTC_TASK_RELOAD_CMP7_SUB_EN_TypeDef;
+} GRTC_ACTION_RELOAD_CMP7_SUB_EN_TypeDef;
 
 
 
@@ -6030,7 +6030,7 @@ typedef union
         uint32_t r_sdmk_task_start_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} SDMK_TASK_START_SUB_EN_TypeDef;
+} SDMK_ACTION_START_SUB_EN_TypeDef;
 
 
 
@@ -6061,7 +6061,7 @@ typedef union
         uint32_t r_osc10m_task_cal_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} OSC10M_TASK_CAL_SUB_EN_TypeDef;
+} OSC10M_ACTION_CAL_SUB_EN_TypeDef;
 
 
 
@@ -6092,7 +6092,7 @@ typedef union
         uint32_t r_osc80m_task_cal_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} OSC80M_TASK_CAL_SUB_EN_TypeDef;
+} OSC80M_ACTION_CAL_SUB_EN_TypeDef;
 
 
 
@@ -6258,7 +6258,7 @@ typedef union
         uint32_t r_tmeter_task_oneshot_sub_en_11_0: 12;
         const uint32_t reserved_0: 20;
     } b;
-} TMETER_TASK_ONESHOT_SUB_EN_TypeDef;
+} TMETER_ACTION_ONESHOT_SUB_EN_TypeDef;
 
 
 
@@ -6306,7 +6306,7 @@ typedef union
         uint32_t r_enhtimer_task_start_sts: 1;
         const uint32_t reserved_0: 13;
     } b;
-} ENHTIMER_TASK_EVNT_STS_TypeDef;
+} ENHTIMER_ACTION_EVNT_STS_TypeDef;
 
 
 /* 0x2F0
@@ -6325,7 +6325,7 @@ typedef union
         uint32_t r_keyscan_task_manual_sts: 1;
         const uint32_t reserved_0: 15;
     } b;
-} KEYSCAN_TASK_EVNT_STS_TypeDef;
+} KEYSCAN_ACTION_EVNT_STS_TypeDef;
 
 
 /* 0x2F4
@@ -6459,7 +6459,7 @@ typedef union
         uint32_t r_timer1_ch8_task_start_sts: 1;
         const uint32_t reserved_0: 5;
     } b;
-} TIMER1_TASK_STS_TypeDef;
+} TIMER1_ACTION_STS_TypeDef;
 
 
 /* 0x2FC
@@ -6659,7 +6659,7 @@ typedef union
         uint32_t r_gpio0_30_task_drclr_sts: 1;
         uint32_t r_gpio0_31_task_drclr_sts: 1;
     } b;
-} GPIO_0_TASK_DRCLR_STS_TypeDef;
+} GPIO_0_ACTION_DRCLR_STS_TypeDef;
 
 
 /* 0x318
@@ -6708,7 +6708,7 @@ typedef union
         uint32_t r_gpio0_49_task_drclr_sts: 1;
         const uint32_t reserved_0: 14;
     } b;
-} GPIO_1_TASK_DRCLR_STS_TypeDef;
+} GPIO_1_ACTION_DRCLR_STS_TypeDef;
 
 
 /* 0x31C
@@ -6783,7 +6783,7 @@ typedef union
         uint32_t r_gpio0_30_task_drset_sts: 1;
         uint32_t r_gpio0_31_task_drset_sts: 1;
     } b;
-} GPIO_0_TASK_DRSET_STS_TypeDef;
+} GPIO_0_ACTION_DRSET_STS_TypeDef;
 
 
 /* 0x320
@@ -6832,7 +6832,7 @@ typedef union
         uint32_t r_gpio0_49_task_drset_sts: 1;
         const uint32_t reserved_0: 14;
     } b;
-} GPIO_1_TASK_DRSET_STS_TypeDef;
+} GPIO_1_ACTION_DRSET_STS_TypeDef;
 
 
 /* 0x324
@@ -6907,7 +6907,7 @@ typedef union
         uint32_t r_gpio0_30_task_drtoggle_sts: 1;
         uint32_t r_gpio0_31_task_drtoggle_sts: 1;
     } b;
-} GPIO_0_TASK_DRTOGGLE_STS_TypeDef;
+} GPIO_0_ACTION_DRTOGGLE_STS_TypeDef;
 
 
 /* 0x328
@@ -6958,7 +6958,7 @@ typedef union
         const uint32_t reserved_0: 13;
         const uint32_t r_gpio0_task_nop_sts: 1;
     } b;
-} GPIO_1_TASK_DRTOGGLE_STS_TypeDef;
+} GPIO_1_ACTION_DRTOGGLE_STS_TypeDef;
 
 
 
@@ -6982,7 +6982,7 @@ typedef union
         uint32_t r_girda_task_start_rx_sts: 1;
         const uint32_t reserved_0: 14;
     } b;
-} GIRDA_TASK_EVNT_STS_TypeDef;
+} GIRDA_ACTION_EVNT_STS_TypeDef;
 
 
 /* 0x348
@@ -7005,7 +7005,7 @@ typedef union
         uint32_t r_i2c0_task_start_sts: 1;
         const uint32_t reserved_0: 15;
     } b;
-} I2C0_TASK_EVNT_STS_TypeDef;
+} I2C0_ACTION_EVNT_STS_TypeDef;
 
 
 /* 0x34C
@@ -7028,7 +7028,7 @@ typedef union
         uint32_t r_i2c1_task_start_sts: 1;
         const uint32_t reserved_0: 15;
     } b;
-} I2C1_TASK_EVNT_STS_TypeDef;
+} I2C1_ACTION_EVNT_STS_TypeDef;
 
 
 /* 0x350
@@ -7047,7 +7047,7 @@ typedef union
         uint32_t r_auxadc_task_one_shot_sample_sts: 1;
         const uint32_t reserved_0: 15;
     } b;
-} AUXADC_TASK_EVNT_STS_TypeDef;
+} AUXADC_ACTION_EVNT_STS_TypeDef;
 
 
 /* 0x354
@@ -7066,7 +7066,7 @@ typedef union
         uint32_t r_spi3w_task_start_sts: 1;
         const uint32_t reserved_0: 15;
     } b;
-} SPI3WIRE_TASK_EVNT_STS_TypeDef;
+} SPI3WIRE_ACTION_EVNT_STS_TypeDef;
 
 
 /* 0x358
@@ -7087,7 +7087,7 @@ typedef union
         uint32_t r_spi0_task_start_sts: 1;
         const uint32_t reserved_0: 15;
     } b;
-} SPI0DUAL_TASK_EVNT_STS_TypeDef;
+} SPI0DUAL_ACTION_EVNT_STS_TypeDef;
 
 
 /* 0x35C
@@ -7108,7 +7108,7 @@ typedef union
         uint32_t r_spi1_task_start_sts: 1;
         const uint32_t reserved_0: 15;
     } b;
-} SPI1MST_TASK_EVNT_STS_TypeDef;
+} SPI1MST_ACTION_EVNT_STS_TypeDef;
 
 
 /* 0x364
@@ -7145,7 +7145,7 @@ typedef union
         uint32_t r_meter_task_one_shot_sts: 1;
         const uint32_t reserved_0: 15;
     } b;
-} TMETER_TASK_EVNT_STS_TypeDef;
+} TMETER_ACTION_EVNT_STS_TypeDef;
 
 
 /* 0x368
@@ -7172,7 +7172,7 @@ typedef union
         uint32_t r_dma_task_chn_en4_sts: 1;
         const uint32_t reserved_0: 14;
     } b;
-} DMA_TASK_EVNT_STS_TypeDef;
+} DMA_ACTION_EVNT_STS_TypeDef;
 
 
 
@@ -7193,7 +7193,7 @@ typedef union
         uint32_t r_sdmk_task_start_sts: 1;
         const uint32_t reserved_0: 15;
     } b;
-} SDMK_TASK_EVNT_STS_TypeDef;
+} SDMK_ACTION_EVNT_STS_TypeDef;
 
 
 /* 0x370
@@ -7212,7 +7212,7 @@ typedef union
         uint32_t r_osc10m_task_cal_sts: 1;
         const uint32_t reserved_0: 15;
     } b;
-} OSC10M_CAL_TASK_EVNT_STS_TypeDef;
+} OSC10M_CAL_ACTION_EVNT_STS_TypeDef;
 
 
 /* 0x374
@@ -7231,7 +7231,7 @@ typedef union
         uint32_t r_osc80m_task_cal_sts: 1;
         const uint32_t reserved_0: 15;
     } b;
-} OSC80M_CAL_TASK_EVNT_STS_TypeDef;
+} OSC80M_CAL_ACTION_EVNT_STS_TypeDef;
 
 
 
@@ -7274,7 +7274,7 @@ typedef union
         uint32_t r_rtc_task_reload_cmp3_sts: 1;
         const uint32_t reserved_0: 9;
     } b;
-} RTC_TASK_EVNT_STS_TypeDef;
+} RTC_ACTION_EVNT_STS_TypeDef;
 
 
 /* 0xF08
@@ -7295,7 +7295,7 @@ typedef union
         uint32_t r_lpc_task_stop_sts: 1;
         const uint32_t reserved_0: 14;
     } b;
-} LPC_TASK_EVNT_STS_TypeDef;
+} LPC_ACTION_EVNT_STS_TypeDef;
 
 
 /* 0xF0C
@@ -7342,7 +7342,7 @@ typedef union
         uint32_t r_grtc_task_reload_cmp7_sts: 1;
         const uint32_t reserved_0: 8;
     } b;
-} GRTC_TASK_EVNT_STS_TypeDef;
+} GRTC_ACTION_EVNT_STS_TypeDef;
 
 
 
@@ -7358,30 +7358,30 @@ typedef union
         uint32_t r_lpc_evnt_status_sts: 1;
         const uint32_t reserved_0: 31;
     } b;
-} AON_PAD_TASK_EVNT_STS_TypeDef;
+} AON_PAD_ACTION_EVNT_STS_TypeDef;
 
 
 
 /* STATUS */
-#define RAP_TIMER2_CH0_EVENT_ACTIVE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_TASK_EVNT_STS))))
+#define RAP_TIMER2_CH0_EVENT_ACTIVE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_ACTION_EVNT_STS))))
 #define RAP_TIMER2_CH0_EVENT_ACTIVE_BIT                    (BIT0)
-#define RAP_TIMER2_CH0_EVENT_LATCH_CNT0_FIFO_FULL_OFFSET   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_TASK_EVNT_STS))))
+#define RAP_TIMER2_CH0_EVENT_LATCH_CNT0_FIFO_FULL_OFFSET   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_ACTION_EVNT_STS))))
 #define RAP_TIMER2_CH0_EVENT_LATCH_CNT0_FIFO_FULL_BIT      (BIT(1))
-#define RAP_TIMER2_CH0_EVENT_LATCH_CNT0_FIFO_MET_TH_OFFSET (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_TASK_EVNT_STS))))
+#define RAP_TIMER2_CH0_EVENT_LATCH_CNT0_FIFO_MET_TH_OFFSET (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_ACTION_EVNT_STS))))
 #define RAP_TIMER2_CH0_EVENT_LATCH_CNT0_FIFO_MET_TH_BIT    (BIT(2))
-#define RAP_TIMER2_CH0_EVENT_STOP_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_TASK_EVNT_STS))))
+#define RAP_TIMER2_CH0_EVENT_STOP_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_ACTION_EVNT_STS))))
 #define RAP_TIMER2_CH0_EVENT_STOP_BIT                      (BIT(3))
-#define RAP_TIMER2_CH0_EVENT_TIMEOUT_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_TASK_EVNT_STS))))
+#define RAP_TIMER2_CH0_EVENT_TIMEOUT_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_ACTION_EVNT_STS))))
 #define RAP_TIMER2_CH0_EVENT_TIMEOUT_BIT                   (BIT(4))
-#define RAP_TIMER2_CH0_ACTION_DISABLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_TASK_EVNT_STS))))
+#define RAP_TIMER2_CH0_ACTION_DISABLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_ACTION_EVNT_STS))))
 #define RAP_TIMER2_CH0_ACTION_DISABLE_BIT                    (BIT(16))
-#define RAP_TIMER2_CH0_ACTION_PAUSE_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_TASK_EVNT_STS))))
+#define RAP_TIMER2_CH0_ACTION_PAUSE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_ACTION_EVNT_STS))))
 #define RAP_TIMER2_CH0_ACTION_PAUSE_BIT                      (BIT(17))
-#define RAP_TIMER2_CH0_ACTION_START_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_TASK_EVNT_STS))))
+#define RAP_TIMER2_CH0_ACTION_START_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER2_ACTION_EVNT_STS))))
 #define RAP_TIMER2_CH0_ACTION_START_BIT                      (BIT(18))
-#define RAP_KEYSCAN_EVENT_MANUAL_DONE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, KEYSCAN_TASK_EVNT_STS))))
+#define RAP_KEYSCAN_EVENT_MANUAL_DONE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, KEYSCAN_ACTION_EVNT_STS))))
 #define RAP_KEYSCAN_EVENT_MANUAL_DONE_BIT                  (BIT(0))
-#define RAP_KEYSCAN_ACTION_MANUAL_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, KEYSCAN_TASK_EVNT_STS))))
+#define RAP_KEYSCAN_ACTION_MANUAL_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, KEYSCAN_ACTION_EVNT_STS))))
 #define RAP_KEYSCAN_ACTION_MANUAL_BIT                        (BIT(16))
 #define RAP_TIMER1_CH0_EVENT_ACTIVE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_EVNT_STS))))
 #define RAP_TIMER1_CH0_EVENT_ACTIVE_BIT                    (BIT(0))
@@ -7437,59 +7437,59 @@ typedef union
 #define RAP_TIMER1_CH8_EVENT_STOP_BIT                      (BIT(25))
 #define RAP_TIMER1_CH8_EVENT_TIMEOUT_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_EVNT_STS))))
 #define RAP_TIMER1_CH8_EVENT_TIMEOUT_BIT                   (BIT(26))
-#define RAP_TIMER1_CH0_ACTION_DISABLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH0_ACTION_DISABLE_OFFSET             (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH0_ACTION_DISABLE_BIT                  (BIT(0))
-#define RAP_TIMER1_CH0_ACTION_PAUSE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH0_ACTION_PAUSE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH0_ACTION_PAUSE_BIT                    (BIT(1))
-#define RAP_TIMER1_CH0_ACTION_START_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH0_ACTION_START_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH0_ACTION_START_BIT                    (BIT(2))
-#define RAP_TIMER1_CH1_ACTION_DISABLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH1_ACTION_DISABLE_OFFSET             (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH1_ACTION_DISABLE_BIT                  (BIT(3))
-#define RAP_TIMER1_CH1_ACTION_PAUSE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH1_ACTION_PAUSE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH1_ACTION_PAUSE_BIT                    (BIT(4))
-#define RAP_TIMER1_CH1_ACTION_START_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH1_ACTION_START_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH1_ACTION_START_BIT                    (BIT(5))
-#define RAP_TIMER1_CH2_ACTION_DISABLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH2_ACTION_DISABLE_OFFSET             (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH2_ACTION_DISABLE_BIT                  (BIT(6))
-#define RAP_TIMER1_CH2_ACTION_PAUSE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH2_ACTION_PAUSE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH2_ACTION_PAUSE_BIT                    (BIT(7))
-#define RAP_TIMER1_CH2_ACTION_START_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH2_ACTION_START_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH2_ACTION_START_BIT                    (BIT(8))
-#define RAP_TIMER1_CH3_ACTION_DISABLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH3_ACTION_DISABLE_OFFSET             (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH3_ACTION_DISABLE_BIT                  (BIT(9))
-#define RAP_TIMER1_CH3_ACTION_PAUSE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH3_ACTION_PAUSE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH3_ACTION_PAUSE_BIT                    (BIT(10))
-#define RAP_TIMER1_CH3_ACTION_START_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH3_ACTION_START_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH3_ACTION_START_BIT                    (BIT(11))
-#define RAP_TIMER1_CH4_ACTION_DISABLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH4_ACTION_DISABLE_OFFSET             (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH4_ACTION_DISABLE_BIT                  (BIT(12))
-#define RAP_TIMER1_CH4_ACTION_PAUSE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH4_ACTION_PAUSE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH4_ACTION_PAUSE_BIT                    (BIT(13))
-#define RAP_TIMER1_CH4_ACTION_START_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH4_ACTION_START_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH4_ACTION_START_BIT                    (BIT(14))
-#define RAP_TIMER1_CH5_ACTION_DISABLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH5_ACTION_DISABLE_OFFSET             (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH5_ACTION_DISABLE_BIT                  (BIT(15))
-#define RAP_TIMER1_CH5_ACTION_PAUSE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH5_ACTION_PAUSE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH5_ACTION_PAUSE_BIT                    (BIT(16))
-#define RAP_TIMER1_CH5_ACTION_START_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH5_ACTION_START_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH5_ACTION_START_BIT                    (BIT(17))
-#define RAP_TIMER1_CH6_ACTION_DISABLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH6_ACTION_DISABLE_OFFSET             (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH6_ACTION_DISABLE_BIT                  (BIT(18))
-#define RAP_TIMER1_CH6_ACTION_PAUSE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH6_ACTION_PAUSE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH6_ACTION_PAUSE_BIT                    (BIT(19))
-#define RAP_TIMER1_CH6_ACTION_START_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH6_ACTION_START_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH6_ACTION_START_BIT                    (BIT(20))
-#define RAP_TIMER1_CH7_ACTION_DISABLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH7_ACTION_DISABLE_OFFSET             (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH7_ACTION_DISABLE_BIT                  (BIT(21))
-#define RAP_TIMER1_CH7_ACTION_PAUSE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH7_ACTION_PAUSE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH7_ACTION_PAUSE_BIT                    (BIT(22))
-#define RAP_TIMER1_CH7_ACTION_START_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH7_ACTION_START_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH7_ACTION_START_BIT                    (BIT(23))
-#define RAP_TIMER1_CH8_ACTION_DISABLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH8_ACTION_DISABLE_OFFSET             (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH8_ACTION_DISABLE_BIT                  (BIT(24))
-#define RAP_TIMER1_CH8_ACTION_PAUSE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH8_ACTION_PAUSE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH8_ACTION_PAUSE_BIT                    (BIT(25))
-#define RAP_TIMER1_CH8_ACTION_START_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_TASK_STS))))
+#define RAP_TIMER1_CH8_ACTION_START_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TIMER1_ACTION_STS))))
 #define RAP_TIMER1_CH8_ACTION_START_BIT                    (BIT(26))
 
 #define RAP_GPIOA_0_EVENT_OFFSET                           (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_EVNT_STS))))
@@ -7593,56 +7593,56 @@ typedef union
 #define RAP_GPIOB_16_EVENT_BIT                             (BIT(16))
 #define RAP_GPIOB_17_EVENT_BIT                             (BIT(17))
 
-#define RAP_GPIOA_0_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_1_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_2_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_3_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_4_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_5_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_6_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_7_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_8_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_9_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_10_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_11_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_12_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_13_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_14_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_15_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_16_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_17_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_18_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_19_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_20_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_21_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_22_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_23_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_24_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_25_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_26_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_27_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_28_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_29_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_30_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOA_31_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRCLR_STS))))
-#define RAP_GPIOB_0_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_1_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_2_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_3_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_4_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_5_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_6_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_7_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_8_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_9_ACTION_DRCLR_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_10_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_11_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_12_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_13_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_14_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_15_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_16_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
-#define RAP_GPIOB_17_ACTION_DRCLR_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRCLR_STS))))
+#define RAP_GPIOA_0_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_1_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_2_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_3_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_4_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_5_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_6_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_7_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_8_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_9_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_10_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_11_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_12_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_13_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_14_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_15_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_16_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_17_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_18_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_19_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_20_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_21_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_22_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_23_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_24_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_25_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_26_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_27_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_28_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_29_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_30_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOA_31_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_0_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_1_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_2_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_3_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_4_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_5_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_6_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_7_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_8_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_9_ACTION_DRCLR_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_10_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_11_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_12_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_13_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_14_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_15_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_16_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
+#define RAP_GPIOB_17_ACTION_DRCLR_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRCLR_STS))))
 #define RAP_GPIOA_0_ACTION_DRCLR_BIT                       (BIT(0))
 #define RAP_GPIOA_1_ACTION_DRCLR_BIT                       (BIT(1))
 #define RAP_GPIOA_2_ACTION_DRCLR_BIT                       (BIT(2))
@@ -7694,56 +7694,56 @@ typedef union
 #define RAP_GPIOB_16_ACTION_DRCLR_BIT                      (BIT(16))
 #define RAP_GPIOB_17_ACTION_DRCLR_BIT                      (BIT(17))
 
-#define RAP_GPIOA_0_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_1_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_2_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_3_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_4_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_5_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_6_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_7_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_8_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_9_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_10_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_11_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_12_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_13_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_14_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_15_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_16_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_17_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_18_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_19_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_20_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_21_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_22_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_23_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_24_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_25_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_26_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_27_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_28_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_29_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_30_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOA_31_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRSET_STS))))
-#define RAP_GPIOB_0_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_1_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_2_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_3_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_4_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_5_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_6_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_7_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_8_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_9_ACTION_DRSET_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_10_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_11_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_12_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_13_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_14_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_15_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_16_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
-#define RAP_GPIOB_17_ACTION_DRSET_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRSET_STS))))
+#define RAP_GPIOA_0_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_1_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_2_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_3_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_4_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_5_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_6_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_7_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_8_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_9_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_10_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_11_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_12_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_13_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_14_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_15_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_16_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_17_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_18_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_19_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_20_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_21_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_22_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_23_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_24_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_25_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_26_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_27_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_28_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_29_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_30_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOA_31_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRSET_STS))))
+#define RAP_GPIOB_0_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_1_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_2_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_3_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_4_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_5_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_6_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_7_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_8_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_9_ACTION_DRSET_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_10_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_11_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_12_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_13_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_14_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_15_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_16_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
+#define RAP_GPIOB_17_ACTION_DRSET_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRSET_STS))))
 #define RAP_GPIOA_0_ACTION_DRSET_BIT                       (BIT(0))
 #define RAP_GPIOA_1_ACTION_DRSET_BIT                       (BIT(1))
 #define RAP_GPIOA_2_ACTION_DRSET_BIT                       (BIT(2))
@@ -7795,57 +7795,57 @@ typedef union
 #define RAP_GPIOB_16_ACTION_DRSET_BIT                      (BIT(16))
 #define RAP_GPIOB_17_ACTION_DRSET_BIT                      (BIT(17))
 
-#define RAP_GPIOA_0_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_1_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_2_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_3_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_4_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_5_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_6_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_7_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_8_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_9_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_10_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_11_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_12_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_13_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_14_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_15_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_16_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_17_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_18_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_19_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_20_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_21_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_22_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_23_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_24_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_25_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_26_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_27_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_28_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_29_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_30_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOA_31_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_0_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_1_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_2_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_3_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_4_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_5_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_6_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_7_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_8_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_9_ACTION_DRTOGGLE_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_10_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_11_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_12_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_13_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_14_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_15_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_16_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIOB_17_ACTION_DRTOGGLE_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
-#define RAP_GPIO_ACTION_NOP_OFFSET                         (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_TASK_DRTOGGLE_STS))))
+#define RAP_GPIOA_0_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_1_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_2_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_3_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_4_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_5_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_6_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_7_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_8_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_9_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_10_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_11_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_12_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_13_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_14_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_15_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_16_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_17_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_18_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_19_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_20_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_21_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_22_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_23_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_24_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_25_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_26_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_27_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_28_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_29_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_30_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOA_31_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_0_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_0_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_1_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_2_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_3_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_4_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_5_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_6_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_7_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_8_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_9_ACTION_DRTOGGLE_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_10_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_11_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_12_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_13_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_14_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_15_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_16_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIOB_17_ACTION_DRTOGGLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
+#define RAP_GPIO_ACTION_NOP_OFFSET                       (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GPIO_1_ACTION_DRTOGGLE_STS))))
 #define RAP_GPIOA_0_ACTION_DRTOGGLE_BIT                    (BIT(0))
 #define RAP_GPIOA_1_ACTION_DRTOGGLE_BIT                    (BIT(1))
 #define RAP_GPIOA_2_ACTION_DRTOGGLE_BIT                    (BIT(2))
@@ -7898,161 +7898,161 @@ typedef union
 #define RAP_GPIOB_17_ACTION_DRTOGGLE_BIT                   (BIT(17))
 #define RAP_GPIO_ACTION_NOP_BIT                            (BIT(31))
 
-#define RAP_IR_EVENT_TXDONE_OFFSET                         (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GIRDA_TASK_EVNT_STS))))
+#define RAP_IR_EVENT_TXDONE_OFFSET                         (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GIRDA_ACTION_EVNT_STS))))
 #define RAP_IR_EVENT_TXDONE_BIT                            (BIT(0))
-#define RAP_IR_EVENT_RXDONE_OFFSET                         (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GIRDA_TASK_EVNT_STS))))
+#define RAP_IR_EVENT_RXDONE_OFFSET                         (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GIRDA_ACTION_EVNT_STS))))
 #define RAP_IR_EVENT_RXDONE_BIT                            (BIT(1))
-#define RAP_IR_ACTION_START_TX_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GIRDA_TASK_EVNT_STS))))
+#define RAP_IR_ACTION_START_TX_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GIRDA_ACTION_EVNT_STS))))
 #define RAP_IR_ACTION_START_TX_BIT                         (BIT(16))
-#define RAP_IR_ACTION_START_RX_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GIRDA_TASK_EVNT_STS))))
+#define RAP_IR_ACTION_START_RX_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GIRDA_ACTION_EVNT_STS))))
 #define RAP_IR_ACTION_START_RX_BIT                         (BIT(17))
-#define RAP_I2C0_EVENT_ERROR_OFFSET                        (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C0_TASK_EVNT_STS))))
+#define RAP_I2C0_EVENT_ERROR_OFFSET                        (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C0_ACTION_EVNT_STS))))
 #define RAP_I2C0_EVENT_ERROR_BIT                           (BIT(0))
-#define RAP_I2C0_EVENT_STARTED_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C0_TASK_EVNT_STS))))
+#define RAP_I2C0_EVENT_STARTED_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C0_ACTION_EVNT_STS))))
 #define RAP_I2C0_EVENT_STARTED_BIT                         (BIT(1))
-#define RAP_I2C0_EVENT_STOPPED_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C0_TASK_EVNT_STS))))
+#define RAP_I2C0_EVENT_STOPPED_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C0_ACTION_EVNT_STS))))
 #define RAP_I2C0_EVENT_STOPPED_BIT                         (BIT(2))
-#define RAP_I2C0_ACTION_START_OFFSET                       (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C0_TASK_EVNT_STS))))
+#define RAP_I2C0_ACTION_START_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C0_ACTION_EVNT_STS))))
 #define RAP_I2C0_ACTION_START_BIT                          (BIT(16))
-#define RAP_I2C1_EVENT_ERROR_OFFSET                        (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C1_TASK_EVNT_STS))))
+#define RAP_I2C1_EVENT_ERROR_OFFSET                        (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C1_ACTION_EVNT_STS))))
 #define RAP_I2C1_EVENT_ERROR_BIT                           (BIT(0))
-#define RAP_I2C1_EVENT_STARTED_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C1_TASK_EVNT_STS))))
+#define RAP_I2C1_EVENT_STARTED_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C1_ACTION_EVNT_STS))))
 #define RAP_I2C1_EVENT_STARTED_BIT                          (BIT(1))
-#define RAP_I2C1_EVENT_STOPPED_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C1_TASK_EVNT_STS))))
+#define RAP_I2C1_EVENT_STOPPED_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C1_ACTION_EVNT_STS))))
 #define RAP_I2C1_EVENT_STOPPED_BIT                         (BIT(2))
-#define RAP_I2C1_ACTION_START_OFFSET                       (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C1_TASK_EVNT_STS))))
+#define RAP_I2C1_ACTION_START_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, I2C1_ACTION_EVNT_STS))))
 #define RAP_I2C1_ACTION_START_BIT                          (BIT(16))
-#define RAP_ADC_EVENT_DONE_OFFSET                          (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, AUXADC_TASK_EVNT_STS))))
+#define RAP_ADC_EVENT_DONE_OFFSET                          (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, AUXADC_ACTION_EVNT_STS))))
 #define RAP_ADC_EVENT_DONE_BIT                             (BIT(0))
-#define RAP_ADC_ACTION_ONE_SHOT_SAMPLE_OFFSET              (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, AUXADC_TASK_EVNT_STS))))
+#define RAP_ADC_ACTION_ONE_SHOT_SAMPLE_OFFSET            (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, AUXADC_ACTION_EVNT_STS))))
 #define RAP_ADC_ACTION_ONE_SHOT_SAMPLE_BIT                 (BIT(16))
-#define RAP_SPI3WIRE_EVENT_END_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI3WIRE_TASK_EVNT_STS))))
+#define RAP_SPI3WIRE_EVENT_END_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI3WIRE_ACTION_EVNT_STS))))
 #define RAP_SPI3WIRE_EVENT_END_BIT                         (BIT(0))
-#define RAP_SPI3WIRE_ACTION_START_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI3WIRE_TASK_EVNT_STS))))
+#define RAP_SPI3WIRE_ACTION_START_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI3WIRE_ACTION_EVNT_STS))))
 #define RAP_SPI3WIRE_ACTION_START_BIT                      (BIT(16))
-#define RAP_SPI0_EVENT_START_OFFSET                        (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI0DUAL_TASK_EVNT_STS))))
+#define RAP_SPI0_EVENT_START_OFFSET                        (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI0DUAL_ACTION_EVNT_STS))))
 #define RAP_SPI0_EVENT_START_BIT                           (BIT(0))
-#define RAP_SPI0_EVENT_END_OFFSET                          (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI0DUAL_TASK_EVNT_STS))))
+#define RAP_SPI0_EVENT_END_OFFSET                          (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI0DUAL_ACTION_EVNT_STS))))
 #define RAP_SPI0_EVENT_END_BIT                             (BIT(1))
-#define RAP_SPI0_ACTION_START_OFFSET                       (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI0DUAL_TASK_EVNT_STS))))
+#define RAP_SPI0_ACTION_START_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI0DUAL_ACTION_EVNT_STS))))
 #define RAP_SPI0_ACTION_START_BIT                          (BIT(16))
-#define RAP_SPI1_EVENT_START_OFFSET                        (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI1MST_TASK_EVNT_STS))))
+#define RAP_SPI1_EVENT_START_OFFSET                        (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI1MST_ACTION_EVNT_STS))))
 #define RAP_SPI1_EVENT_START_BIT                           (BIT(0))
-#define RAP_SPI1_EVENT_END_OFFSET                          (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI1MST_TASK_EVNT_STS))))
+#define RAP_SPI1_EVENT_END_OFFSET                          (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI1MST_ACTION_EVNT_STS))))
 #define RAP_SPI1_EVENT_END_BIT                             (BIT(1))
-#define RAP_SPI1_ACTION_START_OFFSET                       (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI1MST_TASK_EVNT_STS))))
+#define RAP_SPI1_ACTION_START_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SPI1MST_ACTION_EVNT_STS))))
 #define RAP_SPI1_ACTION_START_BIT                          (BIT(16))
-#define RAP_TMETER_EVENT_DATARDY_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_TASK_EVNT_STS))))
+#define RAP_TMETER_EVENT_DATARDY_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_ACTION_EVNT_STS))))
 #define RAP_TMETER_EVENT_DATARDY_BIT                       (BIT(0))
-#define RAP_TMETER_EVENT_ABS_CMP0_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_TASK_EVNT_STS))))
+#define RAP_TMETER_EVENT_ABS_CMP0_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_ACTION_EVNT_STS))))
 #define RAP_TMETER_EVENT_ABS_CMP0_BIT                      (BIT(1))
-#define RAP_TMETER_EVENT_ABS_CMP1_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_TASK_EVNT_STS))))
+#define RAP_TMETER_EVENT_ABS_CMP1_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_ACTION_EVNT_STS))))
 #define RAP_TMETER_EVENT_ABS_CMP1_BIT                      (BIT(2))
-#define RAP_TMETER_EVENT_ABS_CMP2_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_TASK_EVNT_STS))))
+#define RAP_TMETER_EVENT_ABS_CMP2_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_ACTION_EVNT_STS))))
 #define RAP_TMETER_EVENT_ABS_CMP2_BIT                      (BIT(3))
-#define RAP_TMETER_EVENT_ABS_CMP3_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_TASK_EVNT_STS))))
+#define RAP_TMETER_EVENT_ABS_CMP3_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_ACTION_EVNT_STS))))
 #define RAP_TMETER_EVENT_ABS_CMP3_BIT                      (BIT(4))
-#define RAP_TMETER_EVENT_REL_CMP0_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_TASK_EVNT_STS))))
+#define RAP_TMETER_EVENT_REL_CMP0_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_ACTION_EVNT_STS))))
 #define RAP_TMETER_EVENT_REL_CMP0_BIT                      (BIT(5))
-#define RAP_TMETER_EVENT_REL_CMP1_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_TASK_EVNT_STS))))
+#define RAP_TMETER_EVENT_REL_CMP1_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_ACTION_EVNT_STS))))
 #define RAP_TMETER_EVENT_REL_CMP1_BIT                      (BIT(6))
-#define RAP_TMETER_EVENT_REL_CMP2_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_TASK_EVNT_STS))))
+#define RAP_TMETER_EVENT_REL_CMP2_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_ACTION_EVNT_STS))))
 #define RAP_TMETER_EVENT_REL_CMP2_BIT                      (BIT(7))
-#define RAP_TMETER_EVENT_REL_CMP3_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_TASK_EVNT_STS))))
+#define RAP_TMETER_EVENT_REL_CMP3_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_ACTION_EVNT_STS))))
 #define RAP_TMETER_EVENT_REL_CMP3_BIT                      (BIT(8))
-#define RAP_TMETER_EVENT_FW_REL_COMP3_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_TASK_EVNT_STS))))
+#define RAP_TMETER_EVENT_FW_REL_COMP3_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_ACTION_EVNT_STS))))
 #define RAP_TMETER_EVENT_FW_REL_COMP3_BIT                  (BIT(9))
-#define RAP_TMETER_ACTION_ONESHOT_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_TASK_EVNT_STS))))
+#define RAP_TMETER_ACTION_ONESHOT_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, TMETER_ACTION_EVNT_STS))))
 #define RAP_TMETER_ACTION_ONESHOT_BIT                      (BIT(16))
-#define RAP_DMA_EVENT_INT_TRANSFER3_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_TASK_EVNT_STS))))
+#define RAP_DMA_EVENT_INT_TRANSFER3_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_ACTION_EVNT_STS))))
 #define RAP_DMA_EVENT_INT_TRANSFER3_BIT                    (BIT(3))
-#define RAP_DMA_EVENT_INT_TRANSFER4_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_TASK_EVNT_STS))))
+#define RAP_DMA_EVENT_INT_TRANSFER4_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_ACTION_EVNT_STS))))
 #define RAP_DMA_EVENT_INT_TRANSFER4_BIT                    (BIT(4))
-#define RAP_DMA_EVENT_INT_BLOCK3_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_TASK_EVNT_STS))))
+#define RAP_DMA_EVENT_INT_BLOCK3_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_ACTION_EVNT_STS))))
 #define RAP_DMA_EVENT_INT_BLOCK3_BIT                       (BIT(9))
-#define RAP_DMA_EVENT_INT_BLOCK4_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_TASK_EVNT_STS))))
+#define RAP_DMA_EVENT_INT_BLOCK4_OFFSET                    (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_ACTION_EVNT_STS))))
 #define RAP_DMA_EVENT_INT_BLOCK4_BIT                       (BIT(10))
-#define RAP_DMA_ACTION_CHANNEL_EN0_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_TASK_EVNT_STS))))
+#define RAP_DMA_ACTION_CHANNEL_EN0_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_ACTION_EVNT_STS))))
 #define RAP_DMA_ACTION_CHANNEL_EN0_BIT                     (BIT(16))
-#define RAP_DMA_ACTION_CHANNEL_EN1_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_TASK_EVNT_STS))))
+#define RAP_DMA_ACTION_CHANNEL_EN1_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_ACTION_EVNT_STS))))
 #define RAP_DMA_ACTION_CHANNEL_EN1_BIT                     (BIT(17))
-#define RAP_DMA_ACTION_CHANNEL_EN2_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_TASK_EVNT_STS))))
+#define RAP_DMA_ACTION_CHANNEL_EN2_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_ACTION_EVNT_STS))))
 #define RAP_DMA_ACTION_CHANNEL_EN2_BIT                     (BIT(18))
-#define RAP_DMA_ACTION_CHANNEL_EN3_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_TASK_EVNT_STS))))
+#define RAP_DMA_ACTION_CHANNEL_EN3_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_ACTION_EVNT_STS))))
 #define RAP_DMA_ACTION_CHANNEL_EN3_BIT                     (BIT(19))
-#define RAP_DMA_ACTION_CHANNEL_EN4_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_TASK_EVNT_STS))))
+#define RAP_DMA_ACTION_CHANNEL_EN4_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_ACTION_EVNT_STS))))
 #define RAP_DMA_ACTION_CHANNEL_EN4_BIT                     (BIT(20))
-#define RAP_DMA_ACTION_CHANNEL_EN5_OFFSET                  (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_TASK_EVNT_STS))))
+#define RAP_DMA_ACTION_CHANNEL_EN5_OFFSET                (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, DMA_ACTION_EVNT_STS))))
 #define RAP_DMA_ACTION_CHANNEL_EN5_BIT                     (BIT(21))
-#define RAP_GRTC_EVENT_COMPARE0_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_EVENT_COMPARE0_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_EVENT_COMPARE0_BIT                        (BIT(0))
-#define RAP_GRTC_EVENT_COMPARE1_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_EVENT_COMPARE1_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_EVENT_COMPARE1_BIT                        (BIT(1))
-#define RAP_GRTC_EVENT_COMPARE2_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_EVENT_COMPARE2_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_EVENT_COMPARE2_BIT                        (BIT(2))
-#define RAP_GRTC_EVENT_COMPARE3_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_EVENT_COMPARE3_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_EVENT_COMPARE3_BIT                        (BIT(3))
-#define RAP_GRTC_EVENT_COMPARE4_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_EVENT_COMPARE4_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_EVENT_COMPARE4_BIT                        (BIT(4))
-#define RAP_GRTC_EVENT_COMPARE5_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_EVENT_COMPARE5_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_EVENT_COMPARE5_BIT                        (BIT(5))
-#define RAP_GRTC_EVENT_COMPARE6_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_EVENT_COMPARE6_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_EVENT_COMPARE6_BIT                        (BIT(6))
-#define RAP_GRTC_EVENT_COMPARE7_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_EVENT_COMPARE7_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_EVENT_COMPARE7_BIT                        (BIT(7))
-#define RAP_GRTC_ACTION_RELOAD_CMP0_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_ACTION_RELOAD_CMP0_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_ACTION_RELOAD_CMP0_BIT                    (BIT(16))
-#define RAP_GRTC_ACTION_RELOAD_CMP1_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_ACTION_RELOAD_CMP1_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_ACTION_RELOAD_CMP1_BIT                    (BIT(17))
-#define RAP_GRTC_ACTION_RELOAD_CMP2_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_ACTION_RELOAD_CMP2_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_ACTION_RELOAD_CMP2_BIT                    (BIT(18))
-#define RAP_GRTC_ACTION_RELOAD_CMP3_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_ACTION_RELOAD_CMP3_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_ACTION_RELOAD_CMP3_BIT                    (BIT(19))
-#define RAP_GRTC_ACTION_RELOAD_CMP4_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_ACTION_RELOAD_CMP4_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_ACTION_RELOAD_CMP4_BIT                    (BIT(20))
-#define RAP_GRTC_ACTION_RELOAD_CMP5_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_ACTION_RELOAD_CMP5_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_ACTION_RELOAD_CMP5_BIT                    (BIT(21))
-#define RAP_GRTC_ACTION_RELOAD_CMP6_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_ACTION_RELOAD_CMP6_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_ACTION_RELOAD_CMP6_BIT                    (BIT(22))
-#define RAP_GRTC_ACTION_RELOAD_CMP7_OFFSET                 (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_TASK_EVNT_STS))))
+#define RAP_GRTC_ACTION_RELOAD_CMP7_OFFSET               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, GRTC_ACTION_EVNT_STS))))
 #define RAP_GRTC_ACTION_RELOAD_CMP7_BIT                    (BIT(23))
-#define RAP_PAD_EVENT_OFFSET                               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, AON_PAD_TASK_EVNT_STS))))
+#define RAP_PAD_EVENT_OFFSET                               (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, AON_PAD_ACTION_EVNT_STS))))
 #define RAP_PAD_EVENT_BIT                                  (BIT(0))
-#define RAP_SDMK_EVENT_DONE_OFFSET                         (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SDMK_TASK_EVNT_STS))))
+#define RAP_SDMK_EVENT_DONE_OFFSET                         (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SDMK_ACTION_EVNT_STS))))
 #define RAP_SDMK_EVENT_DONE_BIT                            (BIT(0))
-#define RAP_SDMK_ACTION_START_OFFSET                       (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SDMK_TASK_EVNT_STS))))
+#define RAP_SDMK_ACTION_START_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, SDMK_ACTION_EVNT_STS))))
 #define RAP_SDMK_ACTION_START_BIT                          (BIT(16))
-#define RAP_OSC10M_EVENT_CAL_DONE_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, OSC10M_CAL_TASK_EVNT_STS))))
+#define RAP_OSC10M_EVENT_CAL_DONE_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, OSC10M_CAL_ACTION_EVNT_STS))))
 #define RAP_OSC10M_EVENT_CAL_DONE_BIT                      (BIT(0))
-#define RAP_OSC10M_ACTION_CAL_OFFSET                       (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, OSC10M_CAL_TASK_EVNT_STS))))
+#define RAP_OSC10M_ACTION_CAL_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, OSC10M_CAL_ACTION_EVNT_STS))))
 #define RAP_OSC10M_ACTION_CAL_BIT                          (BIT(16))
-#define RAP_OSC80M_EVENT_CAL_DONE_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, OSC80M_CAL_TASK_EVNT_STS))))
+#define RAP_OSC80M_EVENT_CAL_DONE_OFFSET                   (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, OSC80M_CAL_ACTION_EVNT_STS))))
 #define RAP_OSC80M_EVENT_CAL_DONE_BIT                      (BIT(0))
-#define RAP_OSC80M_ACTION_CAL_OFFSET                       (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, OSC80M_CAL_TASK_EVNT_STS))))
+#define RAP_OSC80M_ACTION_CAL_OFFSET                     (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, OSC80M_CAL_ACTION_EVNT_STS))))
 #define RAP_OSC80M_ACTION_CAL_BIT                          (BIT(16))
-#define RAP_RTC_EVENT_TICK_OFFSET                          (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_TASK_EVNT_STS))))
+#define RAP_RTC_EVENT_TICK_OFFSET                          (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_ACTION_EVNT_STS))))
 #define RAP_RTC_EVENT_TICK_BIT                             (BIT(0))
-#define RAP_RTC_EVENT_OVERFLOW_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_TASK_EVNT_STS))))
+#define RAP_RTC_EVENT_OVERFLOW_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_ACTION_EVNT_STS))))
 #define RAP_RTC_EVENT_OVERFLOW_BIT                         (BIT(1))
-#define RAP_RTC_EVENT_COMPARE0_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_TASK_EVNT_STS))))
+#define RAP_RTC_EVENT_COMPARE0_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_ACTION_EVNT_STS))))
 #define RAP_RTC_EVENT_COMPARE0_BIT                         (BIT(2))
-#define RAP_RTC_EVENT_COMPARE1_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_TASK_EVNT_STS))))
+#define RAP_RTC_EVENT_COMPARE1_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_ACTION_EVNT_STS))))
 #define RAP_RTC_EVENT_COMPARE1_BIT                         (BIT(3))
-#define RAP_RTC_EVENT_COMPARE2_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_TASK_EVNT_STS))))
+#define RAP_RTC_EVENT_COMPARE2_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_ACTION_EVNT_STS))))
 #define RAP_RTC_EVENT_COMPARE2_BIT                         (BIT(4))
-#define RAP_RTC_EVENT_COMPARE3_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_TASK_EVNT_STS))))
+#define RAP_RTC_EVENT_COMPARE3_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_ACTION_EVNT_STS))))
 #define RAP_RTC_EVENT_COMPARE3_BIT                         (BIT(5))
-#define RAP_RTC_ACTION_CLEAR_OFFSET                        (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_TASK_EVNT_STS))))
+#define RAP_RTC_ACTION_CLEAR_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_ACTION_EVNT_STS))))
 #define RAP_RTC_ACTION_CLEAR_BIT                           (BIT(16))
-#define RAP_RTC_ACTION_STOP_OFFSET                         (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_TASK_EVNT_STS))))
+#define RAP_RTC_ACTION_STOP_OFFSET                       (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_ACTION_EVNT_STS))))
 #define RAP_RTC_ACTION_STOP_BIT                            (BIT(17))
-#define RAP_RTC_ACTION_START_OFFSET                        (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_TASK_EVNT_STS))))
+#define RAP_RTC_ACTION_START_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, RTC_ACTION_EVNT_STS))))
 #define RAP_RTC_ACTION_START_BIT                           (BIT(18))
-#define RAP_LPC_EVENT_STATUS_OFFSET                        (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, LPC_TASK_EVNT_STS))))
+#define RAP_LPC_EVENT_STATUS_OFFSET                        (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, LPC_ACTION_EVNT_STS))))
 #define RAP_LPC_EVENT_STATUS_BIT                           (BIT(0))
-#define RAP_LPC_ACTION_START_OFFSET                        (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, LPC_TASK_EVNT_STS))))
+#define RAP_LPC_ACTION_START_OFFSET                      (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, LPC_ACTION_EVNT_STS))))
 #define RAP_LPC_ACTION_START_BIT                           (BIT(16))
-#define RAP_LPC_ACTION_STOP_OFFSET                         (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, LPC_TASK_EVNT_STS))))
+#define RAP_LPC_ACTION_STOP_OFFSET                       (*((volatile uint32_t *)((uint8_t *)RAP_STATUS + offsetof(RAPSTATUS_TypeDef, LPC_ACTION_EVNT_STS))))
 #define RAP_LPC_ACTION_STOP_BIT                            (BIT(17))
 
 #ifdef  __cplusplus

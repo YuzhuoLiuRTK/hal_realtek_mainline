@@ -92,6 +92,9 @@ void RCC_PeriphClockCmd(uint32_t APBPeriph, uint32_t APBPeriph_Clock, Functional
  *            This parameter can be one of the following values:
  *            - ENABLE: Enable the specified peripheral.
  *            - DISABLE: Disable the specified peripheral.
+ *
+ * @note   On RTL87x3K the peripheral function enable is always on: ENABLE does
+ *         nothing, and DISABLE resets the peripheral (same as RCC_ClockReset()).
  */
 void RCC_ClockCmd(uint32_t APBPeriph, FunctionalState NewState);
 
@@ -133,6 +136,29 @@ void RCC_PeriClockConfig(uint32_t APBPeriph_Clock, FunctionalState NewState);
  * @endcode
  */
 extern void RCC_ClockGateCmd(uint32_t ClockGate, FunctionalState NewState);
+#endif
+
+#if (RCC_SUPPORT_CLOCKRESET_API == 1)
+/**
+ * @brief  Trigger the function reset of the specified peripheral.
+ *
+ * @details The reset bit is write-auto-clear: the hardware asserts the reset
+ *          and clears the bit itself, so this is a one-shot and the caller
+ *          does not need to release it.
+ *
+ * @param[in] Reset Specifies the peripheral to reset.
+ *            This parameter can refer to @ref RCC_PERIPH_RESET.
+ *
+ * <b>Example usage</b>
+ * @code{.c}
+ *
+ * void driver_uart0_init(void)
+ * {
+ *     RCC_ClockReset(UART0_RESET);
+ * }
+ * @endcode
+ */
+void RCC_ClockReset(uint32_t Reset);
 #endif
 
 /** @} */ /* End of group RCC_DRIVER */

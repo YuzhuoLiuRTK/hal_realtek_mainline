@@ -82,6 +82,34 @@ void UART_DeInit(UART_TypeDef *UARTx)
         return;
     }
 #endif
+#ifdef UART7
+    if (UARTx == UART7)
+    {
+        RCC_ClockCmd(UART7_CLOCK, DISABLE);
+        return;
+    }
+#endif
+#ifdef UART8
+    if (UARTx == UART8)
+    {
+        RCC_ClockCmd(UART8_CLOCK, DISABLE);
+        return;
+    }
+#endif
+#ifdef UART9
+    if (UARTx == UART9)
+    {
+        RCC_ClockCmd(UART9_CLOCK, DISABLE);
+        return;
+    }
+#endif
+#ifdef UART12
+    if (UARTx == UART12)
+    {
+        RCC_ClockCmd(UART12_CLOCK, DISABLE);
+        return;
+    }
+#endif
 }
 
 /**
@@ -205,10 +233,18 @@ void UART_Init(UART_TypeDef *UARTx, UART_InitTypeDef *UART_InitStruct)
  */
 void UART_StructInit(UART_InitTypeDef *UART_InitStruct)
 {
-    //115200 default
+#if (UART_SUPPORT_GET_BAUD_SETTINGS == 1)
+    /* 115200 default */
+    UART_GetBaudSettings(115200,
+                         UART_WORD_LENGTH_8BIT, UART_PARITY_NO_PARTY, UART_STOP_BITS_1,
+                         &UART_InitStruct->UART_Div, &UART_InitStruct->UART_Ovsr,
+                         &UART_InitStruct->UART_OvsrAdj);
+#else
+    /* 115200 default */
     UART_InitStruct->UART_Div                 = 20;
     UART_InitStruct->UART_Ovsr                = 12;
     UART_InitStruct->UART_OvsrAdj             = 0x252;
+#endif
 
     UART_InitStruct->UART_WordLen             = UART_WORD_LENGTH_8BIT;
     UART_InitStruct->UART_StopBits            = UART_STOP_BITS_1;
@@ -220,7 +256,8 @@ void UART_StructInit(UART_InitTypeDef *UART_InitStruct)
     UART_InitStruct->UART_DMAEn               = DISABLE;
     UART_InitStruct->UART_TxDMAEn             = DISABLE;
     UART_InitStruct->UART_RxDMAEn             = DISABLE;
-    UART_InitStruct->UART_TxWaterLevel        = 15; //Better to equal TX_FIFO_SIZE(16)- DMA_MSize
+    UART_InitStruct->UART_TxWaterLevel        = UART_TX_FIFO_SIZE -
+                                                1; //Better to equal TX_FIFO_SIZE - DMA_MSize
     UART_InitStruct->UART_RxWaterLevel        = 1; //Better to equal DMA_MSize
     UART_InitStruct->UART_TxOnlyEn            = DISABLE;
 #if (UART_SUPPORT_AUTO_CLOCK == 1)
@@ -382,6 +419,7 @@ void UART_ClearINT(UART_TypeDef *UARTx, uint32_t UART_FLAG)
  *                   - UART_FLAG_TX_DONE: UART Tx done (TX shift register empty and TX FIFO empty) interrupt flag.
  *                   - UART_FLAG_TX_THD: UART Tx threshold interrupt flag.
  *                   - UART_FLAG_CTS_TOGGLE: UART CTS toggle interrupt flag.
+ *                   - UART_FLAG_RX_STS: UART Rx status flag, 0: RX is receiving data, 1: Idle.
  * @return The specified UART interrupt status. Refer to @ref FlagStatus.
  * @retval SET    The interrupt status is set.
  * @retval RESET  The interrupt status is not set.
@@ -423,6 +461,15 @@ FlagStatus UART_GetFlagStatus(UART_TypeDef *UARTx, uint32_t UART_FLAG)
     else if (UART_FLAG == UART_FLAG_CTS_TOGGLE)
     {
         if (UARTx->UART_CTRL0 & BIT(8))
+        {
+            bitstatus = SET;
+        }
+    }
+#endif
+#if (UART_SUPPORT_RX_STATUS == 1)
+    else if (UART_FLAG == UART_FLAG_RX_STS)
+    {
+        if (UARTx->UART_STSR & BIT(2))
         {
             bitstatus = SET;
         }
@@ -735,7 +782,7 @@ uint8_t UART_GetTxFIFODataLen(UART_TypeDef *UARTx)
     /* Check the parameters */
     assert_param(IS_UART_PERIPH(UARTx));
 
-    return (uint8_t)(UARTx->UART_RXTX_FIFO_WL & 0x1F);
+    return (uint8_t)(UARTx->UART_RXTX_FIFO_WL & 0x3F);
 }
 
 /**

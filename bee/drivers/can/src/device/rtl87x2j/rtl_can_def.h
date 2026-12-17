@@ -630,8 +630,7 @@ typedef union
    5       R/W/ES can_ram_rxtx                1'h0
    6       R/W/ES can_ram_autoreply           1'h0
    7       R      reserved_dummy348_7         1'h0
-   8       R/W/ES can_ram_edl                 1'h0
-   9       R/W/ES can_ram_brs                 1'h0
+   9:8     R      reserved_dummy348_9_8       2'h0
    10      R/W/ES can_ram_esi                 1'h0
    15:11   R      reserved_dummy348_15_11     5'h0
    31:16   R/W/ES can_ram_timestamp           16'h0
@@ -646,8 +645,7 @@ typedef union
         uint32_t can_ram_rxtx: 1;
         uint32_t can_ram_autoreply: 1;
         const uint32_t reserved_1: 1;
-        uint32_t can_ram_edl: 1;
-        uint32_t can_ram_brs: 1;
+        const uint32_t reserved_2: 2;
         uint32_t can_ram_esi: 1;
         const uint32_t reserved_0: 5;
         uint32_t can_ram_timestamp: 16;

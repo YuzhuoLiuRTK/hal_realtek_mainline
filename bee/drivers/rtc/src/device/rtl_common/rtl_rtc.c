@@ -37,6 +37,18 @@ void RTC_DeInit(void)
     __NOP();
     RTC_WRITE(RTC_CR0, 0);
 #else
+#if (RTC_SUPPORT_RAP_FUNCTION == 1)
+    /* Leave RAP mode first: while RTC_RAP_MODE = 1, CNT_START / CNT_RST /
+       PRE_CNT_RST, the comparators and RELOAD_EN are all read only, so none of
+       the writes below would take effect. RAP_MODE needs 2T 32K to settle; this
+       is the same delayed write RTC_RAPModeCmd() uses. Writing 0 to the
+       write-auto-clear task bits has no effect. */
+    RTC_WRITE_DELAY(RTC_TASK_CTRL, 0);
+
+    /* Drop all task subscriptions and event publications. */
+    RTC_WRITE(RTC_SHOT_CTRL, 0);
+#endif
+
     /* Stop RTC counter */
     RTC_CR0_TypeDef rtc_0x00 = {.d32 = RTC->RTC_CR0};
     rtc_0x00.b.rtc_cnt_start = 0;
@@ -54,6 +66,19 @@ void RTC_DeInit(void)
     RTC_WRITE(RTC_PRESCALER0, 0);
     RTC_WRITE(RTC_PRESCALE_CMP0, 0);
 
+#if (RTC_SUPPORT_COMPARE_AUTO_RELOAD == 1)
+    /* Disable auto reload before clearing the comparators: while
+       RTC_CMPx_RELOAD_EN = 1 the comparator register is read only. RELOAD_EN
+       takes 1.5T 32K to settle, which is the comparator access spacing. */
+    RTC_WRITE(RTC_RELOAD_CTRL, 0);
+    DELAY_BETWEEN_SET_COMP();
+
+    RTC_WRITE(RTC_COMP_0_RELOAD, 0);
+    RTC_WRITE(RTC_COMP_1_RELOAD, 0);
+    RTC_WRITE(RTC_COMP_2_RELOAD, 0);
+    RTC_WRITE(RTC_COMP_3_RELOAD, 0);
+#endif
+
     /* Clear all comparator register. */
     RTC_WRITE(RTC_COMP_0, 0);
     RTC_WRITE(RTC_COMP_1, 0);
@@ -65,14 +90,6 @@ void RTC_DeInit(void)
     RTC_WRITE(RTC_COMP1_GT, 0);
     RTC_WRITE(RTC_COMP2_GT, 0);
     RTC_WRITE(RTC_COMP3_GT, 0);
-#endif
-
-#if (RTC_SUPPORT_COMPARE_AUTO_RELOAD == 1)
-    RTC_WRITE(RTC_RELOAD_CTRL, 0);
-    RTC_WRITE(RTC_COMP_0_RELOAD, 0);
-    RTC_WRITE(RTC_COMP_1_RELOAD, 0);
-    RTC_WRITE(RTC_COMP_2_RELOAD, 0);
-    RTC_WRITE(RTC_COMP_3_RELOAD, 0);
 #endif
 
     /* Reset prescale counter and counter */
